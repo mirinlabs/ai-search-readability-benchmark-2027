@@ -1,0 +1,5060 @@
+{
+  "generated_at": "2026-11-29T17:16:10.806003+00:00",
+  "total_valid_responses": 1063,
+  "waf_or_challenge_blocked_count": 114,
+  "waf_or_challenge_blocked_pct": 10.7,
+  "clean_live_sample_size": 949,
+  "playwright_subsample_size": 135,
+  "playwright_challenge_excluded": 18,
+  "metros_sampled": 6,
+  "metro_counts": {
+    "Seattle, WA": 305,
+    "Austin, TX": 214,
+    "Boston, MA": 194,
+    "Portland, OR": 141,
+    "Nashville, TN": 52,
+    "Phoenix, AZ": 43
+  },
+  "overall": {
+    "n": 949,
+    "median_score": 66.0,
+    "mean_score": 65.8,
+    "p25_score": 55.9,
+    "p75_score": 78.4,
+    "tiers": {
+      "ready_75plus": {
+        "count": 290,
+        "pct": 30.6
+      },
+      "partial_50_74": {
+        "count": 515,
+        "pct": 54.3
+      },
+      "poor_under_50": {
+        "count": 144,
+        "pct": 15.2
+      }
+    },
+    "median_words_nojs": 531,
+    "p25_words_nojs": 243,
+    "p75_words_nojs": 1071,
+    "median_html_kb": 142.4,
+    "median_signal_ratio_pct": 2.31,
+    "median_ttfb_ms": 871,
+    "median_ext_scripts": 11.0,
+    "median_inline_js_kb": 25.8,
+    "thin_nojs_under_120w": {
+      "count": 122,
+      "pct": 12.9,
+      "ci_lo": 10.9,
+      "ci_hi": 15.1
+    },
+    "empty_nojs_under_30w": {
+      "count": 61,
+      "pct": 6.4,
+      "ci_lo": 5.0,
+      "ci_hi": 8.2
+    },
+    "has_robots_txt": {
+      "count": 877,
+      "pct": 92.4,
+      "ci_lo": 90.6,
+      "ci_hi": 93.9
+    },
+    "has_sitemap": {
+      "count": 721,
+      "pct": 76.0,
+      "ci_lo": 73.2,
+      "ci_hi": 78.6
+    },
+    "has_llms_txt": {
+      "count": 261,
+      "pct": 27.5,
+      "ci_lo": 24.8,
+      "ci_hi": 30.4
+    },
+    "any_ai_blocked": {
+      "count": 60,
+      "pct": 6.3,
+      "ci_lo": 4.9,
+      "ci_hi": 8.1
+    },
+    "any_ai_explicit_blocked": {
+      "count": 47,
+      "pct": 5.0,
+      "ci_lo": 3.7,
+      "ci_hi": 6.5
+    },
+    "search_ai_blocked": {
+      "count": 10,
+      "pct": 1.1,
+      "ci_lo": 0.6,
+      "ci_hi": 1.9
+    },
+    "bot_rates": {
+      "GPTBot": {
+        "blocked": 43,
+        "pct": 4.5,
+        "ci_lo": 3.4,
+        "ci_hi": 6.0
+      },
+      "OAI-SearchBot": {
+        "blocked": 10,
+        "pct": 1.1,
+        "ci_lo": 0.6,
+        "ci_hi": 1.9
+      },
+      "ClaudeBot": {
+        "blocked": 43,
+        "pct": 4.5,
+        "ci_lo": 3.4,
+        "ci_hi": 6.0
+      },
+      "PerplexityBot": {
+        "blocked": 10,
+        "pct": 1.1,
+        "ci_lo": 0.6,
+        "ci_hi": 1.9
+      },
+      "Google-Extended": {
+        "blocked": 37,
+        "pct": 3.9,
+        "ci_lo": 2.8,
+        "ci_hi": 5.3
+      },
+      "CCBot": {
+        "blocked": 45,
+        "pct": 4.7,
+        "ci_lo": 3.6,
+        "ci_hi": 6.3
+      },
+      "Applebot-Extended": {
+        "blocked": 41,
+        "pct": 4.3,
+        "ci_lo": 3.2,
+        "ci_hi": 5.8
+      },
+      "Bytespider": {
+        "blocked": 57,
+        "pct": 6.0,
+        "ci_lo": 4.7,
+        "ci_hi": 7.7
+      }
+    },
+    "has_any_jsonld": {
+      "count": 642,
+      "pct": 67.7,
+      "ci_lo": 64.6,
+      "ci_hi": 70.6
+    },
+    "has_local_business_schema": {
+      "count": 336,
+      "pct": 35.4,
+      "ci_lo": 32.4,
+      "ci_hi": 38.5
+    },
+    "has_schema_address": {
+      "count": 332,
+      "pct": 35.0,
+      "ci_lo": 32.0,
+      "ci_hi": 38.1
+    },
+    "has_schema_phone": {
+      "count": 329,
+      "pct": 34.7,
+      "ci_lo": 31.7,
+      "ci_hi": 37.8
+    },
+    "has_schema_hours": {
+      "count": 234,
+      "pct": 24.7,
+      "ci_lo": 22.0,
+      "ci_hi": 27.5
+    },
+    "has_schema_geo": {
+      "count": 152,
+      "pct": 16.0,
+      "ci_lo": 13.8,
+      "ci_hi": 18.5
+    },
+    "has_schema_price_range": {
+      "count": 140,
+      "pct": 14.8,
+      "ci_lo": 12.6,
+      "ci_hi": 17.2
+    },
+    "has_schema_area_served": {
+      "count": 115,
+      "pct": 12.1,
+      "ci_lo": 10.2,
+      "ci_hi": 14.3
+    },
+    "has_schema_same_as": {
+      "count": 340,
+      "pct": 35.8,
+      "ci_lo": 32.8,
+      "ci_hi": 38.9
+    },
+    "has_faq_schema": {
+      "count": 42,
+      "pct": 4.4,
+      "ci_lo": 3.3,
+      "ci_hi": 5.9
+    },
+    "has_service_schema": {
+      "count": 86,
+      "pct": 9.1,
+      "ci_lo": 7.4,
+      "ci_hi": 11.1
+    },
+    "mean_entity_completeness_pct": 23.7,
+    "has_h1": {
+      "count": 640,
+      "pct": 67.4,
+      "ci_lo": 64.4,
+      "ci_hi": 70.3
+    },
+    "has_meta_desc": {
+      "count": 715,
+      "pct": 75.3,
+      "ci_lo": 72.5,
+      "ci_hi": 78.0
+    },
+    "has_main_landmark": {
+      "count": 519,
+      "pct": 54.7,
+      "ci_lo": 51.5,
+      "ci_hi": 57.8
+    },
+    "has_canonical": {
+      "count": 763,
+      "pct": 80.4,
+      "ci_lo": 77.8,
+      "ci_hi": 82.8
+    },
+    "has_og_complete": {
+      "count": 512,
+      "pct": 54.0,
+      "ci_lo": 50.8,
+      "ci_hi": 57.1
+    },
+    "has_visible_phone": {
+      "count": 653,
+      "pct": 68.8,
+      "ci_lo": 65.8,
+      "ci_hi": 71.7
+    },
+    "has_tel_link": {
+      "count": 464,
+      "pct": 48.9,
+      "ci_lo": 45.7,
+      "ci_hi": 52.1
+    },
+    "has_booking_cta": {
+      "count": 347,
+      "pct": 36.6,
+      "ci_lo": 33.6,
+      "ci_hi": 39.7
+    },
+    "has_booking_provider": {
+      "count": 96,
+      "pct": 10.1,
+      "ci_lo": 8.4,
+      "ci_hi": 12.2
+    },
+    "has_visible_address_zip": {
+      "count": 517,
+      "pct": 54.5,
+      "ci_lo": 51.3,
+      "ci_hi": 57.6
+    },
+    "has_pricing_cue": {
+      "count": 623,
+      "pct": 65.6,
+      "ci_lo": 62.6,
+      "ci_hi": 68.6
+    },
+    "has_meta_pixel": {
+      "count": 96,
+      "pct": 10.1,
+      "ci_lo": 8.4,
+      "ci_hi": 12.2
+    },
+    "has_google_ads": {
+      "count": 105,
+      "pct": 11.1,
+      "ci_lo": 9.2,
+      "ci_hi": 13.2
+    },
+    "has_tiktok_pixel": {
+      "count": 5,
+      "pct": 0.5,
+      "ci_lo": 0.2,
+      "ci_hi": 1.2
+    },
+    "has_ad_pixel": {
+      "count": 173,
+      "pct": 18.2,
+      "ci_lo": 15.9,
+      "ci_hi": 20.8
+    },
+    "has_session_replay": {
+      "count": 37,
+      "pct": 3.9,
+      "ci_lo": 2.8,
+      "ci_hi": 5.3
+    },
+    "has_ga_or_gtm": {
+      "count": 497,
+      "pct": 52.4,
+      "ci_lo": 49.2,
+      "ci_hi": 55.5
+    },
+    "playwright": {
+      "n": 135,
+      "median_nojs_words": 410,
+      "median_rendered_words": 351,
+      "median_js_hidden_word_pct": 0.0,
+      "mean_js_hidden_word_pct": 6.1,
+      "median_retention_pct": 100.0,
+      "severe_js_cliff_pct": 5.2,
+      "cta_js_only_pct": 4.3,
+      "phone_js_only_pct": 3.3,
+      "median_third_party_domains": 7.0,
+      "median_js_requests": 40.0,
+      "runtime_ad_beacon_pct": 39.3,
+      "runtime_replay_pct": 9.6
+    }
+  },
+  "platforms": [
+    {
+      "n": 322,
+      "median_score": 69.0,
+      "mean_score": 70.3,
+      "p25_score": 60.0,
+      "p75_score": 81.7,
+      "tiers": {
+        "ready_75plus": {
+          "count": 123,
+          "pct": 38.2
+        },
+        "partial_50_74": {
+          "count": 168,
+          "pct": 52.2
+        },
+        "poor_under_50": {
+          "count": 31,
+          "pct": 9.6
+        }
+      },
+      "median_words_nojs": 722,
+      "p25_words_nojs": 389,
+      "p75_words_nojs": 1308,
+      "median_html_kb": 152.8,
+      "median_signal_ratio_pct": 2.96,
+      "median_ttfb_ms": 1062,
+      "median_ext_scripts": 14.0,
+      "median_inline_js_kb": 18.1,
+      "thin_nojs_under_120w": {
+        "count": 15,
+        "pct": 4.7,
+        "ci_lo": 2.8,
+        "ci_hi": 7.5
+      },
+      "empty_nojs_under_30w": {
+        "count": 6,
+        "pct": 1.9,
+        "ci_lo": 0.9,
+        "ci_hi": 4.0
+      },
+      "has_robots_txt": {
+        "count": 316,
+        "pct": 98.1,
+        "ci_lo": 96.0,
+        "ci_hi": 99.1
+      },
+      "has_sitemap": {
+        "count": 245,
+        "pct": 76.1,
+        "ci_lo": 71.1,
+        "ci_hi": 80.4
+      },
+      "has_llms_txt": {
+        "count": 63,
+        "pct": 19.6,
+        "ci_lo": 15.6,
+        "ci_hi": 24.2
+      },
+      "any_ai_blocked": {
+        "count": 19,
+        "pct": 5.9,
+        "ci_lo": 3.8,
+        "ci_hi": 9.0
+      },
+      "any_ai_explicit_blocked": {
+        "count": 18,
+        "pct": 5.6,
+        "ci_lo": 3.6,
+        "ci_hi": 8.7
+      },
+      "search_ai_blocked": {
+        "count": 1,
+        "pct": 0.3,
+        "ci_lo": 0.1,
+        "ci_hi": 1.7
+      },
+      "bot_rates": {
+        "GPTBot": {
+          "blocked": 11,
+          "pct": 3.4,
+          "ci_lo": 1.9,
+          "ci_hi": 6.0
+        },
+        "OAI-SearchBot": {
+          "blocked": 1,
+          "pct": 0.3,
+          "ci_lo": 0.1,
+          "ci_hi": 1.7
+        },
+        "ClaudeBot": {
+          "blocked": 12,
+          "pct": 3.7,
+          "ci_lo": 2.1,
+          "ci_hi": 6.4
+        },
+        "PerplexityBot": {
+          "blocked": 1,
+          "pct": 0.3,
+          "ci_lo": 0.1,
+          "ci_hi": 1.7
+        },
+        "Google-Extended": {
+          "blocked": 12,
+          "pct": 3.7,
+          "ci_lo": 2.1,
+          "ci_hi": 6.4
+        },
+        "CCBot": {
+          "blocked": 13,
+          "pct": 4.0,
+          "ci_lo": 2.4,
+          "ci_hi": 6.8
+        },
+        "Applebot-Extended": {
+          "blocked": 11,
+          "pct": 3.4,
+          "ci_lo": 1.9,
+          "ci_hi": 6.0
+        },
+        "Bytespider": {
+          "blocked": 18,
+          "pct": 5.6,
+          "ci_lo": 3.6,
+          "ci_hi": 8.7
+        }
+      },
+      "has_any_jsonld": {
+        "count": 264,
+        "pct": 82.0,
+        "ci_lo": 77.4,
+        "ci_hi": 85.8
+      },
+      "has_local_business_schema": {
+        "count": 104,
+        "pct": 32.3,
+        "ci_lo": 27.4,
+        "ci_hi": 37.6
+      },
+      "has_schema_address": {
+        "count": 107,
+        "pct": 33.2,
+        "ci_lo": 28.3,
+        "ci_hi": 38.5
+      },
+      "has_schema_phone": {
+        "count": 117,
+        "pct": 36.3,
+        "ci_lo": 31.3,
+        "ci_hi": 41.7
+      },
+      "has_schema_hours": {
+        "count": 81,
+        "pct": 25.2,
+        "ci_lo": 20.7,
+        "ci_hi": 30.2
+      },
+      "has_schema_geo": {
+        "count": 66,
+        "pct": 20.5,
+        "ci_lo": 16.4,
+        "ci_hi": 25.2
+      },
+      "has_schema_price_range": {
+        "count": 67,
+        "pct": 20.8,
+        "ci_lo": 16.7,
+        "ci_hi": 25.6
+      },
+      "has_schema_area_served": {
+        "count": 52,
+        "pct": 16.1,
+        "ci_lo": 12.5,
+        "ci_hi": 20.6
+      },
+      "has_schema_same_as": {
+        "count": 147,
+        "pct": 45.7,
+        "ci_lo": 40.3,
+        "ci_hi": 51.1
+      },
+      "has_faq_schema": {
+        "count": 13,
+        "pct": 4.0,
+        "ci_lo": 2.4,
+        "ci_hi": 6.8
+      },
+      "has_service_schema": {
+        "count": 42,
+        "pct": 13.0,
+        "ci_lo": 9.8,
+        "ci_hi": 17.2
+      },
+      "mean_entity_completeness_pct": 27.6,
+      "has_h1": {
+        "count": 240,
+        "pct": 74.5,
+        "ci_lo": 69.5,
+        "ci_hi": 79.0
+      },
+      "has_meta_desc": {
+        "count": 244,
+        "pct": 75.8,
+        "ci_lo": 70.8,
+        "ci_hi": 80.1
+      },
+      "has_main_landmark": {
+        "count": 164,
+        "pct": 50.9,
+        "ci_lo": 45.5,
+        "ci_hi": 56.3
+      },
+      "has_canonical": {
+        "count": 312,
+        "pct": 96.9,
+        "ci_lo": 94.4,
+        "ci_hi": 98.3
+      },
+      "has_og_complete": {
+        "count": 184,
+        "pct": 57.1,
+        "ci_lo": 51.7,
+        "ci_hi": 62.4
+      },
+      "has_visible_phone": {
+        "count": 263,
+        "pct": 81.7,
+        "ci_lo": 77.1,
+        "ci_hi": 85.5
+      },
+      "has_tel_link": {
+        "count": 209,
+        "pct": 64.9,
+        "ci_lo": 59.5,
+        "ci_hi": 69.9
+      },
+      "has_booking_cta": {
+        "count": 139,
+        "pct": 43.2,
+        "ci_lo": 37.9,
+        "ci_hi": 48.6
+      },
+      "has_booking_provider": {
+        "count": 28,
+        "pct": 8.7,
+        "ci_lo": 6.1,
+        "ci_hi": 12.3
+      },
+      "has_visible_address_zip": {
+        "count": 216,
+        "pct": 67.1,
+        "ci_lo": 61.8,
+        "ci_hi": 72.0
+      },
+      "has_pricing_cue": {
+        "count": 213,
+        "pct": 66.1,
+        "ci_lo": 60.8,
+        "ci_hi": 71.1
+      },
+      "has_meta_pixel": {
+        "count": 45,
+        "pct": 14.0,
+        "ci_lo": 10.6,
+        "ci_hi": 18.2
+      },
+      "has_google_ads": {
+        "count": 46,
+        "pct": 14.3,
+        "ci_lo": 10.9,
+        "ci_hi": 18.5
+      },
+      "has_tiktok_pixel": {
+        "count": 2,
+        "pct": 0.6,
+        "ci_lo": 0.2,
+        "ci_hi": 2.2
+      },
+      "has_ad_pixel": {
+        "count": 78,
+        "pct": 24.2,
+        "ci_lo": 19.9,
+        "ci_hi": 29.2
+      },
+      "has_session_replay": {
+        "count": 19,
+        "pct": 5.9,
+        "ci_lo": 3.8,
+        "ci_hi": 9.0
+      },
+      "has_ga_or_gtm": {
+        "count": 227,
+        "pct": 70.5,
+        "ci_lo": 65.3,
+        "ci_hi": 75.2
+      },
+      "playwright": {
+        "n": 16,
+        "median_nojs_words": 511,
+        "median_rendered_words": 450,
+        "median_js_hidden_word_pct": 0.0,
+        "mean_js_hidden_word_pct": 8.5,
+        "median_retention_pct": 100.0,
+        "severe_js_cliff_pct": 6.2,
+        "cta_js_only_pct": 0.0,
+        "phone_js_only_pct": 0.0,
+        "median_third_party_domains": 8.0,
+        "median_js_requests": 23.0,
+        "runtime_ad_beacon_pct": 37.5,
+        "runtime_replay_pct": 18.8
+      },
+      "platform": "WordPress"
+    },
+    {
+      "n": 278,
+      "median_score": 60.8,
+      "mean_score": 61.0,
+      "p25_score": 46.2,
+      "p75_score": 77.8,
+      "tiers": {
+        "ready_75plus": {
+          "count": 77,
+          "pct": 27.7
+        },
+        "partial_50_74": {
+          "count": 123,
+          "pct": 44.2
+        },
+        "poor_under_50": {
+          "count": 78,
+          "pct": 28.1
+        }
+      },
+      "median_words_nojs": 520,
+      "p25_words_nojs": 137,
+      "p75_words_nojs": 1082,
+      "median_html_kb": 56.6,
+      "median_signal_ratio_pct": 6.29,
+      "median_ttfb_ms": 824,
+      "median_ext_scripts": 4.0,
+      "median_inline_js_kb": 4.7,
+      "thin_nojs_under_120w": {
+        "count": 54,
+        "pct": 19.4,
+        "ci_lo": 15.2,
+        "ci_hi": 24.5
+      },
+      "empty_nojs_under_30w": {
+        "count": 33,
+        "pct": 11.9,
+        "ci_lo": 8.6,
+        "ci_hi": 16.2
+      },
+      "has_robots_txt": {
+        "count": 217,
+        "pct": 78.1,
+        "ci_lo": 72.8,
+        "ci_hi": 82.5
+      },
+      "has_sitemap": {
+        "count": 154,
+        "pct": 55.4,
+        "ci_lo": 49.5,
+        "ci_hi": 61.1
+      },
+      "has_llms_txt": {
+        "count": 33,
+        "pct": 11.9,
+        "ci_lo": 8.6,
+        "ci_hi": 16.2
+      },
+      "any_ai_blocked": {
+        "count": 33,
+        "pct": 11.9,
+        "ci_lo": 8.6,
+        "ci_hi": 16.2
+      },
+      "any_ai_explicit_blocked": {
+        "count": 21,
+        "pct": 7.6,
+        "ci_lo": 5.0,
+        "ci_hi": 11.3
+      },
+      "search_ai_blocked": {
+        "count": 8,
+        "pct": 2.9,
+        "ci_lo": 1.5,
+        "ci_hi": 5.6
+      },
+      "bot_rates": {
+        "GPTBot": {
+          "blocked": 24,
+          "pct": 8.6,
+          "ci_lo": 5.9,
+          "ci_hi": 12.5
+        },
+        "OAI-SearchBot": {
+          "blocked": 8,
+          "pct": 2.9,
+          "ci_lo": 1.5,
+          "ci_hi": 5.6
+        },
+        "ClaudeBot": {
+          "blocked": 23,
+          "pct": 8.3,
+          "ci_lo": 5.6,
+          "ci_hi": 12.1
+        },
+        "PerplexityBot": {
+          "blocked": 8,
+          "pct": 2.9,
+          "ci_lo": 1.5,
+          "ci_hi": 5.6
+        },
+        "Google-Extended": {
+          "blocked": 17,
+          "pct": 6.1,
+          "ci_lo": 3.9,
+          "ci_hi": 9.6
+        },
+        "CCBot": {
+          "blocked": 24,
+          "pct": 8.6,
+          "ci_lo": 5.9,
+          "ci_hi": 12.5
+        },
+        "Applebot-Extended": {
+          "blocked": 22,
+          "pct": 7.9,
+          "ci_lo": 5.3,
+          "ci_hi": 11.7
+        },
+        "Bytespider": {
+          "blocked": 31,
+          "pct": 11.2,
+          "ci_lo": 8.0,
+          "ci_hi": 15.4
+        }
+      },
+      "has_any_jsonld": {
+        "count": 112,
+        "pct": 40.3,
+        "ci_lo": 34.7,
+        "ci_hi": 46.1
+      },
+      "has_local_business_schema": {
+        "count": 72,
+        "pct": 25.9,
+        "ci_lo": 21.1,
+        "ci_hi": 31.4
+      },
+      "has_schema_address": {
+        "count": 83,
+        "pct": 29.9,
+        "ci_lo": 24.8,
+        "ci_hi": 35.5
+      },
+      "has_schema_phone": {
+        "count": 91,
+        "pct": 32.7,
+        "ci_lo": 27.5,
+        "ci_hi": 38.5
+      },
+      "has_schema_hours": {
+        "count": 62,
+        "pct": 22.3,
+        "ci_lo": 17.8,
+        "ci_hi": 27.6
+      },
+      "has_schema_geo": {
+        "count": 48,
+        "pct": 17.3,
+        "ci_lo": 13.3,
+        "ci_hi": 22.1
+      },
+      "has_schema_price_range": {
+        "count": 49,
+        "pct": 17.6,
+        "ci_lo": 13.6,
+        "ci_hi": 22.5
+      },
+      "has_schema_area_served": {
+        "count": 39,
+        "pct": 14.0,
+        "ci_lo": 10.4,
+        "ci_hi": 18.6
+      },
+      "has_schema_same_as": {
+        "count": 71,
+        "pct": 25.5,
+        "ci_lo": 20.8,
+        "ci_hi": 31.0
+      },
+      "has_faq_schema": {
+        "count": 20,
+        "pct": 7.2,
+        "ci_lo": 4.7,
+        "ci_hi": 10.9
+      },
+      "has_service_schema": {
+        "count": 28,
+        "pct": 10.1,
+        "ci_lo": 7.1,
+        "ci_hi": 14.2
+      },
+      "mean_entity_completeness_pct": 21.3,
+      "has_h1": {
+        "count": 184,
+        "pct": 66.2,
+        "ci_lo": 60.4,
+        "ci_hi": 71.5
+      },
+      "has_meta_desc": {
+        "count": 210,
+        "pct": 75.5,
+        "ci_lo": 70.2,
+        "ci_hi": 80.2
+      },
+      "has_main_landmark": {
+        "count": 104,
+        "pct": 37.4,
+        "ci_lo": 31.9,
+        "ci_hi": 43.2
+      },
+      "has_canonical": {
+        "count": 146,
+        "pct": 52.5,
+        "ci_lo": 46.7,
+        "ci_hi": 58.3
+      },
+      "has_og_complete": {
+        "count": 109,
+        "pct": 39.2,
+        "ci_lo": 33.7,
+        "ci_hi": 45.1
+      },
+      "has_visible_phone": {
+        "count": 180,
+        "pct": 64.7,
+        "ci_lo": 59.0,
+        "ci_hi": 70.1
+      },
+      "has_tel_link": {
+        "count": 136,
+        "pct": 48.9,
+        "ci_lo": 43.1,
+        "ci_hi": 54.8
+      },
+      "has_booking_cta": {
+        "count": 87,
+        "pct": 31.3,
+        "ci_lo": 26.1,
+        "ci_hi": 37.0
+      },
+      "has_booking_provider": {
+        "count": 18,
+        "pct": 6.5,
+        "ci_lo": 4.1,
+        "ci_hi": 10.0
+      },
+      "has_visible_address_zip": {
+        "count": 136,
+        "pct": 48.9,
+        "ci_lo": 43.1,
+        "ci_hi": 54.8
+      },
+      "has_pricing_cue": {
+        "count": 155,
+        "pct": 55.8,
+        "ci_lo": 49.9,
+        "ci_hi": 61.5
+      },
+      "has_meta_pixel": {
+        "count": 19,
+        "pct": 6.8,
+        "ci_lo": 4.4,
+        "ci_hi": 10.4
+      },
+      "has_google_ads": {
+        "count": 18,
+        "pct": 6.5,
+        "ci_lo": 4.1,
+        "ci_hi": 10.0
+      },
+      "has_tiktok_pixel": {
+        "count": 1,
+        "pct": 0.4,
+        "ci_lo": 0.1,
+        "ci_hi": 2.0
+      },
+      "has_ad_pixel": {
+        "count": 31,
+        "pct": 11.2,
+        "ci_lo": 8.0,
+        "ci_hi": 15.4
+      },
+      "has_session_replay": {
+        "count": 5,
+        "pct": 1.8,
+        "ci_lo": 0.8,
+        "ci_hi": 4.1
+      },
+      "has_ga_or_gtm": {
+        "count": 139,
+        "pct": 50.0,
+        "ci_lo": 44.2,
+        "ci_hi": 55.8
+      },
+      "playwright": {
+        "n": 18,
+        "median_nojs_words": 288,
+        "median_rendered_words": 229,
+        "median_js_hidden_word_pct": 0.0,
+        "mean_js_hidden_word_pct": 21.0,
+        "median_retention_pct": 100.0,
+        "severe_js_cliff_pct": 22.2,
+        "cta_js_only_pct": 0.0,
+        "phone_js_only_pct": 15.4,
+        "median_third_party_domains": 4.5,
+        "median_js_requests": 10.5,
+        "runtime_ad_beacon_pct": 50.0,
+        "runtime_replay_pct": 0.0
+      },
+      "platform": "Custom / Other"
+    },
+    {
+      "n": 121,
+      "median_score": 69.9,
+      "mean_score": 67.9,
+      "p25_score": 58.9,
+      "p75_score": 76.9,
+      "tiers": {
+        "ready_75plus": {
+          "count": 38,
+          "pct": 31.4
+        },
+        "partial_50_74": {
+          "count": 76,
+          "pct": 62.8
+        },
+        "poor_under_50": {
+          "count": 7,
+          "pct": 5.8
+        }
+      },
+      "median_words_nojs": 262,
+      "p25_words_nojs": 145,
+      "p75_words_nojs": 544,
+      "median_html_kb": 216.0,
+      "median_signal_ratio_pct": 0.71,
+      "median_ttfb_ms": 832,
+      "median_ext_scripts": 24.0,
+      "median_inline_js_kb": 37.4,
+      "thin_nojs_under_120w": {
+        "count": 23,
+        "pct": 19.0,
+        "ci_lo": 13.0,
+        "ci_hi": 26.9
+      },
+      "empty_nojs_under_30w": {
+        "count": 5,
+        "pct": 4.1,
+        "ci_lo": 1.8,
+        "ci_hi": 9.3
+      },
+      "has_robots_txt": {
+        "count": 120,
+        "pct": 99.2,
+        "ci_lo": 95.5,
+        "ci_hi": 99.9
+      },
+      "has_sitemap": {
+        "count": 118,
+        "pct": 97.5,
+        "ci_lo": 93.0,
+        "ci_hi": 99.2
+      },
+      "has_llms_txt": {
+        "count": 4,
+        "pct": 3.3,
+        "ci_lo": 1.3,
+        "ci_hi": 8.2
+      },
+      "any_ai_blocked": {
+        "count": 5,
+        "pct": 4.1,
+        "ci_lo": 1.8,
+        "ci_hi": 9.3
+      },
+      "any_ai_explicit_blocked": {
+        "count": 5,
+        "pct": 4.1,
+        "ci_lo": 1.8,
+        "ci_hi": 9.3
+      },
+      "search_ai_blocked": {
+        "count": 1,
+        "pct": 0.8,
+        "ci_lo": 0.1,
+        "ci_hi": 4.5
+      },
+      "bot_rates": {
+        "GPTBot": {
+          "blocked": 5,
+          "pct": 4.1,
+          "ci_lo": 1.8,
+          "ci_hi": 9.3
+        },
+        "OAI-SearchBot": {
+          "blocked": 1,
+          "pct": 0.8,
+          "ci_lo": 0.1,
+          "ci_hi": 4.5
+        },
+        "ClaudeBot": {
+          "blocked": 5,
+          "pct": 4.1,
+          "ci_lo": 1.8,
+          "ci_hi": 9.3
+        },
+        "PerplexityBot": {
+          "blocked": 1,
+          "pct": 0.8,
+          "ci_lo": 0.1,
+          "ci_hi": 4.5
+        },
+        "Google-Extended": {
+          "blocked": 5,
+          "pct": 4.1,
+          "ci_lo": 1.8,
+          "ci_hi": 9.3
+        },
+        "CCBot": {
+          "blocked": 5,
+          "pct": 4.1,
+          "ci_lo": 1.8,
+          "ci_hi": 9.3
+        },
+        "Applebot-Extended": {
+          "blocked": 5,
+          "pct": 4.1,
+          "ci_lo": 1.8,
+          "ci_hi": 9.3
+        },
+        "Bytespider": {
+          "blocked": 5,
+          "pct": 4.1,
+          "ci_lo": 1.8,
+          "ci_hi": 9.3
+        }
+      },
+      "has_any_jsonld": {
+        "count": 119,
+        "pct": 98.3,
+        "ci_lo": 94.2,
+        "ci_hi": 99.5
+      },
+      "has_local_business_schema": {
+        "count": 88,
+        "pct": 72.7,
+        "ci_lo": 64.2,
+        "ci_hi": 79.9
+      },
+      "has_schema_address": {
+        "count": 66,
+        "pct": 54.5,
+        "ci_lo": 45.7,
+        "ci_hi": 63.1
+      },
+      "has_schema_phone": {
+        "count": 55,
+        "pct": 45.5,
+        "ci_lo": 36.9,
+        "ci_hi": 54.3
+      },
+      "has_schema_hours": {
+        "count": 63,
+        "pct": 52.1,
+        "ci_lo": 43.2,
+        "ci_hi": 60.8
+      },
+      "has_schema_geo": {
+        "count": 6,
+        "pct": 5.0,
+        "ci_lo": 2.3,
+        "ci_hi": 10.4
+      },
+      "has_schema_price_range": {
+        "count": 6,
+        "pct": 5.0,
+        "ci_lo": 2.3,
+        "ci_hi": 10.4
+      },
+      "has_schema_area_served": {
+        "count": 5,
+        "pct": 4.1,
+        "ci_lo": 1.8,
+        "ci_hi": 9.3
+      },
+      "has_schema_same_as": {
+        "count": 56,
+        "pct": 46.3,
+        "ci_lo": 37.6,
+        "ci_hi": 55.1
+      },
+      "has_faq_schema": {
+        "count": 3,
+        "pct": 2.5,
+        "ci_lo": 0.8,
+        "ci_hi": 7.0
+      },
+      "has_service_schema": {
+        "count": 5,
+        "pct": 4.1,
+        "ci_lo": 1.8,
+        "ci_hi": 9.3
+      },
+      "mean_entity_completeness_pct": 30.3,
+      "has_h1": {
+        "count": 87,
+        "pct": 71.9,
+        "ci_lo": 63.3,
+        "ci_hi": 79.1
+      },
+      "has_meta_desc": {
+        "count": 77,
+        "pct": 63.6,
+        "ci_lo": 54.8,
+        "ci_hi": 71.7
+      },
+      "has_main_landmark": {
+        "count": 100,
+        "pct": 82.6,
+        "ci_lo": 74.9,
+        "ci_hi": 88.4
+      },
+      "has_canonical": {
+        "count": 120,
+        "pct": 99.2,
+        "ci_lo": 95.5,
+        "ci_hi": 99.9
+      },
+      "has_og_complete": {
+        "count": 72,
+        "pct": 59.5,
+        "ci_lo": 50.6,
+        "ci_hi": 67.8
+      },
+      "has_visible_phone": {
+        "count": 74,
+        "pct": 61.2,
+        "ci_lo": 52.3,
+        "ci_hi": 69.4
+      },
+      "has_tel_link": {
+        "count": 33,
+        "pct": 27.3,
+        "ci_lo": 20.1,
+        "ci_hi": 35.8
+      },
+      "has_booking_cta": {
+        "count": 50,
+        "pct": 41.3,
+        "ci_lo": 32.9,
+        "ci_hi": 50.2
+      },
+      "has_booking_provider": {
+        "count": 26,
+        "pct": 21.5,
+        "ci_lo": 15.1,
+        "ci_hi": 29.6
+      },
+      "has_visible_address_zip": {
+        "count": 65,
+        "pct": 53.7,
+        "ci_lo": 44.9,
+        "ci_hi": 62.4
+      },
+      "has_pricing_cue": {
+        "count": 98,
+        "pct": 81.0,
+        "ci_lo": 73.1,
+        "ci_hi": 87.0
+      },
+      "has_meta_pixel": {
+        "count": 15,
+        "pct": 12.4,
+        "ci_lo": 7.7,
+        "ci_hi": 19.4
+      },
+      "has_google_ads": {
+        "count": 10,
+        "pct": 8.3,
+        "ci_lo": 4.6,
+        "ci_hi": 14.5
+      },
+      "has_tiktok_pixel": {
+        "count": 1,
+        "pct": 0.8,
+        "ci_lo": 0.1,
+        "ci_hi": 4.5
+      },
+      "has_ad_pixel": {
+        "count": 19,
+        "pct": 15.7,
+        "ci_lo": 10.3,
+        "ci_hi": 23.2
+      },
+      "has_session_replay": {
+        "count": 1,
+        "pct": 0.8,
+        "ci_lo": 0.1,
+        "ci_hi": 4.5
+      },
+      "has_ga_or_gtm": {
+        "count": 42,
+        "pct": 34.7,
+        "ci_lo": 26.8,
+        "ci_hi": 43.5
+      },
+      "playwright": {
+        "n": 16,
+        "median_nojs_words": 228,
+        "median_rendered_words": 164,
+        "median_js_hidden_word_pct": 0.0,
+        "mean_js_hidden_word_pct": 0.0,
+        "median_retention_pct": 100.0,
+        "severe_js_cliff_pct": 0.0,
+        "cta_js_only_pct": 0.0,
+        "phone_js_only_pct": 0.0,
+        "median_third_party_domains": 4.0,
+        "median_js_requests": 39.0,
+        "runtime_ad_beacon_pct": 18.8,
+        "runtime_replay_pct": 0.0
+      },
+      "platform": "Squarespace"
+    },
+    {
+      "n": 81,
+      "median_score": 63.0,
+      "mean_score": 64.0,
+      "p25_score": 57.0,
+      "p75_score": 69.0,
+      "tiers": {
+        "ready_75plus": {
+          "count": 9,
+          "pct": 11.1
+        },
+        "partial_50_74": {
+          "count": 71,
+          "pct": 87.7
+        },
+        "poor_under_50": {
+          "count": 1,
+          "pct": 1.2
+        }
+      },
+      "median_words_nojs": 624,
+      "p25_words_nojs": 383,
+      "p75_words_nojs": 1424,
+      "median_html_kb": 316.9,
+      "median_signal_ratio_pct": 1.4,
+      "median_ttfb_ms": 666,
+      "median_ext_scripts": 20.0,
+      "median_inline_js_kb": 82.0,
+      "thin_nojs_under_120w": {
+        "count": 1,
+        "pct": 1.2,
+        "ci_lo": 0.2,
+        "ci_hi": 6.7
+      },
+      "empty_nojs_under_30w": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 4.5
+      },
+      "has_robots_txt": {
+        "count": 81,
+        "pct": 100.0,
+        "ci_lo": 95.5,
+        "ci_hi": 100.0
+      },
+      "has_sitemap": {
+        "count": 81,
+        "pct": 100.0,
+        "ci_lo": 95.5,
+        "ci_hi": 100.0
+      },
+      "has_llms_txt": {
+        "count": 80,
+        "pct": 98.8,
+        "ci_lo": 93.3,
+        "ci_hi": 99.8
+      },
+      "any_ai_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 4.5
+      },
+      "any_ai_explicit_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 4.5
+      },
+      "search_ai_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 4.5
+      },
+      "bot_rates": {
+        "GPTBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 4.5
+        },
+        "OAI-SearchBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 4.5
+        },
+        "ClaudeBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 4.5
+        },
+        "PerplexityBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 4.5
+        },
+        "Google-Extended": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 4.5
+        },
+        "CCBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 4.5
+        },
+        "Applebot-Extended": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 4.5
+        },
+        "Bytespider": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 4.5
+        }
+      },
+      "has_any_jsonld": {
+        "count": 53,
+        "pct": 65.4,
+        "ci_lo": 54.6,
+        "ci_hi": 74.9
+      },
+      "has_local_business_schema": {
+        "count": 8,
+        "pct": 9.9,
+        "ci_lo": 5.1,
+        "ci_hi": 18.3
+      },
+      "has_schema_address": {
+        "count": 9,
+        "pct": 11.1,
+        "ci_lo": 6.0,
+        "ci_hi": 19.8
+      },
+      "has_schema_phone": {
+        "count": 8,
+        "pct": 9.9,
+        "ci_lo": 5.1,
+        "ci_hi": 18.3
+      },
+      "has_schema_hours": {
+        "count": 4,
+        "pct": 4.9,
+        "ci_lo": 1.9,
+        "ci_hi": 12.0
+      },
+      "has_schema_geo": {
+        "count": 5,
+        "pct": 6.2,
+        "ci_lo": 2.7,
+        "ci_hi": 13.6
+      },
+      "has_schema_price_range": {
+        "count": 4,
+        "pct": 4.9,
+        "ci_lo": 1.9,
+        "ci_hi": 12.0
+      },
+      "has_schema_area_served": {
+        "count": 1,
+        "pct": 1.2,
+        "ci_lo": 0.2,
+        "ci_hi": 6.7
+      },
+      "has_schema_same_as": {
+        "count": 42,
+        "pct": 51.9,
+        "ci_lo": 41.1,
+        "ci_hi": 62.4
+      },
+      "has_faq_schema": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 4.5
+      },
+      "has_service_schema": {
+        "count": 2,
+        "pct": 2.5,
+        "ci_lo": 0.7,
+        "ci_hi": 8.6
+      },
+      "mean_entity_completeness_pct": 12.9,
+      "has_h1": {
+        "count": 33,
+        "pct": 40.7,
+        "ci_lo": 30.7,
+        "ci_hi": 51.6
+      },
+      "has_meta_desc": {
+        "count": 66,
+        "pct": 81.5,
+        "ci_lo": 71.7,
+        "ci_hi": 88.4
+      },
+      "has_main_landmark": {
+        "count": 66,
+        "pct": 81.5,
+        "ci_lo": 71.7,
+        "ci_hi": 88.4
+      },
+      "has_canonical": {
+        "count": 81,
+        "pct": 100.0,
+        "ci_lo": 95.5,
+        "ci_hi": 100.0
+      },
+      "has_og_complete": {
+        "count": 58,
+        "pct": 71.6,
+        "ci_lo": 61.0,
+        "ci_hi": 80.3
+      },
+      "has_visible_phone": {
+        "count": 41,
+        "pct": 50.6,
+        "ci_lo": 40.0,
+        "ci_hi": 61.2
+      },
+      "has_tel_link": {
+        "count": 23,
+        "pct": 28.4,
+        "ci_lo": 19.7,
+        "ci_hi": 39.0
+      },
+      "has_booking_cta": {
+        "count": 21,
+        "pct": 25.9,
+        "ci_lo": 17.6,
+        "ci_hi": 36.4
+      },
+      "has_booking_provider": {
+        "count": 6,
+        "pct": 7.4,
+        "ci_lo": 3.4,
+        "ci_hi": 15.2
+      },
+      "has_visible_address_zip": {
+        "count": 28,
+        "pct": 34.6,
+        "ci_lo": 25.1,
+        "ci_hi": 45.4
+      },
+      "has_pricing_cue": {
+        "count": 69,
+        "pct": 85.2,
+        "ci_lo": 75.9,
+        "ci_hi": 91.3
+      },
+      "has_meta_pixel": {
+        "count": 3,
+        "pct": 3.7,
+        "ci_lo": 1.3,
+        "ci_hi": 10.3
+      },
+      "has_google_ads": {
+        "count": 27,
+        "pct": 33.3,
+        "ci_lo": 24.0,
+        "ci_hi": 44.1
+      },
+      "has_tiktok_pixel": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 4.5
+      },
+      "has_ad_pixel": {
+        "count": 29,
+        "pct": 35.8,
+        "ci_lo": 26.2,
+        "ci_hi": 46.7
+      },
+      "has_session_replay": {
+        "count": 7,
+        "pct": 8.6,
+        "ci_lo": 4.2,
+        "ci_hi": 16.8
+      },
+      "has_ga_or_gtm": {
+        "count": 22,
+        "pct": 27.2,
+        "ci_lo": 18.7,
+        "ci_hi": 37.7
+      },
+      "playwright": {
+        "n": 18,
+        "median_nojs_words": 868,
+        "median_rendered_words": 596,
+        "median_js_hidden_word_pct": 0.0,
+        "mean_js_hidden_word_pct": 5.3,
+        "median_retention_pct": 100.0,
+        "severe_js_cliff_pct": 5.6,
+        "cta_js_only_pct": 0.0,
+        "phone_js_only_pct": 11.1,
+        "median_third_party_domains": 16.5,
+        "median_js_requests": 71.0,
+        "runtime_ad_beacon_pct": 72.2,
+        "runtime_replay_pct": 27.8
+      },
+      "platform": "Shopify"
+    },
+    {
+      "n": 52,
+      "median_score": 71.5,
+      "mean_score": 69.5,
+      "p25_score": 61.0,
+      "p75_score": 79.9,
+      "tiers": {
+        "ready_75plus": {
+          "count": 21,
+          "pct": 40.4
+        },
+        "partial_50_74": {
+          "count": 26,
+          "pct": 50.0
+        },
+        "poor_under_50": {
+          "count": 5,
+          "pct": 9.6
+        }
+      },
+      "median_words_nojs": 318,
+      "p25_words_nojs": 181,
+      "p75_words_nojs": 500,
+      "median_html_kb": 764.0,
+      "median_signal_ratio_pct": 0.21,
+      "median_ttfb_ms": 1030,
+      "median_ext_scripts": 11.0,
+      "median_inline_js_kb": 416.1,
+      "thin_nojs_under_120w": {
+        "count": 11,
+        "pct": 21.2,
+        "ci_lo": 12.2,
+        "ci_hi": 34.0
+      },
+      "empty_nojs_under_30w": {
+        "count": 1,
+        "pct": 1.9,
+        "ci_lo": 0.3,
+        "ci_hi": 10.1
+      },
+      "has_robots_txt": {
+        "count": 52,
+        "pct": 100.0,
+        "ci_lo": 93.1,
+        "ci_hi": 100.0
+      },
+      "has_sitemap": {
+        "count": 52,
+        "pct": 100.0,
+        "ci_lo": 93.1,
+        "ci_hi": 100.0
+      },
+      "has_llms_txt": {
+        "count": 51,
+        "pct": 98.1,
+        "ci_lo": 89.9,
+        "ci_hi": 99.7
+      },
+      "any_ai_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 6.9
+      },
+      "any_ai_explicit_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 6.9
+      },
+      "search_ai_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 6.9
+      },
+      "bot_rates": {
+        "GPTBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 6.9
+        },
+        "OAI-SearchBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 6.9
+        },
+        "ClaudeBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 6.9
+        },
+        "PerplexityBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 6.9
+        },
+        "Google-Extended": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 6.9
+        },
+        "CCBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 6.9
+        },
+        "Applebot-Extended": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 6.9
+        },
+        "Bytespider": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 6.9
+        }
+      },
+      "has_any_jsonld": {
+        "count": 49,
+        "pct": 94.2,
+        "ci_lo": 84.4,
+        "ci_hi": 98.0
+      },
+      "has_local_business_schema": {
+        "count": 36,
+        "pct": 69.2,
+        "ci_lo": 55.7,
+        "ci_hi": 80.1
+      },
+      "has_schema_address": {
+        "count": 36,
+        "pct": 69.2,
+        "ci_lo": 55.7,
+        "ci_hi": 80.1
+      },
+      "has_schema_phone": {
+        "count": 32,
+        "pct": 61.5,
+        "ci_lo": 48.0,
+        "ci_hi": 73.5
+      },
+      "has_schema_hours": {
+        "count": 5,
+        "pct": 9.6,
+        "ci_lo": 4.2,
+        "ci_hi": 20.6
+      },
+      "has_schema_geo": {
+        "count": 7,
+        "pct": 13.5,
+        "ci_lo": 6.7,
+        "ci_hi": 25.3
+      },
+      "has_schema_price_range": {
+        "count": 3,
+        "pct": 5.8,
+        "ci_lo": 2.0,
+        "ci_hi": 15.6
+      },
+      "has_schema_area_served": {
+        "count": 2,
+        "pct": 3.8,
+        "ci_lo": 1.1,
+        "ci_hi": 13.0
+      },
+      "has_schema_same_as": {
+        "count": 4,
+        "pct": 7.7,
+        "ci_lo": 3.0,
+        "ci_hi": 18.2
+      },
+      "has_faq_schema": {
+        "count": 1,
+        "pct": 1.9,
+        "ci_lo": 0.3,
+        "ci_hi": 10.1
+      },
+      "has_service_schema": {
+        "count": 1,
+        "pct": 1.9,
+        "ci_lo": 0.3,
+        "ci_hi": 10.1
+      },
+      "mean_entity_completeness_pct": 24.5,
+      "has_h1": {
+        "count": 36,
+        "pct": 69.2,
+        "ci_lo": 55.7,
+        "ci_hi": 80.1
+      },
+      "has_meta_desc": {
+        "count": 43,
+        "pct": 82.7,
+        "ci_lo": 70.3,
+        "ci_hi": 90.6
+      },
+      "has_main_landmark": {
+        "count": 52,
+        "pct": 100.0,
+        "ci_lo": 93.1,
+        "ci_hi": 100.0
+      },
+      "has_canonical": {
+        "count": 52,
+        "pct": 100.0,
+        "ci_lo": 93.1,
+        "ci_hi": 100.0
+      },
+      "has_og_complete": {
+        "count": 31,
+        "pct": 59.6,
+        "ci_lo": 46.1,
+        "ci_hi": 71.8
+      },
+      "has_visible_phone": {
+        "count": 38,
+        "pct": 73.1,
+        "ci_lo": 59.7,
+        "ci_hi": 83.2
+      },
+      "has_tel_link": {
+        "count": 15,
+        "pct": 28.8,
+        "ci_lo": 18.3,
+        "ci_hi": 42.3
+      },
+      "has_booking_cta": {
+        "count": 21,
+        "pct": 40.4,
+        "ci_lo": 28.2,
+        "ci_hi": 53.9
+      },
+      "has_booking_provider": {
+        "count": 8,
+        "pct": 15.4,
+        "ci_lo": 8.0,
+        "ci_hi": 27.5
+      },
+      "has_visible_address_zip": {
+        "count": 34,
+        "pct": 65.4,
+        "ci_lo": 51.8,
+        "ci_hi": 76.8
+      },
+      "has_pricing_cue": {
+        "count": 45,
+        "pct": 86.5,
+        "ci_lo": 74.7,
+        "ci_hi": 93.3
+      },
+      "has_meta_pixel": {
+        "count": 2,
+        "pct": 3.8,
+        "ci_lo": 1.1,
+        "ci_hi": 13.0
+      },
+      "has_google_ads": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 6.9
+      },
+      "has_tiktok_pixel": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 6.9
+      },
+      "has_ad_pixel": {
+        "count": 2,
+        "pct": 3.8,
+        "ci_lo": 1.1,
+        "ci_hi": 13.0
+      },
+      "has_session_replay": {
+        "count": 1,
+        "pct": 1.9,
+        "ci_lo": 0.3,
+        "ci_hi": 10.1
+      },
+      "has_ga_or_gtm": {
+        "count": 2,
+        "pct": 3.8,
+        "ci_lo": 1.1,
+        "ci_hi": 13.0
+      },
+      "playwright": {
+        "n": 17,
+        "median_nojs_words": 257,
+        "median_rendered_words": 187,
+        "median_js_hidden_word_pct": 0.0,
+        "mean_js_hidden_word_pct": 0.0,
+        "median_retention_pct": 100.0,
+        "severe_js_cliff_pct": 0.0,
+        "cta_js_only_pct": 0.0,
+        "phone_js_only_pct": 0.0,
+        "median_third_party_domains": 7.0,
+        "median_js_requests": 97.0,
+        "runtime_ad_beacon_pct": 11.8,
+        "runtime_replay_pct": 0.0
+      },
+      "platform": "Wix"
+    },
+    {
+      "n": 25,
+      "median_score": 34.0,
+      "mean_score": 38.8,
+      "p25_score": 30.0,
+      "p75_score": 46.0,
+      "tiers": {
+        "ready_75plus": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "partial_50_74": {
+          "count": 6,
+          "pct": 24.0
+        },
+        "poor_under_50": {
+          "count": 19,
+          "pct": 76.0
+        }
+      },
+      "median_words_nojs": 0,
+      "p25_words_nojs": 0,
+      "p75_words_nojs": 135,
+      "median_html_kb": 55.5,
+      "median_signal_ratio_pct": 0.0,
+      "median_ttfb_ms": 1060,
+      "median_ext_scripts": 8.0,
+      "median_inline_js_kb": 40.0,
+      "thin_nojs_under_120w": {
+        "count": 18,
+        "pct": 72.0,
+        "ci_lo": 52.4,
+        "ci_hi": 85.7
+      },
+      "empty_nojs_under_30w": {
+        "count": 16,
+        "pct": 64.0,
+        "ci_lo": 44.5,
+        "ci_hi": 79.8
+      },
+      "has_robots_txt": {
+        "count": 25,
+        "pct": 100.0,
+        "ci_lo": 86.7,
+        "ci_hi": 100.0
+      },
+      "has_sitemap": {
+        "count": 25,
+        "pct": 100.0,
+        "ci_lo": 86.7,
+        "ci_hi": 100.0
+      },
+      "has_llms_txt": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 13.3
+      },
+      "any_ai_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 13.3
+      },
+      "any_ai_explicit_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 13.3
+      },
+      "search_ai_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 13.3
+      },
+      "bot_rates": {
+        "GPTBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 13.3
+        },
+        "OAI-SearchBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 13.3
+        },
+        "ClaudeBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 13.3
+        },
+        "PerplexityBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 13.3
+        },
+        "Google-Extended": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 13.3
+        },
+        "CCBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 13.3
+        },
+        "Applebot-Extended": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 13.3
+        },
+        "Bytespider": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 13.3
+        }
+      },
+      "has_any_jsonld": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 13.3
+      },
+      "has_local_business_schema": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 13.3
+      },
+      "has_schema_address": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 13.3
+      },
+      "has_schema_phone": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 13.3
+      },
+      "has_schema_hours": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 13.3
+      },
+      "has_schema_geo": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 13.3
+      },
+      "has_schema_price_range": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 13.3
+      },
+      "has_schema_area_served": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 13.3
+      },
+      "has_schema_same_as": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 13.3
+      },
+      "has_faq_schema": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 13.3
+      },
+      "has_service_schema": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 13.3
+      },
+      "mean_entity_completeness_pct": 0.0,
+      "has_h1": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 13.3
+      },
+      "has_meta_desc": {
+        "count": 12,
+        "pct": 48.0,
+        "ci_lo": 30.0,
+        "ci_hi": 66.5
+      },
+      "has_main_landmark": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 13.3
+      },
+      "has_canonical": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 13.3
+      },
+      "has_og_complete": {
+        "count": 12,
+        "pct": 48.0,
+        "ci_lo": 30.0,
+        "ci_hi": 66.5
+      },
+      "has_visible_phone": {
+        "count": 6,
+        "pct": 24.0,
+        "ci_lo": 11.5,
+        "ci_hi": 43.4
+      },
+      "has_tel_link": {
+        "count": 3,
+        "pct": 12.0,
+        "ci_lo": 4.2,
+        "ci_hi": 30.0
+      },
+      "has_booking_cta": {
+        "count": 1,
+        "pct": 4.0,
+        "ci_lo": 0.7,
+        "ci_hi": 19.5
+      },
+      "has_booking_provider": {
+        "count": 1,
+        "pct": 4.0,
+        "ci_lo": 0.7,
+        "ci_hi": 19.5
+      },
+      "has_visible_address_zip": {
+        "count": 4,
+        "pct": 16.0,
+        "ci_lo": 6.4,
+        "ci_hi": 34.7
+      },
+      "has_pricing_cue": {
+        "count": 3,
+        "pct": 12.0,
+        "ci_lo": 4.2,
+        "ci_hi": 30.0
+      },
+      "has_meta_pixel": {
+        "count": 3,
+        "pct": 12.0,
+        "ci_lo": 4.2,
+        "ci_hi": 30.0
+      },
+      "has_google_ads": {
+        "count": 1,
+        "pct": 4.0,
+        "ci_lo": 0.7,
+        "ci_hi": 19.5
+      },
+      "has_tiktok_pixel": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 13.3
+      },
+      "has_ad_pixel": {
+        "count": 3,
+        "pct": 12.0,
+        "ci_lo": 4.2,
+        "ci_hi": 30.0
+      },
+      "has_session_replay": {
+        "count": 2,
+        "pct": 8.0,
+        "ci_lo": 2.2,
+        "ci_hi": 25.0
+      },
+      "has_ga_or_gtm": {
+        "count": 18,
+        "pct": 72.0,
+        "ci_lo": 52.4,
+        "ci_hi": 85.7
+      },
+      "platform": "Square / Weebly"
+    },
+    {
+      "n": 19,
+      "median_score": 69.0,
+      "mean_score": 71.3,
+      "p25_score": 62.5,
+      "p75_score": 82.5,
+      "tiers": {
+        "ready_75plus": {
+          "count": 7,
+          "pct": 36.8
+        },
+        "partial_50_74": {
+          "count": 12,
+          "pct": 63.2
+        },
+        "poor_under_50": {
+          "count": 0,
+          "pct": 0.0
+        }
+      },
+      "median_words_nojs": 669,
+      "p25_words_nojs": 474,
+      "p75_words_nojs": 1452,
+      "median_html_kb": 149.0,
+      "median_signal_ratio_pct": 2.63,
+      "median_ttfb_ms": 731,
+      "median_ext_scripts": 9.0,
+      "median_inline_js_kb": 19.6,
+      "thin_nojs_under_120w": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 16.8
+      },
+      "empty_nojs_under_30w": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 16.8
+      },
+      "has_robots_txt": {
+        "count": 19,
+        "pct": 100.0,
+        "ci_lo": 83.2,
+        "ci_hi": 100.0
+      },
+      "has_sitemap": {
+        "count": 12,
+        "pct": 63.2,
+        "ci_lo": 41.0,
+        "ci_hi": 80.9
+      },
+      "has_llms_txt": {
+        "count": 11,
+        "pct": 57.9,
+        "ci_lo": 36.3,
+        "ci_hi": 76.9
+      },
+      "any_ai_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 16.8
+      },
+      "any_ai_explicit_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 16.8
+      },
+      "search_ai_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 16.8
+      },
+      "bot_rates": {
+        "GPTBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 16.8
+        },
+        "OAI-SearchBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 16.8
+        },
+        "ClaudeBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 16.8
+        },
+        "PerplexityBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 16.8
+        },
+        "Google-Extended": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 16.8
+        },
+        "CCBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 16.8
+        },
+        "Applebot-Extended": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 16.8
+        },
+        "Bytespider": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 16.8
+        }
+      },
+      "has_any_jsonld": {
+        "count": 13,
+        "pct": 68.4,
+        "ci_lo": 46.0,
+        "ci_hi": 84.6
+      },
+      "has_local_business_schema": {
+        "count": 6,
+        "pct": 31.6,
+        "ci_lo": 15.4,
+        "ci_hi": 54.0
+      },
+      "has_schema_address": {
+        "count": 6,
+        "pct": 31.6,
+        "ci_lo": 15.4,
+        "ci_hi": 54.0
+      },
+      "has_schema_phone": {
+        "count": 7,
+        "pct": 36.8,
+        "ci_lo": 19.1,
+        "ci_hi": 59.0
+      },
+      "has_schema_hours": {
+        "count": 3,
+        "pct": 15.8,
+        "ci_lo": 5.5,
+        "ci_hi": 37.6
+      },
+      "has_schema_geo": {
+        "count": 3,
+        "pct": 15.8,
+        "ci_lo": 5.5,
+        "ci_hi": 37.6
+      },
+      "has_schema_price_range": {
+        "count": 2,
+        "pct": 10.5,
+        "ci_lo": 2.9,
+        "ci_hi": 31.4
+      },
+      "has_schema_area_served": {
+        "count": 4,
+        "pct": 21.1,
+        "ci_lo": 8.5,
+        "ci_hi": 43.3
+      },
+      "has_schema_same_as": {
+        "count": 7,
+        "pct": 36.8,
+        "ci_lo": 19.1,
+        "ci_hi": 59.0
+      },
+      "has_faq_schema": {
+        "count": 1,
+        "pct": 5.3,
+        "ci_lo": 0.9,
+        "ci_hi": 24.6
+      },
+      "has_service_schema": {
+        "count": 4,
+        "pct": 21.1,
+        "ci_lo": 8.5,
+        "ci_hi": 43.3
+      },
+      "mean_entity_completeness_pct": 24.1,
+      "has_h1": {
+        "count": 18,
+        "pct": 94.7,
+        "ci_lo": 75.4,
+        "ci_hi": 99.1
+      },
+      "has_meta_desc": {
+        "count": 19,
+        "pct": 100.0,
+        "ci_lo": 83.2,
+        "ci_hi": 100.0
+      },
+      "has_main_landmark": {
+        "count": 8,
+        "pct": 42.1,
+        "ci_lo": 23.1,
+        "ci_hi": 63.7
+      },
+      "has_canonical": {
+        "count": 19,
+        "pct": 100.0,
+        "ci_lo": 83.2,
+        "ci_hi": 100.0
+      },
+      "has_og_complete": {
+        "count": 11,
+        "pct": 57.9,
+        "ci_lo": 36.3,
+        "ci_hi": 76.9
+      },
+      "has_visible_phone": {
+        "count": 16,
+        "pct": 84.2,
+        "ci_lo": 62.4,
+        "ci_hi": 94.5
+      },
+      "has_tel_link": {
+        "count": 15,
+        "pct": 78.9,
+        "ci_lo": 56.7,
+        "ci_hi": 91.5
+      },
+      "has_booking_cta": {
+        "count": 6,
+        "pct": 31.6,
+        "ci_lo": 15.4,
+        "ci_hi": 54.0
+      },
+      "has_booking_provider": {
+        "count": 1,
+        "pct": 5.3,
+        "ci_lo": 0.9,
+        "ci_hi": 24.6
+      },
+      "has_visible_address_zip": {
+        "count": 12,
+        "pct": 63.2,
+        "ci_lo": 41.0,
+        "ci_hi": 80.9
+      },
+      "has_pricing_cue": {
+        "count": 10,
+        "pct": 52.6,
+        "ci_lo": 31.7,
+        "ci_hi": 72.7
+      },
+      "has_meta_pixel": {
+        "count": 1,
+        "pct": 5.3,
+        "ci_lo": 0.9,
+        "ci_hi": 24.6
+      },
+      "has_google_ads": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 16.8
+      },
+      "has_tiktok_pixel": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 16.8
+      },
+      "has_ad_pixel": {
+        "count": 1,
+        "pct": 5.3,
+        "ci_lo": 0.9,
+        "ci_hi": 24.6
+      },
+      "has_session_replay": {
+        "count": 1,
+        "pct": 5.3,
+        "ci_lo": 0.9,
+        "ci_hi": 24.6
+      },
+      "has_ga_or_gtm": {
+        "count": 15,
+        "pct": 78.9,
+        "ci_lo": 56.7,
+        "ci_hi": 91.5
+      },
+      "platform": "Other Builders"
+    },
+    {
+      "n": 19,
+      "median_score": 61.0,
+      "mean_score": 64.4,
+      "p25_score": 57.8,
+      "p75_score": 69.2,
+      "tiers": {
+        "ready_75plus": {
+          "count": 3,
+          "pct": 15.8
+        },
+        "partial_50_74": {
+          "count": 15,
+          "pct": 78.9
+        },
+        "poor_under_50": {
+          "count": 1,
+          "pct": 5.3
+        }
+      },
+      "median_words_nojs": 714,
+      "p25_words_nojs": 336,
+      "p75_words_nojs": 940,
+      "median_html_kb": 191.3,
+      "median_signal_ratio_pct": 1.75,
+      "median_ttfb_ms": 824,
+      "median_ext_scripts": 15.0,
+      "median_inline_js_kb": 74.1,
+      "thin_nojs_under_120w": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 16.8
+      },
+      "empty_nojs_under_30w": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 16.8
+      },
+      "has_robots_txt": {
+        "count": 16,
+        "pct": 84.2,
+        "ci_lo": 62.4,
+        "ci_hi": 94.5
+      },
+      "has_sitemap": {
+        "count": 10,
+        "pct": 52.6,
+        "ci_lo": 31.7,
+        "ci_hi": 72.7
+      },
+      "has_llms_txt": {
+        "count": 2,
+        "pct": 10.5,
+        "ci_lo": 2.9,
+        "ci_hi": 31.4
+      },
+      "any_ai_blocked": {
+        "count": 2,
+        "pct": 10.5,
+        "ci_lo": 2.9,
+        "ci_hi": 31.4
+      },
+      "any_ai_explicit_blocked": {
+        "count": 2,
+        "pct": 10.5,
+        "ci_lo": 2.9,
+        "ci_hi": 31.4
+      },
+      "search_ai_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 16.8
+      },
+      "bot_rates": {
+        "GPTBot": {
+          "blocked": 2,
+          "pct": 10.5,
+          "ci_lo": 2.9,
+          "ci_hi": 31.4
+        },
+        "OAI-SearchBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 16.8
+        },
+        "ClaudeBot": {
+          "blocked": 2,
+          "pct": 10.5,
+          "ci_lo": 2.9,
+          "ci_hi": 31.4
+        },
+        "PerplexityBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 16.8
+        },
+        "Google-Extended": {
+          "blocked": 2,
+          "pct": 10.5,
+          "ci_lo": 2.9,
+          "ci_hi": 31.4
+        },
+        "CCBot": {
+          "blocked": 2,
+          "pct": 10.5,
+          "ci_lo": 2.9,
+          "ci_hi": 31.4
+        },
+        "Applebot-Extended": {
+          "blocked": 2,
+          "pct": 10.5,
+          "ci_lo": 2.9,
+          "ci_hi": 31.4
+        },
+        "Bytespider": {
+          "blocked": 2,
+          "pct": 10.5,
+          "ci_lo": 2.9,
+          "ci_hi": 31.4
+        }
+      },
+      "has_any_jsonld": {
+        "count": 11,
+        "pct": 57.9,
+        "ci_lo": 36.3,
+        "ci_hi": 76.9
+      },
+      "has_local_business_schema": {
+        "count": 5,
+        "pct": 26.3,
+        "ci_lo": 11.8,
+        "ci_hi": 48.8
+      },
+      "has_schema_address": {
+        "count": 7,
+        "pct": 36.8,
+        "ci_lo": 19.1,
+        "ci_hi": 59.0
+      },
+      "has_schema_phone": {
+        "count": 7,
+        "pct": 36.8,
+        "ci_lo": 19.1,
+        "ci_hi": 59.0
+      },
+      "has_schema_hours": {
+        "count": 4,
+        "pct": 21.1,
+        "ci_lo": 8.5,
+        "ci_hi": 43.3
+      },
+      "has_schema_geo": {
+        "count": 3,
+        "pct": 15.8,
+        "ci_lo": 5.5,
+        "ci_hi": 37.6
+      },
+      "has_schema_price_range": {
+        "count": 4,
+        "pct": 21.1,
+        "ci_lo": 8.5,
+        "ci_hi": 43.3
+      },
+      "has_schema_area_served": {
+        "count": 5,
+        "pct": 26.3,
+        "ci_lo": 11.8,
+        "ci_hi": 48.8
+      },
+      "has_schema_same_as": {
+        "count": 4,
+        "pct": 21.1,
+        "ci_lo": 8.5,
+        "ci_hi": 43.3
+      },
+      "has_faq_schema": {
+        "count": 2,
+        "pct": 10.5,
+        "ci_lo": 2.9,
+        "ci_hi": 31.4
+      },
+      "has_service_schema": {
+        "count": 1,
+        "pct": 5.3,
+        "ci_lo": 0.9,
+        "ci_hi": 24.6
+      },
+      "mean_entity_completeness_pct": 17.3,
+      "has_h1": {
+        "count": 14,
+        "pct": 73.7,
+        "ci_lo": 51.2,
+        "ci_hi": 88.2
+      },
+      "has_meta_desc": {
+        "count": 17,
+        "pct": 89.5,
+        "ci_lo": 68.6,
+        "ci_hi": 97.1
+      },
+      "has_main_landmark": {
+        "count": 16,
+        "pct": 84.2,
+        "ci_lo": 62.4,
+        "ci_hi": 94.5
+      },
+      "has_canonical": {
+        "count": 12,
+        "pct": 63.2,
+        "ci_lo": 41.0,
+        "ci_hi": 80.9
+      },
+      "has_og_complete": {
+        "count": 9,
+        "pct": 47.4,
+        "ci_lo": 27.3,
+        "ci_hi": 68.3
+      },
+      "has_visible_phone": {
+        "count": 14,
+        "pct": 73.7,
+        "ci_lo": 51.2,
+        "ci_hi": 88.2
+      },
+      "has_tel_link": {
+        "count": 13,
+        "pct": 68.4,
+        "ci_lo": 46.0,
+        "ci_hi": 84.6
+      },
+      "has_booking_cta": {
+        "count": 8,
+        "pct": 42.1,
+        "ci_lo": 23.1,
+        "ci_hi": 63.7
+      },
+      "has_booking_provider": {
+        "count": 3,
+        "pct": 15.8,
+        "ci_lo": 5.5,
+        "ci_hi": 37.6
+      },
+      "has_visible_address_zip": {
+        "count": 9,
+        "pct": 47.4,
+        "ci_lo": 27.3,
+        "ci_hi": 68.3
+      },
+      "has_pricing_cue": {
+        "count": 12,
+        "pct": 63.2,
+        "ci_lo": 41.0,
+        "ci_hi": 80.9
+      },
+      "has_meta_pixel": {
+        "count": 2,
+        "pct": 10.5,
+        "ci_lo": 2.9,
+        "ci_hi": 31.4
+      },
+      "has_google_ads": {
+        "count": 1,
+        "pct": 5.3,
+        "ci_lo": 0.9,
+        "ci_hi": 24.6
+      },
+      "has_tiktok_pixel": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 16.8
+      },
+      "has_ad_pixel": {
+        "count": 2,
+        "pct": 10.5,
+        "ci_lo": 2.9,
+        "ci_hi": 31.4
+      },
+      "has_session_replay": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 16.8
+      },
+      "has_ga_or_gtm": {
+        "count": 9,
+        "pct": 47.4,
+        "ci_lo": 27.3,
+        "ci_hi": 68.3
+      },
+      "playwright": {
+        "n": 18,
+        "median_nojs_words": 630,
+        "median_rendered_words": 692,
+        "median_js_hidden_word_pct": 0.0,
+        "mean_js_hidden_word_pct": 9.2,
+        "median_retention_pct": 100.0,
+        "severe_js_cliff_pct": 5.6,
+        "cta_js_only_pct": 16.7,
+        "phone_js_only_pct": 0.0,
+        "median_third_party_domains": 7.0,
+        "median_js_requests": 28.0,
+        "runtime_ad_beacon_pct": 33.3,
+        "runtime_replay_pct": 5.6
+      },
+      "platform": "Next.js / React"
+    },
+    {
+      "n": 18,
+      "median_score": 68.6,
+      "mean_score": 68.3,
+      "p25_score": 58.7,
+      "p75_score": 78.2,
+      "tiers": {
+        "ready_75plus": {
+          "count": 6,
+          "pct": 33.3
+        },
+        "partial_50_74": {
+          "count": 10,
+          "pct": 55.6
+        },
+        "poor_under_50": {
+          "count": 2,
+          "pct": 11.1
+        }
+      },
+      "median_words_nojs": 354,
+      "p25_words_nojs": 246,
+      "p75_words_nojs": 404,
+      "median_html_kb": 114.2,
+      "median_signal_ratio_pct": 1.76,
+      "median_ttfb_ms": 393,
+      "median_ext_scripts": 4.0,
+      "median_inline_js_kb": 2.4,
+      "thin_nojs_under_120w": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 17.6
+      },
+      "empty_nojs_under_30w": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 17.6
+      },
+      "has_robots_txt": {
+        "count": 17,
+        "pct": 94.4,
+        "ci_lo": 74.2,
+        "ci_hi": 99.0
+      },
+      "has_sitemap": {
+        "count": 11,
+        "pct": 61.1,
+        "ci_lo": 38.6,
+        "ci_hi": 79.7
+      },
+      "has_llms_txt": {
+        "count": 12,
+        "pct": 66.7,
+        "ci_lo": 43.7,
+        "ci_hi": 83.7
+      },
+      "any_ai_blocked": {
+        "count": 1,
+        "pct": 5.6,
+        "ci_lo": 1.0,
+        "ci_hi": 25.8
+      },
+      "any_ai_explicit_blocked": {
+        "count": 1,
+        "pct": 5.6,
+        "ci_lo": 1.0,
+        "ci_hi": 25.8
+      },
+      "search_ai_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 17.6
+      },
+      "bot_rates": {
+        "GPTBot": {
+          "blocked": 1,
+          "pct": 5.6,
+          "ci_lo": 1.0,
+          "ci_hi": 25.8
+        },
+        "OAI-SearchBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 17.6
+        },
+        "ClaudeBot": {
+          "blocked": 1,
+          "pct": 5.6,
+          "ci_lo": 1.0,
+          "ci_hi": 25.8
+        },
+        "PerplexityBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 17.6
+        },
+        "Google-Extended": {
+          "blocked": 1,
+          "pct": 5.6,
+          "ci_lo": 1.0,
+          "ci_hi": 25.8
+        },
+        "CCBot": {
+          "blocked": 1,
+          "pct": 5.6,
+          "ci_lo": 1.0,
+          "ci_hi": 25.8
+        },
+        "Applebot-Extended": {
+          "blocked": 1,
+          "pct": 5.6,
+          "ci_lo": 1.0,
+          "ci_hi": 25.8
+        },
+        "Bytespider": {
+          "blocked": 1,
+          "pct": 5.6,
+          "ci_lo": 1.0,
+          "ci_hi": 25.8
+        }
+      },
+      "has_any_jsonld": {
+        "count": 12,
+        "pct": 66.7,
+        "ci_lo": 43.7,
+        "ci_hi": 83.7
+      },
+      "has_local_business_schema": {
+        "count": 12,
+        "pct": 66.7,
+        "ci_lo": 43.7,
+        "ci_hi": 83.7
+      },
+      "has_schema_address": {
+        "count": 12,
+        "pct": 66.7,
+        "ci_lo": 43.7,
+        "ci_hi": 83.7
+      },
+      "has_schema_phone": {
+        "count": 6,
+        "pct": 33.3,
+        "ci_lo": 16.3,
+        "ci_hi": 56.3
+      },
+      "has_schema_hours": {
+        "count": 9,
+        "pct": 50.0,
+        "ci_lo": 29.0,
+        "ci_hi": 71.0
+      },
+      "has_schema_geo": {
+        "count": 12,
+        "pct": 66.7,
+        "ci_lo": 43.7,
+        "ci_hi": 83.7
+      },
+      "has_schema_price_range": {
+        "count": 1,
+        "pct": 5.6,
+        "ci_lo": 1.0,
+        "ci_hi": 25.8
+      },
+      "has_schema_area_served": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 17.6
+      },
+      "has_schema_same_as": {
+        "count": 1,
+        "pct": 5.6,
+        "ci_lo": 1.0,
+        "ci_hi": 25.8
+      },
+      "has_faq_schema": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 17.6
+      },
+      "has_service_schema": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 17.6
+      },
+      "mean_entity_completeness_pct": 32.5,
+      "has_h1": {
+        "count": 16,
+        "pct": 88.9,
+        "ci_lo": 67.2,
+        "ci_hi": 96.9
+      },
+      "has_meta_desc": {
+        "count": 13,
+        "pct": 72.2,
+        "ci_lo": 49.1,
+        "ci_hi": 87.5
+      },
+      "has_main_landmark": {
+        "count": 1,
+        "pct": 5.6,
+        "ci_lo": 1.0,
+        "ci_hi": 25.8
+      },
+      "has_canonical": {
+        "count": 11,
+        "pct": 61.1,
+        "ci_lo": 38.6,
+        "ci_hi": 79.7
+      },
+      "has_og_complete": {
+        "count": 16,
+        "pct": 88.9,
+        "ci_lo": 67.2,
+        "ci_hi": 96.9
+      },
+      "has_visible_phone": {
+        "count": 15,
+        "pct": 83.3,
+        "ci_lo": 60.8,
+        "ci_hi": 94.2
+      },
+      "has_tel_link": {
+        "count": 12,
+        "pct": 66.7,
+        "ci_lo": 43.7,
+        "ci_hi": 83.7
+      },
+      "has_booking_cta": {
+        "count": 6,
+        "pct": 33.3,
+        "ci_lo": 16.3,
+        "ci_hi": 56.3
+      },
+      "has_booking_provider": {
+        "count": 4,
+        "pct": 22.2,
+        "ci_lo": 9.0,
+        "ci_hi": 45.2
+      },
+      "has_visible_address_zip": {
+        "count": 7,
+        "pct": 38.9,
+        "ci_lo": 20.3,
+        "ci_hi": 61.4
+      },
+      "has_pricing_cue": {
+        "count": 4,
+        "pct": 22.2,
+        "ci_lo": 9.0,
+        "ci_hi": 45.2
+      },
+      "has_meta_pixel": {
+        "count": 3,
+        "pct": 16.7,
+        "ci_lo": 5.8,
+        "ci_hi": 39.2
+      },
+      "has_google_ads": {
+        "count": 1,
+        "pct": 5.6,
+        "ci_lo": 1.0,
+        "ci_hi": 25.8
+      },
+      "has_tiktok_pixel": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 17.6
+      },
+      "has_ad_pixel": {
+        "count": 4,
+        "pct": 22.2,
+        "ci_lo": 9.0,
+        "ci_hi": 45.2
+      },
+      "has_session_replay": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 17.6
+      },
+      "has_ga_or_gtm": {
+        "count": 11,
+        "pct": 61.1,
+        "ci_lo": 38.6,
+        "ci_hi": 79.7
+      },
+      "playwright": {
+        "n": 18,
+        "median_nojs_words": 354,
+        "median_rendered_words": 326,
+        "median_js_hidden_word_pct": 0.0,
+        "mean_js_hidden_word_pct": 1.3,
+        "median_retention_pct": 100.0,
+        "severe_js_cliff_pct": 0.0,
+        "cta_js_only_pct": 0.0,
+        "phone_js_only_pct": 0.0,
+        "median_third_party_domains": 5.0,
+        "median_js_requests": 42.5,
+        "runtime_ad_beacon_pct": 22.2,
+        "runtime_replay_pct": 0.0
+      },
+      "platform": "GoDaddy"
+    },
+    {
+      "n": 14,
+      "median_score": 72.5,
+      "mean_score": 73.0,
+      "p25_score": 63.2,
+      "p75_score": 80.6,
+      "tiers": {
+        "ready_75plus": {
+          "count": 6,
+          "pct": 42.9
+        },
+        "partial_50_74": {
+          "count": 8,
+          "pct": 57.1
+        },
+        "poor_under_50": {
+          "count": 0,
+          "pct": 0.0
+        }
+      },
+      "median_words_nojs": 1146,
+      "p25_words_nojs": 786,
+      "p75_words_nojs": 1796,
+      "median_html_kb": 124.5,
+      "median_signal_ratio_pct": 4.77,
+      "median_ttfb_ms": 842,
+      "median_ext_scripts": 10.0,
+      "median_inline_js_kb": 21.4,
+      "thin_nojs_under_120w": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 21.5
+      },
+      "empty_nojs_under_30w": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 21.5
+      },
+      "has_robots_txt": {
+        "count": 14,
+        "pct": 100.0,
+        "ci_lo": 78.5,
+        "ci_hi": 100.0
+      },
+      "has_sitemap": {
+        "count": 13,
+        "pct": 92.9,
+        "ci_lo": 68.5,
+        "ci_hi": 98.7
+      },
+      "has_llms_txt": {
+        "count": 5,
+        "pct": 35.7,
+        "ci_lo": 16.3,
+        "ci_hi": 61.2
+      },
+      "any_ai_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 21.5
+      },
+      "any_ai_explicit_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 21.5
+      },
+      "search_ai_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 21.5
+      },
+      "bot_rates": {
+        "GPTBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 21.5
+        },
+        "OAI-SearchBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 21.5
+        },
+        "ClaudeBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 21.5
+        },
+        "PerplexityBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 21.5
+        },
+        "Google-Extended": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 21.5
+        },
+        "CCBot": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 21.5
+        },
+        "Applebot-Extended": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 21.5
+        },
+        "Bytespider": {
+          "blocked": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 21.5
+        }
+      },
+      "has_any_jsonld": {
+        "count": 9,
+        "pct": 64.3,
+        "ci_lo": 38.8,
+        "ci_hi": 83.7
+      },
+      "has_local_business_schema": {
+        "count": 5,
+        "pct": 35.7,
+        "ci_lo": 16.3,
+        "ci_hi": 61.2
+      },
+      "has_schema_address": {
+        "count": 6,
+        "pct": 42.9,
+        "ci_lo": 21.4,
+        "ci_hi": 67.4
+      },
+      "has_schema_phone": {
+        "count": 6,
+        "pct": 42.9,
+        "ci_lo": 21.4,
+        "ci_hi": 67.4
+      },
+      "has_schema_hours": {
+        "count": 3,
+        "pct": 21.4,
+        "ci_lo": 7.6,
+        "ci_hi": 47.6
+      },
+      "has_schema_geo": {
+        "count": 2,
+        "pct": 14.3,
+        "ci_lo": 4.0,
+        "ci_hi": 39.9
+      },
+      "has_schema_price_range": {
+        "count": 4,
+        "pct": 28.6,
+        "ci_lo": 11.7,
+        "ci_hi": 54.6
+      },
+      "has_schema_area_served": {
+        "count": 7,
+        "pct": 50.0,
+        "ci_lo": 26.8,
+        "ci_hi": 73.2
+      },
+      "has_schema_same_as": {
+        "count": 8,
+        "pct": 57.1,
+        "ci_lo": 32.6,
+        "ci_hi": 78.6
+      },
+      "has_faq_schema": {
+        "count": 2,
+        "pct": 14.3,
+        "ci_lo": 4.0,
+        "ci_hi": 39.9
+      },
+      "has_service_schema": {
+        "count": 3,
+        "pct": 21.4,
+        "ci_lo": 7.6,
+        "ci_hi": 47.6
+      },
+      "mean_entity_completeness_pct": 26.5,
+      "has_h1": {
+        "count": 12,
+        "pct": 85.7,
+        "ci_lo": 60.1,
+        "ci_hi": 96.0
+      },
+      "has_meta_desc": {
+        "count": 14,
+        "pct": 100.0,
+        "ci_lo": 78.5,
+        "ci_hi": 100.0
+      },
+      "has_main_landmark": {
+        "count": 8,
+        "pct": 57.1,
+        "ci_lo": 32.6,
+        "ci_hi": 78.6
+      },
+      "has_canonical": {
+        "count": 10,
+        "pct": 71.4,
+        "ci_lo": 45.4,
+        "ci_hi": 88.3
+      },
+      "has_og_complete": {
+        "count": 10,
+        "pct": 71.4,
+        "ci_lo": 45.4,
+        "ci_hi": 88.3
+      },
+      "has_visible_phone": {
+        "count": 6,
+        "pct": 42.9,
+        "ci_lo": 21.4,
+        "ci_hi": 67.4
+      },
+      "has_tel_link": {
+        "count": 5,
+        "pct": 35.7,
+        "ci_lo": 16.3,
+        "ci_hi": 61.2
+      },
+      "has_booking_cta": {
+        "count": 8,
+        "pct": 57.1,
+        "ci_lo": 32.6,
+        "ci_hi": 78.6
+      },
+      "has_booking_provider": {
+        "count": 1,
+        "pct": 7.1,
+        "ci_lo": 1.3,
+        "ci_hi": 31.5
+      },
+      "has_visible_address_zip": {
+        "count": 6,
+        "pct": 42.9,
+        "ci_lo": 21.4,
+        "ci_hi": 67.4
+      },
+      "has_pricing_cue": {
+        "count": 14,
+        "pct": 100.0,
+        "ci_lo": 78.5,
+        "ci_hi": 100.0
+      },
+      "has_meta_pixel": {
+        "count": 3,
+        "pct": 21.4,
+        "ci_lo": 7.6,
+        "ci_hi": 47.6
+      },
+      "has_google_ads": {
+        "count": 1,
+        "pct": 7.1,
+        "ci_lo": 1.3,
+        "ci_hi": 31.5
+      },
+      "has_tiktok_pixel": {
+        "count": 1,
+        "pct": 7.1,
+        "ci_lo": 1.3,
+        "ci_hi": 31.5
+      },
+      "has_ad_pixel": {
+        "count": 4,
+        "pct": 28.6,
+        "ci_lo": 11.7,
+        "ci_hi": 54.6
+      },
+      "has_session_replay": {
+        "count": 1,
+        "pct": 7.1,
+        "ci_lo": 1.3,
+        "ci_hi": 31.5
+      },
+      "has_ga_or_gtm": {
+        "count": 12,
+        "pct": 85.7,
+        "ci_lo": 60.1,
+        "ci_hi": 96.0
+      },
+      "playwright": {
+        "n": 14,
+        "median_nojs_words": 1146,
+        "median_rendered_words": 1003,
+        "median_js_hidden_word_pct": 0.0,
+        "mean_js_hidden_word_pct": 2.3,
+        "median_retention_pct": 100.0,
+        "severe_js_cliff_pct": 0.0,
+        "cta_js_only_pct": 11.1,
+        "phone_js_only_pct": 0.0,
+        "median_third_party_domains": 18.5,
+        "median_js_requests": 37.0,
+        "runtime_ad_beacon_pct": 71.4,
+        "runtime_replay_pct": 28.6
+      },
+      "platform": "Webflow"
+    }
+  ],
+  "verticals": [
+    {
+      "n": 208,
+      "median_score": 64.5,
+      "mean_score": 63.9,
+      "p25_score": 54.5,
+      "p75_score": 76.5,
+      "tiers": {
+        "ready_75plus": {
+          "count": 57,
+          "pct": 27.4
+        },
+        "partial_50_74": {
+          "count": 114,
+          "pct": 54.8
+        },
+        "poor_under_50": {
+          "count": 37,
+          "pct": 17.8
+        }
+      },
+      "median_words_nojs": 334,
+      "p25_words_nojs": 144,
+      "p75_words_nojs": 672,
+      "median_html_kb": 139.9,
+      "median_signal_ratio_pct": 1.29,
+      "median_ttfb_ms": 817,
+      "median_ext_scripts": 11.0,
+      "median_inline_js_kb": 34.0,
+      "thin_nojs_under_120w": {
+        "count": 39,
+        "pct": 18.8,
+        "ci_lo": 14.0,
+        "ci_hi": 24.6
+      },
+      "empty_nojs_under_30w": {
+        "count": 19,
+        "pct": 9.1,
+        "ci_lo": 5.9,
+        "ci_hi": 13.8
+      },
+      "has_robots_txt": {
+        "count": 185,
+        "pct": 88.9,
+        "ci_lo": 84.0,
+        "ci_hi": 92.5
+      },
+      "has_sitemap": {
+        "count": 152,
+        "pct": 73.1,
+        "ci_lo": 66.7,
+        "ci_hi": 78.6
+      },
+      "has_llms_txt": {
+        "count": 45,
+        "pct": 21.6,
+        "ci_lo": 16.6,
+        "ci_hi": 27.7
+      },
+      "any_ai_blocked": {
+        "count": 3,
+        "pct": 1.4,
+        "ci_lo": 0.5,
+        "ci_hi": 4.2
+      },
+      "any_ai_explicit_blocked": {
+        "count": 2,
+        "pct": 1.0,
+        "ci_lo": 0.3,
+        "ci_hi": 3.4
+      },
+      "search_ai_blocked": {
+        "count": 1,
+        "pct": 0.5,
+        "ci_lo": 0.1,
+        "ci_hi": 2.7
+      },
+      "bot_rates": {
+        "GPTBot": {
+          "blocked": 3,
+          "pct": 1.4,
+          "ci_lo": 0.5,
+          "ci_hi": 4.2
+        },
+        "OAI-SearchBot": {
+          "blocked": 1,
+          "pct": 0.5,
+          "ci_lo": 0.1,
+          "ci_hi": 2.7
+        },
+        "ClaudeBot": {
+          "blocked": 3,
+          "pct": 1.4,
+          "ci_lo": 0.5,
+          "ci_hi": 4.2
+        },
+        "PerplexityBot": {
+          "blocked": 1,
+          "pct": 0.5,
+          "ci_lo": 0.1,
+          "ci_hi": 2.7
+        },
+        "Google-Extended": {
+          "blocked": 3,
+          "pct": 1.4,
+          "ci_lo": 0.5,
+          "ci_hi": 4.2
+        },
+        "CCBot": {
+          "blocked": 3,
+          "pct": 1.4,
+          "ci_lo": 0.5,
+          "ci_hi": 4.2
+        },
+        "Applebot-Extended": {
+          "blocked": 3,
+          "pct": 1.4,
+          "ci_lo": 0.5,
+          "ci_hi": 4.2
+        },
+        "Bytespider": {
+          "blocked": 3,
+          "pct": 1.4,
+          "ci_lo": 0.5,
+          "ci_hi": 4.2
+        }
+      },
+      "has_any_jsonld": {
+        "count": 142,
+        "pct": 68.3,
+        "ci_lo": 61.7,
+        "ci_hi": 74.2
+      },
+      "has_local_business_schema": {
+        "count": 76,
+        "pct": 36.5,
+        "ci_lo": 30.3,
+        "ci_hi": 43.3
+      },
+      "has_schema_address": {
+        "count": 69,
+        "pct": 33.2,
+        "ci_lo": 27.1,
+        "ci_hi": 39.8
+      },
+      "has_schema_phone": {
+        "count": 70,
+        "pct": 33.7,
+        "ci_lo": 27.6,
+        "ci_hi": 40.3
+      },
+      "has_schema_hours": {
+        "count": 51,
+        "pct": 24.5,
+        "ci_lo": 19.2,
+        "ci_hi": 30.8
+      },
+      "has_schema_geo": {
+        "count": 19,
+        "pct": 9.1,
+        "ci_lo": 5.9,
+        "ci_hi": 13.8
+      },
+      "has_schema_price_range": {
+        "count": 18,
+        "pct": 8.7,
+        "ci_lo": 5.5,
+        "ci_hi": 13.3
+      },
+      "has_schema_area_served": {
+        "count": 15,
+        "pct": 7.2,
+        "ci_lo": 4.4,
+        "ci_hi": 11.6
+      },
+      "has_schema_same_as": {
+        "count": 59,
+        "pct": 28.4,
+        "ci_lo": 22.7,
+        "ci_hi": 34.8
+      },
+      "has_faq_schema": {
+        "count": 8,
+        "pct": 3.8,
+        "ci_lo": 2.0,
+        "ci_hi": 7.4
+      },
+      "has_service_schema": {
+        "count": 13,
+        "pct": 6.2,
+        "ci_lo": 3.7,
+        "ci_hi": 10.4
+      },
+      "mean_entity_completeness_pct": 19.3,
+      "has_h1": {
+        "count": 137,
+        "pct": 65.9,
+        "ci_lo": 59.2,
+        "ci_hi": 72.0
+      },
+      "has_meta_desc": {
+        "count": 152,
+        "pct": 73.1,
+        "ci_lo": 66.7,
+        "ci_hi": 78.6
+      },
+      "has_main_landmark": {
+        "count": 124,
+        "pct": 59.6,
+        "ci_lo": 52.8,
+        "ci_hi": 66.1
+      },
+      "has_canonical": {
+        "count": 163,
+        "pct": 78.4,
+        "ci_lo": 72.3,
+        "ci_hi": 83.4
+      },
+      "has_og_complete": {
+        "count": 110,
+        "pct": 52.9,
+        "ci_lo": 46.1,
+        "ci_hi": 59.6
+      },
+      "has_visible_phone": {
+        "count": 126,
+        "pct": 60.6,
+        "ci_lo": 53.8,
+        "ci_hi": 67.0
+      },
+      "has_tel_link": {
+        "count": 78,
+        "pct": 37.5,
+        "ci_lo": 31.2,
+        "ci_hi": 44.2
+      },
+      "has_booking_cta": {
+        "count": 109,
+        "pct": 52.4,
+        "ci_lo": 45.6,
+        "ci_hi": 59.1
+      },
+      "has_booking_provider": {
+        "count": 49,
+        "pct": 23.6,
+        "ci_lo": 18.3,
+        "ci_hi": 29.8
+      },
+      "has_visible_address_zip": {
+        "count": 98,
+        "pct": 47.1,
+        "ci_lo": 40.4,
+        "ci_hi": 53.9
+      },
+      "has_pricing_cue": {
+        "count": 134,
+        "pct": 64.4,
+        "ci_lo": 57.7,
+        "ci_hi": 70.6
+      },
+      "has_meta_pixel": {
+        "count": 25,
+        "pct": 12.0,
+        "ci_lo": 8.3,
+        "ci_hi": 17.1
+      },
+      "has_google_ads": {
+        "count": 16,
+        "pct": 7.7,
+        "ci_lo": 4.8,
+        "ci_hi": 12.1
+      },
+      "has_tiktok_pixel": {
+        "count": 2,
+        "pct": 1.0,
+        "ci_lo": 0.3,
+        "ci_hi": 3.4
+      },
+      "has_ad_pixel": {
+        "count": 34,
+        "pct": 16.3,
+        "ci_lo": 11.9,
+        "ci_hi": 22.0
+      },
+      "has_session_replay": {
+        "count": 7,
+        "pct": 3.4,
+        "ci_lo": 1.6,
+        "ci_hi": 6.8
+      },
+      "has_ga_or_gtm": {
+        "count": 81,
+        "pct": 38.9,
+        "ci_lo": 32.6,
+        "ci_hi": 45.7
+      },
+      "playwright": {
+        "n": 40,
+        "median_nojs_words": 286,
+        "median_rendered_words": 268,
+        "median_js_hidden_word_pct": 0.0,
+        "mean_js_hidden_word_pct": 8.3,
+        "median_retention_pct": 100.0,
+        "severe_js_cliff_pct": 7.5,
+        "cta_js_only_pct": 4.8,
+        "phone_js_only_pct": 6.9,
+        "median_third_party_domains": 6.0,
+        "median_js_requests": 45.0,
+        "runtime_ad_beacon_pct": 32.5,
+        "runtime_replay_pct": 15.0
+      },
+      "vertical": "beauty_wellness",
+      "label": "Beauty, Med Spas & Wellness"
+    },
+    {
+      "n": 206,
+      "median_score": 60.0,
+      "mean_score": 59.0,
+      "p25_score": 51.0,
+      "p75_score": 68.8,
+      "tiers": {
+        "ready_75plus": {
+          "count": 25,
+          "pct": 12.1
+        },
+        "partial_50_74": {
+          "count": 133,
+          "pct": 64.6
+        },
+        "poor_under_50": {
+          "count": 48,
+          "pct": 23.3
+        }
+      },
+      "median_words_nojs": 385,
+      "p25_words_nojs": 174,
+      "p75_words_nojs": 825,
+      "median_html_kb": 160.0,
+      "median_signal_ratio_pct": 1.35,
+      "median_ttfb_ms": 865,
+      "median_ext_scripts": 14.0,
+      "median_inline_js_kb": 38.4,
+      "thin_nojs_under_120w": {
+        "count": 39,
+        "pct": 18.9,
+        "ci_lo": 14.2,
+        "ci_hi": 24.8
+      },
+      "empty_nojs_under_30w": {
+        "count": 20,
+        "pct": 9.7,
+        "ci_lo": 6.4,
+        "ci_hi": 14.5
+      },
+      "has_robots_txt": {
+        "count": 190,
+        "pct": 92.2,
+        "ci_lo": 87.8,
+        "ci_hi": 95.2
+      },
+      "has_sitemap": {
+        "count": 173,
+        "pct": 84.0,
+        "ci_lo": 78.4,
+        "ci_hi": 88.4
+      },
+      "has_llms_txt": {
+        "count": 76,
+        "pct": 36.9,
+        "ci_lo": 30.6,
+        "ci_hi": 43.7
+      },
+      "any_ai_blocked": {
+        "count": 13,
+        "pct": 6.3,
+        "ci_lo": 3.7,
+        "ci_hi": 10.5
+      },
+      "any_ai_explicit_blocked": {
+        "count": 13,
+        "pct": 6.3,
+        "ci_lo": 3.7,
+        "ci_hi": 10.5
+      },
+      "search_ai_blocked": {
+        "count": 1,
+        "pct": 0.5,
+        "ci_lo": 0.1,
+        "ci_hi": 2.7
+      },
+      "bot_rates": {
+        "GPTBot": {
+          "blocked": 12,
+          "pct": 5.8,
+          "ci_lo": 3.4,
+          "ci_hi": 9.9
+        },
+        "OAI-SearchBot": {
+          "blocked": 1,
+          "pct": 0.5,
+          "ci_lo": 0.1,
+          "ci_hi": 2.7
+        },
+        "ClaudeBot": {
+          "blocked": 11,
+          "pct": 5.3,
+          "ci_lo": 3.0,
+          "ci_hi": 9.3
+        },
+        "PerplexityBot": {
+          "blocked": 1,
+          "pct": 0.5,
+          "ci_lo": 0.1,
+          "ci_hi": 2.7
+        },
+        "Google-Extended": {
+          "blocked": 11,
+          "pct": 5.3,
+          "ci_lo": 3.0,
+          "ci_hi": 9.3
+        },
+        "CCBot": {
+          "blocked": 13,
+          "pct": 6.3,
+          "ci_lo": 3.7,
+          "ci_hi": 10.5
+        },
+        "Applebot-Extended": {
+          "blocked": 10,
+          "pct": 4.9,
+          "ci_lo": 2.7,
+          "ci_hi": 8.7
+        },
+        "Bytespider": {
+          "blocked": 10,
+          "pct": 4.9,
+          "ci_lo": 2.7,
+          "ci_hi": 8.7
+        }
+      },
+      "has_any_jsonld": {
+        "count": 110,
+        "pct": 53.4,
+        "ci_lo": 46.6,
+        "ci_hi": 60.1
+      },
+      "has_local_business_schema": {
+        "count": 46,
+        "pct": 22.3,
+        "ci_lo": 17.2,
+        "ci_hi": 28.5
+      },
+      "has_schema_address": {
+        "count": 43,
+        "pct": 20.9,
+        "ci_lo": 15.9,
+        "ci_hi": 26.9
+      },
+      "has_schema_phone": {
+        "count": 41,
+        "pct": 19.9,
+        "ci_lo": 15.0,
+        "ci_hi": 25.9
+      },
+      "has_schema_hours": {
+        "count": 28,
+        "pct": 13.6,
+        "ci_lo": 9.6,
+        "ci_hi": 18.9
+      },
+      "has_schema_geo": {
+        "count": 12,
+        "pct": 5.8,
+        "ci_lo": 3.4,
+        "ci_hi": 9.9
+      },
+      "has_schema_price_range": {
+        "count": 10,
+        "pct": 4.9,
+        "ci_lo": 2.7,
+        "ci_hi": 8.7
+      },
+      "has_schema_area_served": {
+        "count": 8,
+        "pct": 3.9,
+        "ci_lo": 2.0,
+        "ci_hi": 7.5
+      },
+      "has_schema_same_as": {
+        "count": 54,
+        "pct": 26.2,
+        "ci_lo": 20.7,
+        "ci_hi": 32.6
+      },
+      "has_faq_schema": {
+        "count": 1,
+        "pct": 0.5,
+        "ci_lo": 0.1,
+        "ci_hi": 2.7
+      },
+      "has_service_schema": {
+        "count": 2,
+        "pct": 1.0,
+        "ci_lo": 0.3,
+        "ci_hi": 3.5
+      },
+      "mean_entity_completeness_pct": 13.0,
+      "has_h1": {
+        "count": 110,
+        "pct": 53.4,
+        "ci_lo": 46.6,
+        "ci_hi": 60.1
+      },
+      "has_meta_desc": {
+        "count": 142,
+        "pct": 68.9,
+        "ci_lo": 62.3,
+        "ci_hi": 74.9
+      },
+      "has_main_landmark": {
+        "count": 119,
+        "pct": 57.8,
+        "ci_lo": 50.9,
+        "ci_hi": 64.3
+      },
+      "has_canonical": {
+        "count": 157,
+        "pct": 76.2,
+        "ci_lo": 70.0,
+        "ci_hi": 81.5
+      },
+      "has_og_complete": {
+        "count": 103,
+        "pct": 50.0,
+        "ci_lo": 43.2,
+        "ci_hi": 56.8
+      },
+      "has_visible_phone": {
+        "count": 114,
+        "pct": 55.3,
+        "ci_lo": 48.5,
+        "ci_hi": 62.0
+      },
+      "has_tel_link": {
+        "count": 55,
+        "pct": 26.7,
+        "ci_lo": 21.1,
+        "ci_hi": 33.1
+      },
+      "has_booking_cta": {
+        "count": 30,
+        "pct": 14.6,
+        "ci_lo": 10.4,
+        "ci_hi": 20.0
+      },
+      "has_booking_provider": {
+        "count": 10,
+        "pct": 4.9,
+        "ci_lo": 2.7,
+        "ci_hi": 8.7
+      },
+      "has_visible_address_zip": {
+        "count": 101,
+        "pct": 49.0,
+        "ci_lo": 42.3,
+        "ci_hi": 55.8
+      },
+      "has_pricing_cue": {
+        "count": 134,
+        "pct": 65.0,
+        "ci_lo": 58.3,
+        "ci_hi": 71.2
+      },
+      "has_meta_pixel": {
+        "count": 17,
+        "pct": 8.3,
+        "ci_lo": 5.2,
+        "ci_hi": 12.8
+      },
+      "has_google_ads": {
+        "count": 28,
+        "pct": 13.6,
+        "ci_lo": 9.6,
+        "ci_hi": 18.9
+      },
+      "has_tiktok_pixel": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 1.8
+      },
+      "has_ad_pixel": {
+        "count": 40,
+        "pct": 19.4,
+        "ci_lo": 14.6,
+        "ci_hi": 25.4
+      },
+      "has_session_replay": {
+        "count": 8,
+        "pct": 3.9,
+        "ci_lo": 2.0,
+        "ci_hi": 7.5
+      },
+      "has_ga_or_gtm": {
+        "count": 77,
+        "pct": 37.4,
+        "ci_lo": 31.1,
+        "ci_hi": 44.2
+      },
+      "playwright": {
+        "n": 30,
+        "median_nojs_words": 336,
+        "median_rendered_words": 301,
+        "median_js_hidden_word_pct": 0.0,
+        "mean_js_hidden_word_pct": 10.6,
+        "median_retention_pct": 100.0,
+        "severe_js_cliff_pct": 10.0,
+        "cta_js_only_pct": 0.0,
+        "phone_js_only_pct": 5.6,
+        "median_third_party_domains": 8.0,
+        "median_js_requests": 62.0,
+        "runtime_ad_beacon_pct": 50.0,
+        "runtime_replay_pct": 10.0
+      },
+      "vertical": "local_retail_hospitality",
+      "label": "Local Retail & Specialty"
+    },
+    {
+      "n": 197,
+      "median_score": 76.0,
+      "mean_score": 73.5,
+      "p25_score": 63.7,
+      "p75_score": 86.9,
+      "tiers": {
+        "ready_75plus": {
+          "count": 102,
+          "pct": 51.8
+        },
+        "partial_50_74": {
+          "count": 80,
+          "pct": 40.6
+        },
+        "poor_under_50": {
+          "count": 15,
+          "pct": 7.6
+        }
+      },
+      "median_words_nojs": 808,
+      "p25_words_nojs": 419,
+      "p75_words_nojs": 1299,
+      "median_html_kb": 121.4,
+      "median_signal_ratio_pct": 4.03,
+      "median_ttfb_ms": 996,
+      "median_ext_scripts": 10.0,
+      "median_inline_js_kb": 15.4,
+      "thin_nojs_under_120w": {
+        "count": 9,
+        "pct": 4.6,
+        "ci_lo": 2.4,
+        "ci_hi": 8.5
+      },
+      "empty_nojs_under_30w": {
+        "count": 5,
+        "pct": 2.5,
+        "ci_lo": 1.1,
+        "ci_hi": 5.8
+      },
+      "has_robots_txt": {
+        "count": 185,
+        "pct": 93.9,
+        "ci_lo": 89.7,
+        "ci_hi": 96.5
+      },
+      "has_sitemap": {
+        "count": 153,
+        "pct": 77.7,
+        "ci_lo": 71.4,
+        "ci_hi": 82.9
+      },
+      "has_llms_txt": {
+        "count": 50,
+        "pct": 25.4,
+        "ci_lo": 19.8,
+        "ci_hi": 31.9
+      },
+      "any_ai_blocked": {
+        "count": 23,
+        "pct": 11.7,
+        "ci_lo": 7.9,
+        "ci_hi": 16.9
+      },
+      "any_ai_explicit_blocked": {
+        "count": 17,
+        "pct": 8.6,
+        "ci_lo": 5.5,
+        "ci_hi": 13.4
+      },
+      "search_ai_blocked": {
+        "count": 2,
+        "pct": 1.0,
+        "ci_lo": 0.3,
+        "ci_hi": 3.6
+      },
+      "bot_rates": {
+        "GPTBot": {
+          "blocked": 11,
+          "pct": 5.6,
+          "ci_lo": 3.1,
+          "ci_hi": 9.7
+        },
+        "OAI-SearchBot": {
+          "blocked": 2,
+          "pct": 1.0,
+          "ci_lo": 0.3,
+          "ci_hi": 3.6
+        },
+        "ClaudeBot": {
+          "blocked": 12,
+          "pct": 6.1,
+          "ci_lo": 3.5,
+          "ci_hi": 10.3
+        },
+        "PerplexityBot": {
+          "blocked": 2,
+          "pct": 1.0,
+          "ci_lo": 0.3,
+          "ci_hi": 3.6
+        },
+        "Google-Extended": {
+          "blocked": 8,
+          "pct": 4.1,
+          "ci_lo": 2.1,
+          "ci_hi": 7.8
+        },
+        "CCBot": {
+          "blocked": 12,
+          "pct": 6.1,
+          "ci_lo": 3.5,
+          "ci_hi": 10.3
+        },
+        "Applebot-Extended": {
+          "blocked": 12,
+          "pct": 6.1,
+          "ci_lo": 3.5,
+          "ci_hi": 10.3
+        },
+        "Bytespider": {
+          "blocked": 23,
+          "pct": 11.7,
+          "ci_lo": 7.9,
+          "ci_hi": 16.9
+        }
+      },
+      "has_any_jsonld": {
+        "count": 151,
+        "pct": 76.6,
+        "ci_lo": 70.3,
+        "ci_hi": 82.0
+      },
+      "has_local_business_schema": {
+        "count": 96,
+        "pct": 48.7,
+        "ci_lo": 41.8,
+        "ci_hi": 55.7
+      },
+      "has_schema_address": {
+        "count": 98,
+        "pct": 49.7,
+        "ci_lo": 42.8,
+        "ci_hi": 56.7
+      },
+      "has_schema_phone": {
+        "count": 100,
+        "pct": 50.8,
+        "ci_lo": 43.8,
+        "ci_hi": 57.7
+      },
+      "has_schema_hours": {
+        "count": 68,
+        "pct": 34.5,
+        "ci_lo": 28.2,
+        "ci_hi": 41.4
+      },
+      "has_schema_geo": {
+        "count": 55,
+        "pct": 27.9,
+        "ci_lo": 22.1,
+        "ci_hi": 34.6
+      },
+      "has_schema_price_range": {
+        "count": 54,
+        "pct": 27.4,
+        "ci_lo": 21.7,
+        "ci_hi": 34.0
+      },
+      "has_schema_area_served": {
+        "count": 35,
+        "pct": 17.8,
+        "ci_lo": 13.1,
+        "ci_hi": 23.7
+      },
+      "has_schema_same_as": {
+        "count": 91,
+        "pct": 46.2,
+        "ci_lo": 39.4,
+        "ci_hi": 53.2
+      },
+      "has_faq_schema": {
+        "count": 8,
+        "pct": 4.1,
+        "ci_lo": 2.1,
+        "ci_hi": 7.8
+      },
+      "has_service_schema": {
+        "count": 19,
+        "pct": 9.6,
+        "ci_lo": 6.3,
+        "ci_hi": 14.6
+      },
+      "mean_entity_completeness_pct": 35.3,
+      "has_h1": {
+        "count": 150,
+        "pct": 76.1,
+        "ci_lo": 69.7,
+        "ci_hi": 81.6
+      },
+      "has_meta_desc": {
+        "count": 164,
+        "pct": 83.2,
+        "ci_lo": 77.4,
+        "ci_hi": 87.8
+      },
+      "has_main_landmark": {
+        "count": 91,
+        "pct": 46.2,
+        "ci_lo": 39.4,
+        "ci_hi": 53.2
+      },
+      "has_canonical": {
+        "count": 167,
+        "pct": 84.8,
+        "ci_lo": 79.1,
+        "ci_hi": 89.1
+      },
+      "has_og_complete": {
+        "count": 107,
+        "pct": 54.3,
+        "ci_lo": 47.3,
+        "ci_hi": 61.1
+      },
+      "has_visible_phone": {
+        "count": 168,
+        "pct": 85.3,
+        "ci_lo": 79.7,
+        "ci_hi": 89.6
+      },
+      "has_tel_link": {
+        "count": 141,
+        "pct": 71.6,
+        "ci_lo": 64.9,
+        "ci_hi": 77.4
+      },
+      "has_booking_cta": {
+        "count": 127,
+        "pct": 64.5,
+        "ci_lo": 57.6,
+        "ci_hi": 70.8
+      },
+      "has_booking_provider": {
+        "count": 17,
+        "pct": 8.6,
+        "ci_lo": 5.5,
+        "ci_hi": 13.4
+      },
+      "has_visible_address_zip": {
+        "count": 131,
+        "pct": 66.5,
+        "ci_lo": 59.6,
+        "ci_hi": 72.7
+      },
+      "has_pricing_cue": {
+        "count": 148,
+        "pct": 75.1,
+        "ci_lo": 68.6,
+        "ci_hi": 80.6
+      },
+      "has_meta_pixel": {
+        "count": 19,
+        "pct": 9.6,
+        "ci_lo": 6.3,
+        "ci_hi": 14.6
+      },
+      "has_google_ads": {
+        "count": 26,
+        "pct": 13.2,
+        "ci_lo": 9.2,
+        "ci_hi": 18.6
+      },
+      "has_tiktok_pixel": {
+        "count": 1,
+        "pct": 0.5,
+        "ci_lo": 0.1,
+        "ci_hi": 2.8
+      },
+      "has_ad_pixel": {
+        "count": 38,
+        "pct": 19.3,
+        "ci_lo": 14.4,
+        "ci_hi": 25.4
+      },
+      "has_session_replay": {
+        "count": 8,
+        "pct": 4.1,
+        "ci_lo": 2.1,
+        "ci_hi": 7.8
+      },
+      "has_ga_or_gtm": {
+        "count": 129,
+        "pct": 65.5,
+        "ci_lo": 58.6,
+        "ci_hi": 71.8
+      },
+      "playwright": {
+        "n": 28,
+        "median_nojs_words": 691,
+        "median_rendered_words": 558,
+        "median_js_hidden_word_pct": 0.0,
+        "mean_js_hidden_word_pct": 1.3,
+        "median_retention_pct": 100.0,
+        "severe_js_cliff_pct": 0.0,
+        "cta_js_only_pct": 7.1,
+        "phone_js_only_pct": 0.0,
+        "median_third_party_domains": 8.0,
+        "median_js_requests": 32.0,
+        "runtime_ad_beacon_pct": 32.1,
+        "runtime_replay_pct": 7.1
+      },
+      "vertical": "healthcare_therapy",
+      "label": "Healthcare & Therapy"
+    },
+    {
+      "n": 187,
+      "median_score": 66.4,
+      "mean_score": 66.5,
+      "p25_score": 56.0,
+      "p75_score": 78.5,
+      "tiers": {
+        "ready_75plus": {
+          "count": 61,
+          "pct": 32.6
+        },
+        "partial_50_74": {
+          "count": 99,
+          "pct": 52.9
+        },
+        "poor_under_50": {
+          "count": 27,
+          "pct": 14.4
+        }
+      },
+      "median_words_nojs": 580,
+      "p25_words_nojs": 260,
+      "p75_words_nojs": 1110,
+      "median_html_kb": 156.3,
+      "median_signal_ratio_pct": 2.29,
+      "median_ttfb_ms": 842,
+      "median_ext_scripts": 11.0,
+      "median_inline_js_kb": 23.0,
+      "thin_nojs_under_120w": {
+        "count": 20,
+        "pct": 10.7,
+        "ci_lo": 7.0,
+        "ci_hi": 15.9
+      },
+      "empty_nojs_under_30w": {
+        "count": 11,
+        "pct": 5.9,
+        "ci_lo": 3.3,
+        "ci_hi": 10.2
+      },
+      "has_robots_txt": {
+        "count": 176,
+        "pct": 94.1,
+        "ci_lo": 89.8,
+        "ci_hi": 96.7
+      },
+      "has_sitemap": {
+        "count": 140,
+        "pct": 74.9,
+        "ci_lo": 68.2,
+        "ci_hi": 80.5
+      },
+      "has_llms_txt": {
+        "count": 60,
+        "pct": 32.1,
+        "ci_lo": 25.8,
+        "ci_hi": 39.1
+      },
+      "any_ai_blocked": {
+        "count": 9,
+        "pct": 4.8,
+        "ci_lo": 2.6,
+        "ci_hi": 8.9
+      },
+      "any_ai_explicit_blocked": {
+        "count": 6,
+        "pct": 3.2,
+        "ci_lo": 1.5,
+        "ci_hi": 6.8
+      },
+      "search_ai_blocked": {
+        "count": 4,
+        "pct": 2.1,
+        "ci_lo": 0.8,
+        "ci_hi": 5.4
+      },
+      "bot_rates": {
+        "GPTBot": {
+          "blocked": 9,
+          "pct": 4.8,
+          "ci_lo": 2.6,
+          "ci_hi": 8.9
+        },
+        "OAI-SearchBot": {
+          "blocked": 4,
+          "pct": 2.1,
+          "ci_lo": 0.8,
+          "ci_hi": 5.4
+        },
+        "ClaudeBot": {
+          "blocked": 9,
+          "pct": 4.8,
+          "ci_lo": 2.6,
+          "ci_hi": 8.9
+        },
+        "PerplexityBot": {
+          "blocked": 4,
+          "pct": 2.1,
+          "ci_lo": 0.8,
+          "ci_hi": 5.4
+        },
+        "Google-Extended": {
+          "blocked": 8,
+          "pct": 4.3,
+          "ci_lo": 2.2,
+          "ci_hi": 8.2
+        },
+        "CCBot": {
+          "blocked": 9,
+          "pct": 4.8,
+          "ci_lo": 2.6,
+          "ci_hi": 8.9
+        },
+        "Applebot-Extended": {
+          "blocked": 9,
+          "pct": 4.8,
+          "ci_lo": 2.6,
+          "ci_hi": 8.9
+        },
+        "Bytespider": {
+          "blocked": 9,
+          "pct": 4.8,
+          "ci_lo": 2.6,
+          "ci_hi": 8.9
+        }
+      },
+      "has_any_jsonld": {
+        "count": 137,
+        "pct": 73.3,
+        "ci_lo": 66.5,
+        "ci_hi": 79.1
+      },
+      "has_local_business_schema": {
+        "count": 69,
+        "pct": 36.9,
+        "ci_lo": 30.3,
+        "ci_hi": 44.0
+      },
+      "has_schema_address": {
+        "count": 75,
+        "pct": 40.1,
+        "ci_lo": 33.3,
+        "ci_hi": 47.3
+      },
+      "has_schema_phone": {
+        "count": 70,
+        "pct": 37.4,
+        "ci_lo": 30.8,
+        "ci_hi": 44.6
+      },
+      "has_schema_hours": {
+        "count": 55,
+        "pct": 29.4,
+        "ci_lo": 23.3,
+        "ci_hi": 36.3
+      },
+      "has_schema_geo": {
+        "count": 39,
+        "pct": 20.9,
+        "ci_lo": 15.6,
+        "ci_hi": 27.2
+      },
+      "has_schema_price_range": {
+        "count": 30,
+        "pct": 16.0,
+        "ci_lo": 11.5,
+        "ci_hi": 22.0
+      },
+      "has_schema_area_served": {
+        "count": 33,
+        "pct": 17.6,
+        "ci_lo": 12.9,
+        "ci_hi": 23.7
+      },
+      "has_schema_same_as": {
+        "count": 79,
+        "pct": 42.2,
+        "ci_lo": 35.4,
+        "ci_hi": 49.4
+      },
+      "has_faq_schema": {
+        "count": 14,
+        "pct": 7.5,
+        "ci_lo": 4.5,
+        "ci_hi": 12.2
+      },
+      "has_service_schema": {
+        "count": 28,
+        "pct": 15.0,
+        "ci_lo": 10.6,
+        "ci_hi": 20.8
+      },
+      "mean_entity_completeness_pct": 27.3,
+      "has_h1": {
+        "count": 126,
+        "pct": 67.4,
+        "ci_lo": 60.4,
+        "ci_hi": 73.7
+      },
+      "has_meta_desc": {
+        "count": 138,
+        "pct": 73.8,
+        "ci_lo": 67.1,
+        "ci_hi": 79.6
+      },
+      "has_main_landmark": {
+        "count": 108,
+        "pct": 57.8,
+        "ci_lo": 50.6,
+        "ci_hi": 64.6
+      },
+      "has_canonical": {
+        "count": 157,
+        "pct": 84.0,
+        "ci_lo": 78.0,
+        "ci_hi": 88.5
+      },
+      "has_og_complete": {
+        "count": 108,
+        "pct": 57.8,
+        "ci_lo": 50.6,
+        "ci_hi": 64.6
+      },
+      "has_visible_phone": {
+        "count": 135,
+        "pct": 72.2,
+        "ci_lo": 65.4,
+        "ci_hi": 78.1
+      },
+      "has_tel_link": {
+        "count": 103,
+        "pct": 55.1,
+        "ci_lo": 47.9,
+        "ci_hi": 62.0
+      },
+      "has_booking_cta": {
+        "count": 57,
+        "pct": 30.5,
+        "ci_lo": 24.3,
+        "ci_hi": 37.4
+      },
+      "has_booking_provider": {
+        "count": 18,
+        "pct": 9.6,
+        "ci_lo": 6.2,
+        "ci_hi": 14.7
+      },
+      "has_visible_address_zip": {
+        "count": 92,
+        "pct": 49.2,
+        "ci_lo": 42.1,
+        "ci_hi": 56.3
+      },
+      "has_pricing_cue": {
+        "count": 108,
+        "pct": 57.8,
+        "ci_lo": 50.6,
+        "ci_hi": 64.6
+      },
+      "has_meta_pixel": {
+        "count": 23,
+        "pct": 12.3,
+        "ci_lo": 8.3,
+        "ci_hi": 17.8
+      },
+      "has_google_ads": {
+        "count": 23,
+        "pct": 12.3,
+        "ci_lo": 8.3,
+        "ci_hi": 17.8
+      },
+      "has_tiktok_pixel": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 2.0
+      },
+      "has_ad_pixel": {
+        "count": 39,
+        "pct": 20.9,
+        "ci_lo": 15.6,
+        "ci_hi": 27.2
+      },
+      "has_session_replay": {
+        "count": 9,
+        "pct": 4.8,
+        "ci_lo": 2.6,
+        "ci_hi": 8.9
+      },
+      "has_ga_or_gtm": {
+        "count": 115,
+        "pct": 61.5,
+        "ci_lo": 54.4,
+        "ci_hi": 68.2
+      },
+      "playwright": {
+        "n": 21,
+        "median_nojs_words": 410,
+        "median_rendered_words": 334,
+        "median_js_hidden_word_pct": 0.0,
+        "mean_js_hidden_word_pct": 6.4,
+        "median_retention_pct": 100.0,
+        "severe_js_cliff_pct": 4.8,
+        "cta_js_only_pct": 0.0,
+        "phone_js_only_pct": 0.0,
+        "median_third_party_domains": 7.0,
+        "median_js_requests": 39.0,
+        "runtime_ad_beacon_pct": 52.4,
+        "runtime_replay_pct": 0.0
+      },
+      "vertical": "trades_home_services",
+      "label": "Trades & Home Services"
+    },
+    {
+      "n": 151,
+      "median_score": 65.0,
+      "mean_score": 66.5,
+      "p25_score": 57.0,
+      "p75_score": 79.0,
+      "tiers": {
+        "ready_75plus": {
+          "count": 45,
+          "pct": 29.8
+        },
+        "partial_50_74": {
+          "count": 89,
+          "pct": 58.9
+        },
+        "poor_under_50": {
+          "count": 17,
+          "pct": 11.3
+        }
+      },
+      "median_words_nojs": 691,
+      "p25_words_nojs": 332,
+      "p75_words_nojs": 1412,
+      "median_html_kb": 129.3,
+      "median_signal_ratio_pct": 3.48,
+      "median_ttfb_ms": 907,
+      "median_ext_scripts": 10.0,
+      "median_inline_js_kb": 19.1,
+      "thin_nojs_under_120w": {
+        "count": 15,
+        "pct": 9.9,
+        "ci_lo": 6.1,
+        "ci_hi": 15.7
+      },
+      "empty_nojs_under_30w": {
+        "count": 6,
+        "pct": 4.0,
+        "ci_lo": 1.8,
+        "ci_hi": 8.4
+      },
+      "has_robots_txt": {
+        "count": 141,
+        "pct": 93.4,
+        "ci_lo": 88.2,
+        "ci_hi": 96.4
+      },
+      "has_sitemap": {
+        "count": 103,
+        "pct": 68.2,
+        "ci_lo": 60.4,
+        "ci_hi": 75.1
+      },
+      "has_llms_txt": {
+        "count": 30,
+        "pct": 19.9,
+        "ci_lo": 14.3,
+        "ci_hi": 26.9
+      },
+      "any_ai_blocked": {
+        "count": 12,
+        "pct": 7.9,
+        "ci_lo": 4.6,
+        "ci_hi": 13.4
+      },
+      "any_ai_explicit_blocked": {
+        "count": 9,
+        "pct": 6.0,
+        "ci_lo": 3.2,
+        "ci_hi": 10.9
+      },
+      "search_ai_blocked": {
+        "count": 2,
+        "pct": 1.3,
+        "ci_lo": 0.4,
+        "ci_hi": 4.7
+      },
+      "bot_rates": {
+        "GPTBot": {
+          "blocked": 8,
+          "pct": 5.3,
+          "ci_lo": 2.7,
+          "ci_hi": 10.1
+        },
+        "OAI-SearchBot": {
+          "blocked": 2,
+          "pct": 1.3,
+          "ci_lo": 0.4,
+          "ci_hi": 4.7
+        },
+        "ClaudeBot": {
+          "blocked": 8,
+          "pct": 5.3,
+          "ci_lo": 2.7,
+          "ci_hi": 10.1
+        },
+        "PerplexityBot": {
+          "blocked": 2,
+          "pct": 1.3,
+          "ci_lo": 0.4,
+          "ci_hi": 4.7
+        },
+        "Google-Extended": {
+          "blocked": 7,
+          "pct": 4.6,
+          "ci_lo": 2.3,
+          "ci_hi": 9.3
+        },
+        "CCBot": {
+          "blocked": 8,
+          "pct": 5.3,
+          "ci_lo": 2.7,
+          "ci_hi": 10.1
+        },
+        "Applebot-Extended": {
+          "blocked": 7,
+          "pct": 4.6,
+          "ci_lo": 2.3,
+          "ci_hi": 9.3
+        },
+        "Bytespider": {
+          "blocked": 12,
+          "pct": 7.9,
+          "ci_lo": 4.6,
+          "ci_hi": 13.4
+        }
+      },
+      "has_any_jsonld": {
+        "count": 102,
+        "pct": 67.5,
+        "ci_lo": 59.7,
+        "ci_hi": 74.5
+      },
+      "has_local_business_schema": {
+        "count": 49,
+        "pct": 32.5,
+        "ci_lo": 25.5,
+        "ci_hi": 40.3
+      },
+      "has_schema_address": {
+        "count": 47,
+        "pct": 31.1,
+        "ci_lo": 24.3,
+        "ci_hi": 38.9
+      },
+      "has_schema_phone": {
+        "count": 48,
+        "pct": 31.8,
+        "ci_lo": 24.9,
+        "ci_hi": 39.6
+      },
+      "has_schema_hours": {
+        "count": 32,
+        "pct": 21.2,
+        "ci_lo": 15.4,
+        "ci_hi": 28.4
+      },
+      "has_schema_geo": {
+        "count": 27,
+        "pct": 17.9,
+        "ci_lo": 12.6,
+        "ci_hi": 24.8
+      },
+      "has_schema_price_range": {
+        "count": 28,
+        "pct": 18.5,
+        "ci_lo": 13.2,
+        "ci_hi": 25.5
+      },
+      "has_schema_area_served": {
+        "count": 24,
+        "pct": 15.9,
+        "ci_lo": 10.9,
+        "ci_hi": 22.6
+      },
+      "has_schema_same_as": {
+        "count": 57,
+        "pct": 37.7,
+        "ci_lo": 30.4,
+        "ci_hi": 45.7
+      },
+      "has_faq_schema": {
+        "count": 11,
+        "pct": 7.3,
+        "ci_lo": 4.1,
+        "ci_hi": 12.6
+      },
+      "has_service_schema": {
+        "count": 24,
+        "pct": 15.9,
+        "ci_lo": 10.9,
+        "ci_hi": 22.6
+      },
+      "mean_entity_completeness_pct": 24.9,
+      "has_h1": {
+        "count": 117,
+        "pct": 77.5,
+        "ci_lo": 70.2,
+        "ci_hi": 83.4
+      },
+      "has_meta_desc": {
+        "count": 119,
+        "pct": 78.8,
+        "ci_lo": 71.6,
+        "ci_hi": 84.6
+      },
+      "has_main_landmark": {
+        "count": 77,
+        "pct": 51.0,
+        "ci_lo": 43.1,
+        "ci_hi": 58.8
+      },
+      "has_canonical": {
+        "count": 119,
+        "pct": 78.8,
+        "ci_lo": 71.6,
+        "ci_hi": 84.6
+      },
+      "has_og_complete": {
+        "count": 84,
+        "pct": 55.6,
+        "ci_lo": 47.7,
+        "ci_hi": 63.3
+      },
+      "has_visible_phone": {
+        "count": 110,
+        "pct": 72.8,
+        "ci_lo": 65.3,
+        "ci_hi": 79.3
+      },
+      "has_tel_link": {
+        "count": 87,
+        "pct": 57.6,
+        "ci_lo": 49.6,
+        "ci_hi": 65.2
+      },
+      "has_booking_cta": {
+        "count": 24,
+        "pct": 15.9,
+        "ci_lo": 10.9,
+        "ci_hi": 22.6
+      },
+      "has_booking_provider": {
+        "count": 2,
+        "pct": 1.3,
+        "ci_lo": 0.4,
+        "ci_hi": 4.7
+      },
+      "has_visible_address_zip": {
+        "count": 95,
+        "pct": 62.9,
+        "ci_lo": 55.0,
+        "ci_hi": 70.2
+      },
+      "has_pricing_cue": {
+        "count": 99,
+        "pct": 65.6,
+        "ci_lo": 57.7,
+        "ci_hi": 72.7
+      },
+      "has_meta_pixel": {
+        "count": 12,
+        "pct": 7.9,
+        "ci_lo": 4.6,
+        "ci_hi": 13.4
+      },
+      "has_google_ads": {
+        "count": 12,
+        "pct": 7.9,
+        "ci_lo": 4.6,
+        "ci_hi": 13.4
+      },
+      "has_tiktok_pixel": {
+        "count": 2,
+        "pct": 1.3,
+        "ci_lo": 0.4,
+        "ci_hi": 4.7
+      },
+      "has_ad_pixel": {
+        "count": 22,
+        "pct": 14.6,
+        "ci_lo": 9.8,
+        "ci_hi": 21.1
+      },
+      "has_session_replay": {
+        "count": 5,
+        "pct": 3.3,
+        "ci_lo": 1.4,
+        "ci_hi": 7.5
+      },
+      "has_ga_or_gtm": {
+        "count": 95,
+        "pct": 62.9,
+        "ci_lo": 55.0,
+        "ci_hi": 70.2
+      },
+      "playwright": {
+        "n": 16,
+        "median_nojs_words": 532,
+        "median_rendered_words": 417,
+        "median_js_hidden_word_pct": 0.0,
+        "mean_js_hidden_word_pct": 0.5,
+        "median_retention_pct": 100.0,
+        "severe_js_cliff_pct": 0.0,
+        "cta_js_only_pct": 0.0,
+        "phone_js_only_pct": 0.0,
+        "median_third_party_domains": 5.0,
+        "median_js_requests": 34.0,
+        "runtime_ad_beacon_pct": 31.2,
+        "runtime_replay_pct": 12.5
+      },
+      "vertical": "professional_services",
+      "label": "Professional Services"
+    }
+  ],
+  "score_histogram": [
+    {
+      "range": "0-10",
+      "lo": 0,
+      "hi": 10,
+      "count": 4,
+      "pct": 0.4
+    },
+    {
+      "range": "10-20",
+      "lo": 10,
+      "hi": 20,
+      "count": 3,
+      "pct": 0.3
+    },
+    {
+      "range": "20-30",
+      "lo": 20,
+      "hi": 30,
+      "count": 8,
+      "pct": 0.8
+    },
+    {
+      "range": "30-40",
+      "lo": 30,
+      "hi": 40,
+      "count": 56,
+      "pct": 5.9
+    },
+    {
+      "range": "40-50",
+      "lo": 40,
+      "hi": 50,
+      "count": 73,
+      "pct": 7.7
+    },
+    {
+      "range": "50-60",
+      "lo": 50,
+      "hi": 60,
+      "count": 183,
+      "pct": 19.3
+    },
+    {
+      "range": "60-70",
+      "lo": 60,
+      "hi": 70,
+      "count": 241,
+      "pct": 25.4
+    },
+    {
+      "range": "70-80",
+      "lo": 70,
+      "hi": 80,
+      "count": 166,
+      "pct": 17.5
+    },
+    {
+      "range": "80-90",
+      "lo": 80,
+      "hi": 90,
+      "count": 146,
+      "pct": 15.4
+    },
+    {
+      "range": "90-100",
+      "lo": 90,
+      "hi": 100,
+      "count": 69,
+      "pct": 7.3
+    }
+  ]
+}

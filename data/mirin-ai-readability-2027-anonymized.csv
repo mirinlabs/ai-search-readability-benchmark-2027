@@ -1,0 +1,950 @@
+record_id,vertical,metro,platform,ai_readiness_score,ttfb_ms,raw_html_kb,visible_words_nojs,html_signal_ratio,ext_script_count,inline_script_kb,has_robots_txt,has_sitemap,has_llms_txt,any_ai_blocked,search_ai_blocked,has_any_jsonld,has_local_business_schema,entity_completeness,has_h1,has_meta_desc,has_visible_phone,has_tel_link,has_booking_cta_visible,has_ad_pixel,has_session_replay
+site_0001,beauty_wellness,"Seattle, WA",Custom / Other,37.0,475.5,9.2,128,0.0844,0,2.2,False,False,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0002,local_retail_hospitality,"Seattle, WA",Squarespace,62.9,497.8,230.5,125,0.0037,15,34.0,True,True,False,False,False,True,True,0.2857,True,False,False,False,False,False,False
+site_0003,beauty_wellness,"Boston, MA",Custom / Other,83.1,549.7,127.0,504,0.0239,2,10.5,True,True,False,False,False,True,False,0.7143,True,True,True,True,True,False,False
+site_0004,healthcare_therapy,"Boston, MA",Shopify,89.2,517.0,440.3,1305,0.0183,27,73.7,True,True,True,False,False,True,True,0.5714,True,True,True,True,True,False,False
+site_0005,local_retail_hospitality,"Seattle, WA",Shopify,70.4,563.9,175.5,607,0.0211,15,54.7,True,True,True,False,False,True,False,0.1429,True,True,False,False,False,False,False
+site_0006,healthcare_therapy,"Boston, MA",WordPress,89.3,575.1,167.7,2042,0.0726,0,18.5,True,True,True,False,False,True,True,0.4286,True,True,True,True,True,False,False
+site_0007,healthcare_therapy,"Seattle, WA",Squarespace,73.7,643.5,125.3,368,0.0181,17,35.5,True,True,False,False,False,True,True,0.5714,False,True,True,False,False,False,False
+site_0008,trades_home_services,"Portland, OR",Wix,69.9,917.4,1545.8,1054,0.0039,11,509.8,True,True,True,False,False,True,True,0.1429,True,False,True,False,False,False,False
+site_0009,beauty_wellness,"Seattle, WA",Squarespace,76.9,912.7,90.2,445,0.0281,14,34.6,True,True,False,False,False,True,True,0.2857,True,True,False,False,True,False,False
+site_0010,beauty_wellness,"Seattle, WA",Squarespace,64.5,914.8,1758.1,877,0.0029,25,63.4,True,True,False,False,False,True,True,0.0,False,False,True,False,False,False,False
+site_0011,healthcare_therapy,"Boston, MA",Custom / Other,99.0,913.7,71.6,1799,0.1521,1,14.1,True,True,False,False,False,True,True,1.0,True,True,True,True,True,True,False
+site_0012,local_retail_hospitality,"Seattle, WA",Shopify,77.4,785.8,713.3,1584,0.0131,15,378.8,True,True,True,False,False,True,True,0.2857,True,True,True,True,False,True,True
+site_0013,beauty_wellness,"Seattle, WA",Squarespace,58.5,1025.2,147.4,139,0.0054,24,35.3,True,True,False,False,False,True,False,0.0,False,True,True,False,True,False,False
+site_0014,beauty_wellness,"Seattle, WA",Square / Weebly,30.0,913.2,44.8,0,0.0,7,34.8,True,True,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0015,professional_services,"Portland, OR",Custom / Other,72.4,1049.6,295.1,8377,0.1948,14,8.9,True,True,True,False,False,True,False,0.1429,False,True,True,False,False,False,False
+site_0016,professional_services,"Boston, MA",Custom / Other,65.0,827.8,127.9,1012,0.0442,3,62.6,True,True,False,False,False,False,False,0.0,True,False,True,True,False,False,False
+site_0017,trades_home_services,"Boston, MA",Custom / Other,42.0,523.7,3.2,137,0.297,1,0.0,False,False,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0018,local_retail_hospitality,"Boston, MA",Wix,52.9,1119.7,625.5,44,0.0004,11,457.2,True,True,True,False,False,True,True,0.1429,False,True,False,False,False,False,False
+site_0019,healthcare_therapy,"Portland, OR",Duda,63.0,1145.6,125.5,447,0.0247,10,19.9,True,True,True,False,False,False,False,0.0,True,True,True,True,False,False,False
+site_0020,healthcare_therapy,"Seattle, WA",Squarespace,72.0,1195.6,1794.0,215,0.0007,13,37.4,True,True,False,False,False,True,True,0.0,False,True,True,True,True,False,False
+site_0021,beauty_wellness,"Seattle, WA",Squarespace,86.2,1145.8,216.0,673,0.0174,21,58.4,True,True,False,False,False,True,True,0.5714,True,True,True,True,True,False,False
+site_0022,healthcare_therapy,"Seattle, WA",Custom / Other,69.0,691.0,102.3,1279,0.0821,4,1.6,False,False,False,False,False,False,False,0.0,True,True,True,True,True,False,False
+site_0023,professional_services,"Boston, MA",Custom / Other,69.0,871.0,130.9,996,0.0515,3,62.8,True,True,False,False,False,False,False,0.0,True,True,True,True,False,False,False
+site_0024,trades_home_services,"Portland, OR",WordPress,43.0,1521.8,41.3,20,0.0024,6,7.7,True,True,False,False,False,True,False,0.0,False,False,False,False,False,False,False
+site_0025,trades_home_services,"Seattle, WA",Squarespace,75.7,993.7,196.5,962,0.0311,38,53.7,True,True,False,False,False,True,True,0.5714,False,True,True,False,False,True,False
+site_0026,professional_services,"Boston, MA",Custom / Other,42.0,412.5,3.2,137,0.297,1,0.0,False,False,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0027,healthcare_therapy,"Boston, MA",WordPress,92.5,1668.9,194.3,1397,0.045,29,31.0,True,True,True,False,False,True,True,1.0,True,True,True,True,True,True,False
+site_0028,professional_services,"Boston, MA",Squarespace,84.5,606.4,271.9,367,0.0085,30,47.0,True,True,False,False,False,True,True,1.0,True,True,True,True,False,True,False
+site_0029,trades_home_services,"Boston, MA",WordPress,55.5,760.4,42.7,536,0.0772,30,5.1,True,True,False,False,False,False,False,0.0,True,False,True,False,False,False,False
+site_0030,healthcare_therapy,"Boston, MA",WordPress,65.4,1522.5,117.3,366,0.0197,3,53.4,True,True,False,False,False,True,False,0.1429,True,False,False,False,True,False,False
+site_0031,trades_home_services,"Seattle, WA",Custom / Other,78.3,897.0,26.6,417,0.1096,5,3.2,True,True,False,False,False,True,False,0.4286,True,True,True,True,True,True,False
+site_0032,local_retail_hospitality,"Seattle, WA",Shopify,57.5,635.7,605.6,896,0.009,23,331.5,True,True,True,False,False,False,False,0.0,True,True,False,False,False,True,False
+site_0033,trades_home_services,"Boston, MA",Squarespace,74.2,806.6,141.2,261,0.0117,30,34.6,True,True,False,False,False,True,True,0.5714,True,False,True,True,False,False,False
+site_0034,trades_home_services,"Boston, MA",WordPress,75.4,1562.5,611.2,588,0.0056,8,4.2,True,True,False,False,False,True,False,0.1429,True,True,True,True,True,True,False
+site_0035,local_retail_hospitality,"Seattle, WA",Custom / Other,66.0,1877.4,47.2,537,0.0705,7,2.1,True,True,False,False,False,False,False,0.0,False,True,True,True,False,False,False
+site_0036,local_retail_hospitality,"Seattle, WA",Custom / Other,36.0,712.2,3.5,0,0.0,5,1.7,True,True,False,False,False,False,False,0.0,False,True,False,False,False,False,False
+site_0037,trades_home_services,"Portland, OR",Custom / Other,61.0,1848.0,36.7,366,0.062,12,1.0,True,False,False,False,False,False,False,0.0,True,True,True,False,False,False,False
+site_0038,healthcare_therapy,"Boston, MA",WordPress,78.9,1111.5,332.2,1100,0.0199,32,38.3,True,True,True,False,False,True,False,0.1429,True,True,True,False,True,False,False
+site_0039,beauty_wellness,"Seattle, WA",Custom / Other,59.0,1035.1,171.8,227,0.0092,0,4.3,True,True,False,False,False,True,False,0.0,True,True,True,False,False,False,False
+site_0040,local_retail_hospitality,"Seattle, WA",Squarespace,70.0,1006.3,167.7,391,0.0135,17,38.5,True,True,False,False,False,True,True,0.0,True,True,False,False,False,False,False
+site_0041,healthcare_therapy,"Boston, MA",WordPress,49.0,316.2,40.2,178,0.0287,16,6.6,True,True,False,False,False,True,False,0.0,False,True,True,False,False,False,False
+site_0042,healthcare_therapy,"Seattle, WA",WordPress,94.0,2270.3,177.3,1263,0.0433,10,35.3,True,True,True,True,False,True,True,1.0,True,True,True,True,True,False,False
+site_0043,local_retail_hospitality,"Boston, MA",Squarespace,53.8,822.9,103.4,175,0.0112,27,34.0,True,True,False,False,False,True,True,0.4286,False,False,False,False,False,False,False
+site_0044,beauty_wellness,"Seattle, WA",Square / Weebly,30.0,1134.9,44.5,0,0.0,7,34.1,True,True,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0045,beauty_wellness,"Seattle, WA",Webflow,83.1,955.9,125.7,1810,0.0859,7,3.4,True,True,False,False,False,True,True,0.7143,True,True,False,False,True,False,False
+site_0046,healthcare_therapy,"Boston, MA",Custom / Other,90.6,1144.2,517.6,877,0.0108,6,13.1,True,True,True,False,False,True,True,0.8571,True,True,True,True,True,False,False
+site_0047,trades_home_services,"Seattle, WA",WordPress,44.5,547.2,83.1,238,0.0179,22,4.5,True,False,False,False,False,False,False,0.0,False,False,True,False,False,False,False
+site_0048,healthcare_therapy,"Portland, OR",Custom / Other,90.1,608.0,20.0,612,0.2061,2,2.0,True,True,False,False,False,True,True,0.7143,True,True,True,True,True,False,False
+site_0049,local_retail_hospitality,"Boston, MA",Custom / Other,68.0,2507.4,65.1,332,0.0327,17,11.8,True,True,False,False,False,False,False,0.0,True,True,True,False,False,False,False
+site_0050,local_retail_hospitality,"Seattle, WA",Custom / Other,55.0,509.1,17.1,277,0.0912,9,0.0,False,False,False,False,False,False,False,0.0,True,False,True,False,False,False,False
+site_0051,beauty_wellness,"Boston, MA",Squarespace,60.9,503.2,51.9,104,0.011,11,33.6,True,True,False,False,False,True,True,0.2857,True,False,True,False,False,False,False
+site_0052,healthcare_therapy,"Portland, OR",Custom / Other,91.7,651.1,98.6,986,0.0637,1,4.6,True,True,False,False,False,True,True,0.5714,True,True,True,True,True,False,False
+site_0053,healthcare_therapy,"Seattle, WA",WordPress,78.1,1019.6,307.9,897,0.0187,12,27.0,True,True,False,True,False,True,True,0.7143,True,True,True,True,True,False,False
+site_0054,local_retail_hospitality,"Boston, MA",Shopify,60.0,317.6,77.9,253,0.0193,14,52.5,True,True,True,False,False,False,False,0.0,True,True,True,True,False,False,False
+site_0055,professional_services,"Boston, MA",Custom / Other,39.0,1003.6,23.5,0,0.0,3,1.8,True,True,False,False,False,False,False,0.0,False,True,False,False,False,False,False
+site_0056,healthcare_therapy,"Portland, OR",Custom / Other,54.0,443.8,8.5,235,0.1762,0,0.0,False,False,False,False,False,False,False,0.0,True,True,True,False,False,False,False
+site_0057,beauty_wellness,"Seattle, WA",Wix,61.5,913.6,601.3,345,0.0034,11,209.8,True,True,True,False,False,True,False,0.0,True,True,True,False,False,False,False
+site_0058,beauty_wellness,"Seattle, WA",Shopify,66.0,441.0,137.1,322,0.0138,20,70.6,True,True,True,False,False,False,False,0.0,True,True,False,False,True,True,True
+site_0059,healthcare_therapy,"Boston, MA",WordPress,53.5,1747.1,76.5,1184,0.0904,23,8.0,True,True,False,False,False,False,False,0.0,False,False,True,True,False,False,False
+site_0060,trades_home_services,"Seattle, WA",Custom / Other,37.0,516.4,3.7,122,0.1948,1,0.0,False,False,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0061,healthcare_therapy,"Boston, MA",Custom / Other,98.6,536.3,312.5,5586,0.1038,3,13.9,True,True,True,False,False,True,True,0.8571,True,True,True,True,True,False,False
+site_0062,beauty_wellness,"Seattle, WA",WordPress,58.0,1481.4,86.9,311,0.0213,7,4.4,True,True,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0063,beauty_wellness,"Seattle, WA",GoDaddy,69.3,366.2,172.8,196,0.0065,4,1.5,True,False,True,False,False,True,True,0.4286,True,True,True,True,True,False,False
+site_0064,professional_services,"Boston, MA",Custom / Other,59.9,849.9,1098.4,57239,0.3541,29,44.8,True,True,True,False,False,True,False,0.1429,False,True,False,False,False,False,False
+site_0065,beauty_wellness,"Seattle, WA",Custom / Other,48.0,858.1,31.0,106,0.0211,2,0.8,False,False,False,False,False,False,False,0.0,True,True,False,False,True,True,False
+site_0066,professional_services,"Boston, MA",WordPress,62.0,453.8,77.3,529,0.0434,9,5.4,True,True,False,False,False,False,False,0.0,True,False,True,False,False,False,False
+site_0067,healthcare_therapy,"Boston, MA",WordPress,71.4,1207.1,70.2,1278,0.1132,7,7.8,True,True,False,False,False,True,False,0.1429,True,True,True,True,False,False,False
+site_0068,local_retail_hospitality,"Boston, MA",Squarespace,71.2,877.2,106.1,243,0.014,28,34.9,True,True,False,False,False,True,True,0.5714,True,False,True,True,False,False,False
+site_0069,local_retail_hospitality,"Seattle, WA",Custom / Other,36.0,660.7,3.5,0,0.0,5,1.7,True,True,False,False,False,False,False,0.0,False,True,False,False,False,False,False
+site_0070,local_retail_hospitality,"Boston, MA",Squarespace,72.7,993.1,1056.1,152,0.0009,13,60.4,True,True,False,False,False,True,True,0.5714,True,True,False,False,False,False,False
+site_0071,healthcare_therapy,"Boston, MA",Next.js / React,77.3,1380.9,160.4,395,0.0175,16,64.1,True,True,False,False,False,True,True,0.4286,True,False,True,True,True,False,False
+site_0072,healthcare_therapy,"Seattle, WA",WordPress,95.0,800.2,191.4,1239,0.0423,4,74.6,True,True,True,True,False,True,True,1.0,True,True,True,True,True,False,True
+site_0073,local_retail_hospitality,"Boston, MA",Custom / Other,56.0,811.7,37.6,3583,0.5465,6,0.4,True,False,False,False,False,False,False,0.0,True,True,True,False,False,False,False
+site_0074,healthcare_therapy,"Portland, OR",WordPress,67.0,600.7,49.0,389,0.0538,7,6.2,True,True,False,False,False,True,False,0.0,True,True,False,False,False,False,False
+site_0075,local_retail_hospitality,"Boston, MA",Custom / Other,37.0,604.6,13.4,245,0.1122,3,0.0,False,False,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0076,beauty_wellness,"Seattle, WA",Custom / Other,28.0,758.9,0.5,0,0.0,1,0.0,False,False,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0077,trades_home_services,"Boston, MA",Shopify,72.4,666.0,183.8,493,0.0171,11,56.3,True,True,True,False,False,True,False,0.1429,True,True,False,False,True,False,False
+site_0078,professional_services,"Portland, OR",Custom / Other,64.0,761.7,27.4,212,0.051,1,2.9,True,False,False,False,False,True,False,0.0,True,True,False,False,False,False,False
+site_0079,local_retail_hospitality,"Seattle, WA",Custom / Other,28.0,367.4,39.7,0,0.0,6,35.4,False,False,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0080,healthcare_therapy,"Seattle, WA",WordPress,78.9,829.1,131.2,740,0.038,20,5.2,True,True,False,False,False,True,True,0.2857,True,True,True,True,False,True,True
+site_0081,trades_home_services,"Seattle, WA",Squarespace,58.3,1408.1,174.7,189,0.0061,13,37.0,True,False,False,True,False,True,True,0.4286,True,False,False,False,True,False,False
+site_0082,healthcare_therapy,"Seattle, WA",WordPress,64.5,1212.7,541.6,1377,0.0153,22,35.9,True,True,False,False,False,False,False,0.0,False,True,True,True,True,False,False
+site_0083,local_retail_hospitality,"Seattle, WA",Custom / Other,42.0,289.8,3.2,137,0.297,1,0.0,False,False,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0084,trades_home_services,"Portland, OR",WordPress,48.0,1601.4,46.2,208,0.0295,6,9.7,True,True,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0085,trades_home_services,"Boston, MA",Duda,63.0,661.6,91.7,298,0.0207,5,28.1,True,True,True,False,False,False,False,0.0,True,True,True,True,False,False,False
+site_0086,professional_services,"Portland, OR",Squarespace,65.9,691.2,93.1,163,0.0104,16,33.6,True,True,False,False,False,True,True,0.2857,True,True,False,False,False,False,False
+site_0087,local_retail_hospitality,"Boston, MA",WordPress,59.5,2658.0,135.4,440,0.02,25,13.1,True,True,False,False,False,False,False,0.0,True,False,True,False,False,False,False
+site_0088,beauty_wellness,"Seattle, WA",Custom / Other,47.0,3667.7,241.2,213,0.0062,13,90.8,True,True,False,True,False,True,False,0.0,False,True,True,True,True,False,False
+site_0089,healthcare_therapy,"Boston, MA",Squarespace,83.4,708.1,840.5,306,0.0024,24,38.0,True,True,False,False,False,True,True,0.2857,True,True,True,False,True,False,False
+site_0090,professional_services,"Portland, OR",Custom / Other,59.0,357.5,17.2,285,0.1113,2,0.3,True,False,False,False,False,False,False,0.0,True,True,True,True,False,False,False
+site_0091,beauty_wellness,"Seattle, WA",Custom / Other,81.3,482.8,22.8,405,0.1035,1,1.1,False,False,False,False,False,True,True,0.4286,True,True,True,True,False,False,False
+site_0092,healthcare_therapy,"Seattle, WA",WordPress,92.1,1213.0,275.8,1392,0.0284,14,53.8,True,True,True,False,False,True,True,0.7143,True,True,True,True,True,True,False
+site_0093,professional_services,"Portland, OR",WordPress,43.0,1171.9,134.0,60,0.0025,48,53.7,True,True,False,False,False,True,False,0.0,True,True,False,False,False,False,False
+site_0094,beauty_wellness,"Seattle, WA",Squarespace,79.0,798.3,1474.1,723,0.0029,50,56.3,True,True,False,False,False,True,True,0.0,True,True,True,True,True,True,False
+site_0095,healthcare_therapy,"Seattle, WA",Custom / Other,60.5,1536.7,65.7,966,0.0915,11,3.4,True,True,False,True,False,False,False,0.0,True,True,True,True,True,False,False
+site_0096,professional_services,"Portland, OR",WordPress,68.4,3684.3,186.6,503,0.0174,15,24.5,True,True,False,False,False,True,False,0.1429,True,True,True,False,False,False,False
+site_0097,local_retail_hospitality,"Seattle, WA",Squarespace,71.2,889.2,4580.7,376,0.0005,29,117.2,True,True,False,True,False,True,True,0.5714,True,True,True,False,False,False,False
+site_0098,local_retail_hospitality,"Boston, MA",Custom / Other,64.0,1056.1,160.2,797,0.0297,6,1.7,True,True,False,False,False,False,False,0.0,True,True,True,False,False,False,False
+site_0099,trades_home_services,"Portland, OR",WordPress,65.9,1104.0,154.8,365,0.0158,24,13.6,True,True,False,False,False,True,False,0.1429,False,True,True,False,False,False,False
+site_0100,trades_home_services,"Boston, MA",Custom / Other,61.5,3639.4,363.9,1414,0.0264,16,125.6,True,False,False,False,False,True,False,0.0,True,True,False,False,False,False,False
+site_0101,local_retail_hospitality,"Seattle, WA",Custom / Other,34.0,631.7,2.9,108,0.2274,0,0.0,False,False,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0102,beauty_wellness,"Seattle, WA",Square / Weebly,30.0,1370.5,50.0,0,0.0,7,40.0,True,True,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0103,healthcare_therapy,"Boston, MA",WordPress,86.1,1854.7,122.9,723,0.035,3,7.8,True,True,False,False,False,True,True,0.7143,True,True,True,True,False,False,False
+site_0104,trades_home_services,"Boston, MA",GoDaddy,77.7,407.7,105.6,298,0.0162,4,2.4,True,True,True,False,False,True,True,0.5714,True,True,True,True,False,False,False
+site_0105,healthcare_therapy,"Portland, OR",WordPress,89.6,1952.3,171.6,1978,0.0703,12,47.1,True,True,False,False,False,True,True,0.8571,True,True,True,True,True,False,True
+site_0106,beauty_wellness,"Seattle, WA",Shopify,69.0,522.6,204.6,1793,0.056,10,57.5,True,True,True,False,False,False,False,0.0,True,True,False,False,True,True,False
+site_0107,professional_services,"Boston, MA",Custom / Other,60.0,873.8,6842.9,326,0.0003,0,0.0,False,False,False,False,False,False,False,0.0,True,True,True,True,False,False,False
+site_0108,trades_home_services,"Boston, MA",Squarespace,10.0,471.2,2.9,12,0.0286,5,0.0,True,False,False,True,True,False,False,0.0,True,False,False,False,False,False,False
+site_0109,professional_services,"Boston, MA",HubSpot,67.0,1267.9,189.0,2066,0.0699,19,12.9,True,False,False,False,False,True,False,0.0,True,True,True,True,False,False,False
+site_0110,healthcare_therapy,"Seattle, WA",Custom / Other,63.0,835.1,146.7,560,0.0231,3,26.4,False,False,False,False,False,False,False,0.0,True,False,True,False,True,False,False
+site_0111,beauty_wellness,"Seattle, WA",Custom / Other,51.0,902.2,19.2,328,0.1039,10,1.5,True,False,False,False,False,False,False,0.0,False,True,False,False,True,False,False
+site_0112,local_retail_hospitality,"Boston, MA",WordPress,37.5,1606.8,53.0,103,0.0121,31,3.3,True,False,False,False,False,False,False,0.0,False,False,False,False,True,False,False
+site_0113,trades_home_services,"Seattle, WA",Squarespace,68.4,1066.9,872.8,227,0.0016,27,58.7,True,True,False,False,False,True,True,0.2857,True,True,False,False,False,True,False
+site_0114,local_retail_hospitality,"Boston, MA",Wix,79.4,1283.8,1722.8,974,0.0032,11,640.4,True,True,True,False,False,True,True,0.2857,True,True,True,False,False,False,False
+site_0115,beauty_wellness,"Boston, MA",Squarespace,58.0,667.6,137.9,105,0.0045,19,36.4,True,True,False,False,False,True,False,0.0,True,False,True,False,True,False,False
+site_0116,local_retail_hospitality,"Boston, MA",Next.js / React,63.2,1920.8,367.8,286,0.0049,25,280.6,True,True,False,True,False,True,True,0.5714,True,True,False,False,False,True,False
+site_0117,professional_services,"Portland, OR",WordPress,69.0,531.7,118.8,1226,0.0562,8,4.9,True,False,False,False,False,True,False,0.0,True,True,True,False,False,False,False
+site_0118,professional_services,"Boston, MA",WordPress,59.0,796.7,326.3,491,0.0101,18,92.3,True,True,False,False,False,True,False,0.0,False,True,False,False,False,False,False
+site_0119,beauty_wellness,"Austin, TX",Squarespace,67.4,969.8,910.4,858,0.0059,29,64.9,True,True,False,False,False,True,False,0.2857,True,True,False,False,False,False,False
+site_0120,professional_services,"Boston, MA",Custom / Other,88.1,1233.6,117.5,885,0.0456,3,65.4,True,True,False,False,False,True,True,0.7143,True,True,True,True,False,False,False
+site_0121,professional_services,"Boston, MA",Custom / Other,30.0,366.3,49.3,0,0.0,5,41.3,True,True,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0122,professional_services,"Portland, OR",WordPress,33.0,1337.5,146.0,38,0.0019,19,4.0,True,True,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0123,local_retail_hospitality,"Austin, TX",Squarespace,52.0,858.1,83.9,93,0.0071,13,32.7,True,True,False,False,False,True,False,0.0,True,False,True,False,True,False,False
+site_0124,beauty_wellness,"Seattle, WA",Next.js / React,61.0,783.7,94.2,385,0.0232,10,36.6,False,False,False,False,False,False,False,0.0,True,True,True,True,True,False,False
+site_0125,beauty_wellness,"Boston, MA",Custom / Other,69.0,471.4,59.9,226,0.0232,2,42.7,True,True,False,False,False,False,False,0.0,True,True,True,True,True,False,False
+site_0126,professional_services,"Boston, MA",Squarespace,68.3,884.8,90.2,214,0.0134,14,33.9,True,True,False,False,False,True,True,0.4286,True,True,False,False,False,False,False
+site_0127,professional_services,"Boston, MA",WordPress,91.0,536.9,84.1,1659,0.1293,7,8.4,True,True,False,False,False,True,True,1.0,True,True,True,True,False,False,False
+site_0128,beauty_wellness,"Seattle, WA",Squarespace,71.5,913.2,274.3,445,0.0095,27,36.2,True,True,False,False,False,True,False,0.0,True,True,True,True,True,False,False
+site_0129,local_retail_hospitality,"Boston, MA",Shopify,50.5,675.2,498.3,1547,0.0192,25,123.9,True,True,True,False,False,True,False,0.0,False,True,False,False,False,False,False
+site_0130,trades_home_services,"Austin, TX",GoDaddy,65.0,293.7,271.8,719,0.0153,4,1.5,True,True,True,False,False,False,False,0.0,True,True,True,True,False,False,False
+site_0131,professional_services,"Portland, OR",WordPress,20.0,1307.2,38.7,90,0.0137,4,11.0,True,False,False,True,True,True,False,0.0,True,True,False,False,False,False,False
+site_0132,beauty_wellness,"Seattle, WA",Squarespace,84.2,667.2,267.8,518,0.0114,32,41.7,True,True,False,False,False,True,True,0.5714,True,True,True,False,True,False,False
+site_0133,professional_services,"Boston, MA",Drupal,64.0,598.4,89.0,2925,0.2029,36,3.7,True,False,False,False,False,False,False,0.0,True,True,True,True,False,False,False
+site_0134,local_retail_hospitality,"Seattle, WA",WordPress,72.0,1589.1,54.8,1148,0.1178,8,4.5,True,True,False,False,False,True,False,0.0,True,True,True,False,False,False,False
+site_0135,healthcare_therapy,"Boston, MA",WordPress,88.3,627.7,67.4,523,0.0469,7,13.1,True,True,False,False,False,True,True,0.4286,True,True,True,True,True,False,False
+site_0136,local_retail_hospitality,"Portland, OR",Squarespace,36.0,433.3,59.0,29,0.0029,13,34.0,True,True,False,False,False,True,False,0.0,False,False,False,False,False,False,False
+site_0137,professional_services,"Portland, OR",WordPress,61.0,2761.2,19.9,223,0.0758,10,1.2,True,True,False,False,False,False,False,0.0,True,True,True,False,False,True,False
+site_0138,trades_home_services,"Austin, TX",Wix,85.2,1195.9,1593.4,544,0.0019,18,516.2,True,True,True,False,False,True,True,0.5714,False,True,True,True,True,False,False
+site_0139,trades_home_services,"Portland, OR",WordPress,38.0,2205.5,115.1,14,0.0008,8,7.3,True,True,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0140,beauty_wellness,"Seattle, WA",Squarespace,51.5,811.8,753.3,268,0.0022,28,36.3,True,True,False,False,False,True,False,0.0,False,False,False,False,True,False,False
+site_0141,local_retail_hospitality,"Seattle, WA",Custom / Other,51.5,639.8,12.3,70,0.0364,6,1.0,True,False,False,True,False,False,False,0.0,True,True,True,True,False,False,False
+site_0142,trades_home_services,"Boston, MA",WordPress,89.1,2605.1,253.2,1958,0.0461,3,52.0,True,True,True,False,False,True,True,0.7143,True,True,True,True,False,False,False
+site_0143,professional_services,"Boston, MA",WordPress,66.0,436.7,117.7,337,0.0188,11,13.4,True,True,False,False,False,True,False,0.0,True,True,True,True,False,False,False
+site_0144,local_retail_hospitality,"Boston, MA",Custom / Other,63.0,1031.3,58.8,504,0.0503,10,1.4,True,True,False,False,False,False,False,0.0,False,True,True,False,True,False,False
+site_0145,local_retail_hospitality,"Seattle, WA",GoDaddy,81.3,403.0,107.8,296,0.0168,4,2.4,True,True,True,False,False,True,True,0.4286,True,True,True,True,False,False,False
+site_0146,local_retail_hospitality,"Boston, MA",WordPress,71.9,825.6,55.0,302,0.0337,9,8.3,True,True,False,False,False,True,True,0.2857,True,True,False,False,False,False,False
+site_0147,local_retail_hospitality,"Boston, MA",Custom / Other,76.0,1276.7,45.9,540,0.0734,8,2.5,True,True,False,False,False,False,False,0.0,True,True,True,False,True,False,False
+site_0148,trades_home_services,"Portland, OR",Shopify,54.0,476.1,94.6,383,0.0266,13,52.5,True,True,True,False,False,False,False,0.0,False,False,True,True,False,False,False
+site_0149,professional_services,"Portland, OR",GoDaddy,56.0,348.0,45.1,246,0.0299,2,1.5,True,False,False,False,False,False,False,0.0,True,True,True,False,False,False,False
+site_0150,beauty_wellness,"Boston, MA",GoDaddy,84.3,329.1,136.2,343,0.0161,4,2.4,True,True,True,False,False,True,True,0.4286,True,True,True,True,True,False,False
+site_0151,professional_services,"Portland, OR",Custom / Other,56.0,1562.7,26.5,308,0.0728,4,6.9,False,False,False,False,False,False,False,0.0,True,True,True,False,False,False,False
+site_0152,healthcare_therapy,"Boston, MA",Custom / Other,3.0,3501.8,26.7,8,0.0016,0,25.3,True,False,False,True,True,False,False,0.0,False,False,False,False,False,False,False
+site_0153,trades_home_services,"Austin, TX",Custom / Other,72.4,802.0,40.9,441,0.0675,4,1.0,True,True,True,False,False,True,False,0.1429,True,True,True,True,False,False,False
+site_0154,beauty_wellness,"Seattle, WA",Custom / Other,57.6,425.4,20.1,0,0.0,1,8.8,True,True,False,False,False,True,True,0.8571,False,True,False,False,False,True,False
+site_0155,professional_services,"Boston, MA",Custom / Other,88.1,732.5,43.3,645,0.0968,2,2.7,True,True,False,False,False,True,True,0.7143,True,True,True,True,True,False,False
+site_0156,professional_services,"Portland, OR",Custom / Other,35.0,1375.5,2.9,33,0.0678,2,0.2,False,False,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0157,healthcare_therapy,"Portland, OR",Squarespace,88.5,674.6,140.5,1468,0.063,23,49.4,True,True,False,False,False,True,True,1.0,True,True,True,False,True,True,False
+site_0158,healthcare_therapy,"Boston, MA",WordPress,86.7,939.4,147.3,705,0.0331,6,57.3,True,True,False,False,False,True,True,0.5714,True,True,True,True,False,False,False
+site_0159,trades_home_services,"Austin, TX",Custom / Other,30.0,1284.0,8.1,0,0.0,4,2.1,True,True,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0160,professional_services,"Boston, MA",WordPress,81.2,858.6,170.8,845,0.0305,25,15.4,True,True,True,False,False,True,True,0.5714,True,True,True,True,False,False,False
+site_0161,healthcare_therapy,"Boston, MA",Custom / Other,50.5,439.3,80.8,427,0.0365,15,9.1,True,True,False,True,False,False,False,0.0,False,True,True,True,False,False,False
+site_0162,local_retail_hospitality,"Austin, TX",Squarespace,84.9,390.5,120.4,479,0.0226,15,35.4,True,True,False,False,False,True,True,0.2857,True,True,True,True,True,False,False
+site_0163,trades_home_services,"Austin, TX",Shopify,68.0,556.0,123.2,816,0.0383,11,57.7,True,True,True,False,False,True,False,0.0,True,True,False,False,False,False,False
+site_0164,beauty_wellness,"Seattle, WA",Custom / Other,52.0,526.2,49.2,271,0.0352,0,0.0,False,False,False,False,False,False,False,0.0,False,False,True,False,False,False,False
+site_0165,beauty_wellness,"Boston, MA",Squarespace,76.7,496.4,925.1,917,0.0066,52,53.7,True,True,False,False,False,True,True,0.5714,True,True,False,False,True,True,False
+site_0166,beauty_wellness,"Seattle, WA",Squarespace,71.7,788.2,60.3,262,0.0258,12,34.4,True,True,False,False,False,True,True,0.5714,True,True,False,False,False,False,False
+site_0167,local_retail_hospitality,"Portland, OR",Square / Weebly,30.0,1376.5,56.9,0,0.0,7,46.3,True,True,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0168,trades_home_services,"Austin, TX",WordPress,88.5,1448.6,586.9,1681,0.019,14,259.0,True,False,False,False,False,True,True,1.0,True,True,True,True,False,True,False
+site_0169,professional_services,"Austin, TX",Next.js / React,53.0,1079.2,73.2,750,0.0602,15,35.2,True,True,False,True,False,False,False,0.0,False,True,True,True,False,False,False
+site_0170,trades_home_services,"Austin, TX",Custom / Other,21.0,1210.2,150.4,1233,0.0579,12,9.3,True,False,False,True,True,False,False,0.0,False,True,False,False,False,False,False
+site_0171,trades_home_services,"Portland, OR",Shopify,52.0,1117.6,4995.3,21079,0.0244,44,1236.9,True,True,True,False,False,True,False,0.0,False,True,False,False,False,True,False
+site_0172,beauty_wellness,"Boston, MA",WordPress,69.0,392.0,284.0,745,0.0153,66,23.9,True,False,False,False,False,True,False,0.0,True,True,True,False,True,True,False
+site_0173,local_retail_hospitality,"Boston, MA",Custom / Other,48.0,518.9,16.2,107,0.0435,10,1.4,True,False,False,False,False,False,False,0.0,False,True,True,True,False,False,False
+site_0174,beauty_wellness,"Austin, TX",Custom / Other,32.0,318.9,42.2,0,0.0,1,25.6,False,False,False,False,False,False,False,0.0,False,True,False,False,False,False,False
+site_0175,local_retail_hospitality,"Boston, MA",WordPress,48.0,2181.0,962.0,2102,0.0125,43,48.8,True,True,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0176,professional_services,"Boston, MA",WordPress,57.0,1084.6,74.8,227,0.0209,17,33.8,True,True,False,False,False,True,False,0.0,True,True,True,False,False,False,False
+site_0177,professional_services,"Portland, OR",WordPress,57.4,1422.6,257.3,529,0.0104,10,74.0,True,True,False,False,False,True,False,0.1429,False,True,False,False,False,False,False
+site_0178,professional_services,"Portland, OR",WordPress,60.4,1058.5,89.2,307,0.0202,8,6.8,True,True,True,True,False,True,False,0.1429,True,True,False,False,False,False,False
+site_0179,local_retail_hospitality,"Boston, MA",Wix,84.4,1474.2,2281.9,564,0.0015,15,680.1,True,True,True,False,False,True,True,0.2857,True,True,True,True,True,False,False
+site_0180,trades_home_services,"Portland, OR",Custom / Other,96.0,2345.3,106.0,1170,0.0642,2,2.9,True,True,False,False,False,True,True,1.0,True,True,True,True,True,False,False
+site_0181,beauty_wellness,"Seattle, WA",WordPress,48.5,430.4,147.5,566,0.0223,32,77.0,True,False,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0182,beauty_wellness,"Austin, TX",Webflow,90.5,765.6,177.4,976,0.0322,11,102.0,True,True,True,False,False,True,True,1.0,True,True,True,True,False,True,False
+site_0183,professional_services,"Portland, OR",WordPress,62.0,1884.7,56.1,767,0.0966,18,3.9,True,False,False,False,False,True,False,0.0,True,True,True,False,False,False,False
+site_0184,beauty_wellness,"Seattle, WA",Custom / Other,49.0,1078.7,24.4,534,0.1234,15,0.8,False,False,False,False,False,False,False,0.0,False,False,False,False,True,True,False
+site_0185,local_retail_hospitality,"Seattle, WA",Custom / Other,70.5,1139.9,144.7,547,0.0215,23,74.0,True,True,False,False,False,False,False,0.0,True,True,True,True,True,False,False
+site_0186,professional_services,"Austin, TX",Wix,66.5,1417.2,882.0,642,0.0042,12,322.3,True,True,True,False,False,True,False,0.0,True,True,True,True,False,False,False
+site_0187,local_retail_hospitality,"Portland, OR",Custom / Other,84.5,1426.4,369.5,4381,0.0745,15,118.7,True,True,False,False,False,True,True,1.0,True,True,True,True,False,False,False
+site_0188,local_retail_hospitality,"Boston, MA",WordPress,44.0,455.1,67.0,112,0.01,8,18.6,True,True,False,False,False,True,False,0.0,True,False,False,False,False,False,False
+site_0189,beauty_wellness,"Austin, TX",WordPress,71.4,4037.0,75.7,328,0.0258,13,11.4,True,True,False,False,False,True,False,0.1429,False,True,True,False,True,False,False
+site_0190,local_retail_hospitality,"Seattle, WA",Squarespace,83.7,1406.7,1768.0,3559,0.0113,19,72.0,True,True,False,False,False,True,True,0.5714,True,True,True,True,False,True,False
+site_0191,local_retail_hospitality,"Boston, MA",Square / Weebly,46.0,1694.4,32.4,592,0.1097,8,12.6,True,True,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0192,beauty_wellness,"Austin, TX",Custom / Other,82.6,1243.2,303.8,1352,0.0268,4,230.6,True,False,False,False,False,True,True,0.7143,True,True,True,True,True,True,False
+site_0193,beauty_wellness,"Boston, MA",Wix,56.5,1102.7,974.7,182,0.0011,11,562.7,True,True,True,False,False,True,False,0.0,False,True,True,False,False,False,False
+site_0194,professional_services,"Portland, OR",Squarespace,61.0,892.6,2503.5,572,0.0016,38,39.6,True,True,False,False,False,True,False,0.0,True,True,True,True,False,False,False
+site_0195,beauty_wellness,"Austin, TX",Squarespace,86.5,889.3,369.9,376,0.0062,27,45.0,True,True,False,False,False,True,True,1.0,True,True,True,True,False,True,False
+site_0196,professional_services,"Portland, OR",WordPress,64.4,1352.5,92.9,500,0.0295,12,14.3,True,True,False,False,False,True,False,0.1429,False,True,True,True,False,False,False
+site_0197,professional_services,"Portland, OR",WordPress,74.4,1999.0,137.6,783,0.035,19,13.8,True,True,False,False,False,True,False,0.1429,True,True,True,True,False,False,False
+site_0198,local_retail_hospitality,"Portland, OR",Square / Weebly,36.0,1091.0,69.9,0,0.0,8,58.6,True,True,False,False,False,False,False,0.0,False,True,False,False,False,False,False
+site_0199,healthcare_therapy,"Boston, MA",Custom / Other,92.6,1800.4,150.8,1487,0.0622,4,12.6,True,False,False,False,False,True,True,0.8571,True,True,True,True,True,False,False
+site_0200,beauty_wellness,"Seattle, WA",Wix,84.4,1285.0,629.0,334,0.0033,11,443.2,True,True,True,False,False,True,True,0.2857,True,True,True,True,True,True,False
+site_0201,professional_services,"Portland, OR",Wix,58.4,1347.8,652.7,62,0.0006,11,410.0,True,True,True,False,False,True,True,0.2857,False,True,False,False,False,False,False
+site_0202,local_retail_hospitality,"Boston, MA",Squarespace,68.0,1036.6,1084.2,701,0.0038,41,48.7,True,True,False,False,False,True,True,0.0,True,False,True,False,False,False,False
+site_0203,beauty_wellness,"Seattle, WA",Squarespace,58.5,607.2,124.2,127,0.0064,24,37.3,True,True,False,False,False,True,False,0.0,False,True,True,False,True,False,False
+site_0204,beauty_wellness,"Boston, MA",Custom / Other,76.4,615.9,29.0,580,0.117,13,0.5,True,True,False,False,False,True,True,0.1429,True,True,True,True,False,False,False
+site_0205,beauty_wellness,"Boston, MA",WordPress,59.0,429.3,89.9,165,0.0115,8,30.4,True,True,False,False,False,True,False,0.0,True,True,True,False,False,False,False
+site_0206,beauty_wellness,"Austin, TX",Webflow,55.0,865.2,36.2,209,0.035,11,7.6,True,True,False,False,False,False,False,0.0,False,True,False,False,True,True,False
+site_0207,trades_home_services,"Portland, OR",Custom / Other,59.5,997.7,513.4,674,0.0084,12,293.0,True,True,True,False,False,False,False,0.0,False,True,True,True,True,False,False
+site_0208,professional_services,"Seattle, WA",HubSpot,86.6,1050.6,245.8,1410,0.0348,24,14.1,True,True,False,False,False,True,True,0.7143,True,True,True,True,False,False,True
+site_0209,trades_home_services,"Portland, OR",WordPress,91.1,1150.9,206.7,5392,0.1463,23,27.4,True,True,False,False,False,True,True,0.8571,True,True,True,True,True,False,True
+site_0210,trades_home_services,"Nashville, TN",Custom / Other,32.0,491.2,42.5,0,0.0,1,25.8,False,False,False,False,False,False,False,0.0,False,True,False,False,False,False,False
+site_0211,beauty_wellness,"Boston, MA",Squarespace,76.7,1095.3,1521.4,736,0.0031,40,38.1,True,True,False,False,False,True,True,0.5714,True,True,True,False,False,False,False
+site_0212,beauty_wellness,"Austin, TX",Custom / Other,85.1,668.7,548.6,724,0.0076,4,146.1,True,True,True,False,False,True,True,0.8571,True,True,True,True,True,False,False
+site_0213,trades_home_services,"Seattle, WA",WordPress,69.0,1281.9,161.7,306,0.0119,17,21.0,True,True,False,False,False,True,False,0.0,True,True,True,True,False,False,False
+site_0214,healthcare_therapy,"Portland, OR",WordPress,60.0,3088.5,71.3,431,0.0366,14,8.6,True,False,False,False,False,False,False,0.0,False,False,True,True,True,False,False
+site_0215,healthcare_therapy,"Seattle, WA",Webflow,70.9,502.8,165.3,1754,0.0647,10,6.9,True,True,False,False,False,True,True,0.2857,True,True,False,False,False,False,False
+site_0216,beauty_wellness,"Austin, TX",WordPress,63.0,1250.3,57.5,591,0.3757,8,3.1,True,True,False,False,False,True,False,0.0,True,True,False,False,False,False,False
+site_0217,beauty_wellness,"Seattle, WA",Squarespace,69.9,763.0,398.3,816,0.0122,30,42.2,True,True,False,False,False,True,True,0.1429,True,True,False,False,False,True,False
+site_0218,trades_home_services,"Nashville, TN",Wix,65.2,1075.9,888.8,193,0.0012,9,578.1,True,True,True,False,False,True,True,0.5714,False,True,False,False,False,False,False
+site_0219,trades_home_services,"Nashville, TN",Custom / Other,64.0,629.8,140.4,498,0.0224,4,62.9,True,True,False,False,False,True,False,0.0,True,True,True,True,False,True,False
+site_0220,professional_services,"Portland, OR",Custom / Other,56.0,936.2,212.3,1062,0.0301,7,0.7,True,False,False,False,False,False,False,0.0,False,True,True,True,False,False,False
+site_0221,trades_home_services,"Portland, OR",WordPress,33.0,2400.3,129.0,17,0.0012,0,0.0,True,True,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0222,local_retail_hospitality,"Austin, TX",WordPress,66.4,1060.8,388.2,2621,0.0381,72,46.8,True,True,True,False,False,True,False,0.1429,False,True,True,True,False,False,False
+site_0223,beauty_wellness,"Boston, MA",WordPress,45.5,528.4,66.0,170,0.0144,21,7.9,True,False,False,False,False,False,False,0.0,False,False,True,False,True,False,False
+site_0224,trades_home_services,"Austin, TX",WordPress,66.0,2920.7,575.0,693,0.0067,3,10.9,True,True,False,True,False,True,False,0.0,True,True,True,False,True,False,False
+site_0225,trades_home_services,"Portland, OR",Wix,81.4,1033.2,950.5,282,0.0019,11,672.9,True,True,True,False,False,True,True,0.2857,True,True,True,True,True,False,False
+site_0226,local_retail_hospitality,"Portland, OR",Shopify,60.5,490.0,94.2,283,0.0192,21,61.5,True,True,True,False,False,False,False,0.0,False,True,True,True,False,True,False
+site_0227,local_retail_hospitality,"Austin, TX",WordPress,45.5,4627.4,136.6,295,0.0136,22,18.1,True,True,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0228,local_retail_hospitality,"Portland, OR",Shopify,67.9,1279.5,661.9,2003,0.021,31,398.6,True,True,True,False,False,True,False,0.1429,True,True,True,True,False,False,False
+site_0229,professional_services,"Portland, OR",WordPress,65.0,3691.4,154.1,322,0.0129,18,7.3,True,False,False,False,False,True,False,0.0,True,True,True,False,False,False,False
+site_0230,beauty_wellness,"Seattle, WA",WordPress,62.0,758.8,104.0,845,0.0482,14,34.8,True,True,False,False,False,False,False,0.0,False,False,True,False,True,True,False
+site_0231,trades_home_services,"Austin, TX",Wix,66.4,1184.9,564.5,57,0.0005,12,386.0,True,True,True,False,False,True,True,0.2857,False,True,False,False,True,False,False
+site_0232,trades_home_services,"Nashville, TN",Squarespace,68.7,1043.8,125.7,168,0.0091,16,37.5,True,True,False,False,False,True,True,0.5714,True,True,False,False,False,False,False
+site_0233,trades_home_services,"Nashville, TN",Custom / Other,57.3,1503.0,1281.2,3139,0.0132,5,420.5,True,True,False,True,False,True,False,0.4286,False,True,True,True,False,False,False
+site_0234,healthcare_therapy,"Portland, OR",WordPress,61.0,650.2,72.1,579,0.0468,5,20.4,False,False,False,False,False,True,False,0.0,False,True,True,True,True,True,False
+site_0235,beauty_wellness,"Boston, MA",Squarespace,74.7,985.3,153.8,159,0.0065,18,37.5,True,True,False,False,False,True,True,0.5714,True,True,True,True,False,False,False
+site_0236,local_retail_hospitality,"Austin, TX",Shopify,59.5,654.3,278.0,490,0.0119,17,124.5,True,True,True,False,False,False,False,0.0,False,True,True,False,False,True,False
+site_0237,trades_home_services,"Austin, TX",Next.js / React,69.5,824.2,466.0,1499,0.0212,9,250.5,True,True,True,False,False,True,False,0.0,True,True,True,True,False,False,False
+site_0238,healthcare_therapy,"Seattle, WA",WordPress,86.6,3103.1,297.0,419,0.0094,10,25.4,True,True,False,False,False,True,True,0.8571,True,True,True,True,True,False,False
+site_0239,beauty_wellness,"Boston, MA",Squarespace,68.5,1438.2,255.2,327,0.0083,25,38.9,True,True,False,False,False,True,True,0.0,True,True,False,False,False,False,False
+site_0240,trades_home_services,"Nashville, TN",Squarespace,50.8,1072.3,80.6,112,0.0081,28,34.2,True,True,False,False,False,True,True,0.4286,False,False,False,False,False,False,False
+site_0241,professional_services,"Seattle, WA",WordPress,62.5,3024.8,170.1,520,0.0188,31,18.5,True,True,True,False,False,True,False,0.0,False,True,True,True,False,False,False
+site_0242,beauty_wellness,"Seattle, WA",Squarespace,88.3,1624.5,111.5,291,0.0158,20,36.2,True,True,False,False,False,True,True,0.4286,True,True,True,True,True,False,False
+site_0243,trades_home_services,"Austin, TX",Custom / Other,57.6,579.1,106.0,269,0.0139,5,55.9,True,True,False,True,False,True,False,0.8571,False,True,False,False,False,False,False
+site_0244,professional_services,"Portland, OR",WordPress,54.4,845.1,227.9,931,0.0262,77,63.9,True,True,False,False,False,True,False,0.1429,False,False,True,True,False,False,False
+site_0245,healthcare_therapy,"Boston, MA",WordPress,78.3,1340.5,115.5,883,0.0468,13,35.4,True,True,False,False,False,True,True,0.4286,False,True,True,True,True,True,False
+site_0246,trades_home_services,"Portland, OR",WordPress,50.5,1415.9,73.1,234,0.0205,28,22.5,True,True,False,False,False,True,False,0.0,False,True,True,True,False,False,False
+site_0247,local_retail_hospitality,"Austin, TX",Custom / Other,61.0,1016.2,34.7,777,0.131,1,4.9,True,True,False,False,False,False,False,0.0,False,True,True,True,False,False,False
+site_0248,local_retail_hospitality,"Seattle, WA",Custom / Other,36.0,653.2,3.5,0,0.0,5,1.7,True,True,False,False,False,False,False,0.0,False,True,False,False,False,False,False
+site_0249,beauty_wellness,"Seattle, WA",Webflow,63.0,1059.0,123.4,533,0.0279,10,53.0,True,True,False,False,False,False,False,0.0,True,True,False,False,True,False,False
+site_0250,professional_services,"Nashville, TN",Webflow,68.9,689.4,359.4,1585,0.0275,16,32.0,True,True,True,False,False,True,False,0.2857,True,True,False,False,False,False,False
+site_0251,local_retail_hospitality,"Austin, TX",GoDaddy,69.3,484.7,165.8,172,0.0064,5,4.4,True,True,True,False,False,True,True,0.4286,True,True,True,True,False,True,False
+site_0252,beauty_wellness,"Seattle, WA",Squarespace,60.5,811.3,325.3,122,0.0023,26,36.8,True,True,False,False,False,True,False,0.0,True,True,True,False,False,False,False
+site_0253,beauty_wellness,"Austin, TX",HubSpot,57.0,969.1,96.0,410,0.0243,17,38.5,True,False,False,False,False,False,False,0.0,True,True,False,False,False,False,False
+site_0254,professional_services,"Portland, OR",WordPress,65.5,2997.3,73.3,759,0.0588,22,18.8,True,False,False,False,False,True,False,0.0,True,True,True,True,False,False,False
+site_0255,professional_services,"Nashville, TN",Wix,76.4,1025.1,389.1,356,0.0063,9,218.1,True,True,True,False,False,True,True,0.2857,True,True,True,True,False,False,False
+site_0256,local_retail_hospitality,"Portland, OR",Wix,51.5,913.6,758.4,244,0.0019,9,326.7,True,True,False,False,False,False,False,0.0,True,False,True,False,False,False,False
+site_0257,professional_services,"Nashville, TN",Squarespace,45.0,809.9,1351.1,110,0.0005,12,62.8,True,True,False,False,False,True,False,0.0,True,False,False,False,False,False,False
+site_0258,professional_services,"Portland, OR",Custom / Other,56.0,498.1,7.5,495,0.4293,0,0.0,False,False,False,False,False,False,False,0.0,True,True,True,False,False,False,False
+site_0259,beauty_wellness,"Austin, TX",Squarespace,90.1,1044.9,5709.5,633,0.0007,35,47.8,True,True,True,False,False,True,True,0.8571,True,True,True,True,True,False,False
+site_0260,local_retail_hospitality,"Seattle, WA",WordPress,45.0,1260.8,84.7,243,0.0172,55,8.4,True,True,False,False,False,False,False,0.0,False,False,True,True,False,False,False
+site_0261,beauty_wellness,"Seattle, WA",Wix,65.4,879.6,325.8,109,0.0018,9,189.1,True,True,True,False,False,True,True,0.2857,True,False,True,False,False,False,False
+site_0262,healthcare_therapy,"Portland, OR",WordPress,63.0,642.3,58.4,164,0.0199,16,4.6,True,False,False,False,False,False,False,0.0,True,True,True,True,True,False,False
+site_0263,local_retail_hospitality,"Seattle, WA",Squarespace,56.0,465.3,1143.0,401,0.0021,44,58.6,True,True,False,False,False,True,False,0.0,True,True,False,False,False,True,False
+site_0264,beauty_wellness,"Seattle, WA",Squarespace,81.2,903.1,236.7,278,0.0064,28,39.0,True,True,False,False,False,True,True,0.5714,False,True,True,True,True,False,False
+site_0265,professional_services,"Austin, TX",WordPress,79.0,471.1,454.8,3006,0.0407,19,29.1,True,True,True,False,False,True,False,0.0,True,True,True,True,True,False,False
+site_0266,healthcare_therapy,"Portland, OR",Square / Weebly,53.0,917.6,121.2,453,0.022,11,85.1,True,True,False,False,False,False,False,0.0,False,True,True,True,False,False,False
+site_0267,trades_home_services,"Nashville, TN",Squarespace,86.7,972.9,578.1,791,0.009,17,48.5,True,True,False,False,False,True,True,0.5714,True,True,True,False,False,True,False
+site_0268,healthcare_therapy,"Portland, OR",Wix,78.4,928.7,387.7,633,0.0096,11,222.8,True,True,True,False,False,True,True,0.2857,False,True,True,False,True,False,False
+site_0269,professional_services,"Portland, OR",WordPress,57.0,378.9,59.7,205,0.0186,5,14.1,True,True,False,False,False,False,False,0.0,True,True,True,True,False,False,False
+site_0270,beauty_wellness,"Seattle, WA",WordPress,72.0,1343.8,65.0,272,0.0264,11,6.9,True,True,False,False,False,True,False,0.0,True,True,True,False,True,False,False
+site_0271,healthcare_therapy,"Portland, OR",WordPress,59.0,810.6,119.6,730,0.0368,5,3.0,True,True,False,False,False,False,False,0.0,True,False,True,True,False,False,False
+site_0272,trades_home_services,"Nashville, TN",Custom / Other,42.0,467.8,3.2,137,0.297,1,0.0,False,False,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0273,trades_home_services,"Seattle, WA",Wix,82.2,884.9,1604.3,667,0.0023,11,838.0,True,True,True,False,False,True,True,0.5714,True,True,True,False,False,True,False
+site_0274,trades_home_services,"Nashville, TN",WordPress,59.5,984.8,95.1,589,0.0353,21,8.7,True,False,False,False,False,True,False,0.0,False,True,True,False,False,False,False
+site_0275,local_retail_hospitality,"Seattle, WA",Squarespace,54.5,1021.3,1966.6,239,0.0007,26,38.2,True,True,False,False,False,True,False,0.0,True,False,True,False,False,False,False
+site_0276,trades_home_services,"Seattle, WA",Square / Weebly,36.0,1718.2,97.1,0,0.0,8,85.7,True,True,False,False,False,False,False,0.0,False,True,False,False,False,True,False
+site_0277,healthcare_therapy,"Seattle, WA",WordPress,72.5,686.5,303.7,1085,0.0229,13,134.3,True,True,True,False,False,True,False,0.0,True,True,True,True,True,False,False
+site_0278,local_retail_hospitality,"Austin, TX",Custom / Other,32.0,617.0,3.3,0,0.0,5,1.7,True,True,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0279,healthcare_therapy,"Portland, OR",WordPress,71.0,497.4,54.4,586,0.0667,10,6.3,True,True,False,False,False,True,False,0.0,True,True,True,True,True,False,False
+site_0280,healthcare_therapy,"Austin, TX",Webflow,63.0,669.2,149.9,2312,0.0963,13,13.5,True,True,False,False,False,False,False,0.0,True,True,False,False,False,False,False
+site_0281,healthcare_therapy,"Austin, TX",Custom / Other,92.6,351.4,146.5,2747,0.1198,1,4.2,True,True,False,False,False,True,True,0.8571,True,True,True,True,True,False,False
+site_0282,professional_services,"Portland, OR",Custom / Other,94.7,712.3,129.2,2807,0.1232,5,13.7,True,True,False,False,False,True,True,0.5714,True,True,True,True,True,False,False
+site_0283,healthcare_therapy,"Austin, TX",WordPress,79.7,603.6,84.4,897,0.0619,17,23.3,True,True,False,False,False,True,True,0.5714,False,True,True,True,True,True,False
+site_0284,professional_services,"Austin, TX",Next.js / React,83.7,1141.3,66.7,714,0.0695,13,37.3,True,True,False,False,False,True,True,0.5714,True,True,True,True,False,False,False
+site_0285,local_retail_hospitality,"Seattle, WA",Custom / Other,53.0,709.5,29.9,416,0.0846,0,4.6,False,False,False,False,False,False,False,0.0,False,True,True,True,False,False,False
+site_0286,beauty_wellness,"Seattle, WA",WordPress,73.0,702.5,142.4,286,0.0114,16,10.6,True,True,True,False,False,True,False,0.0,True,True,True,False,False,False,False
+site_0287,trades_home_services,"Nashville, TN",WordPress,91.1,616.2,243.3,2877,0.076,7,11.2,True,True,True,False,False,True,True,0.7143,True,True,True,True,True,False,False
+site_0288,healthcare_therapy,"Seattle, WA",WordPress,58.0,1802.0,32.7,412,0.072,10,4.5,True,False,False,False,False,False,False,0.0,False,False,True,False,False,False,False
+site_0289,healthcare_therapy,"Portland, OR",Custom / Other,39.0,276.8,4.6,73,0.0949,2,0.2,False,False,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0290,healthcare_therapy,"Seattle, WA",Custom / Other,87.3,483.7,24.7,515,0.1257,3,2.2,True,True,True,False,False,True,True,0.4286,True,True,True,False,True,True,False
+site_0291,trades_home_services,"Nashville, TN",WordPress,58.0,630.9,69.0,428,0.0391,13,15.8,True,False,False,False,False,True,False,0.0,True,False,True,True,False,False,False
+site_0292,local_retail_hospitality,"Seattle, WA",Squarespace,80.2,935.9,1241.3,405,0.002,32,38.2,True,True,False,False,False,True,True,0.5714,True,False,True,True,True,False,False
+site_0293,trades_home_services,"Nashville, TN",Squarespace,74.7,787.7,233.0,982,0.0252,19,36.4,True,True,False,False,False,True,True,0.5714,False,True,True,True,False,False,False
+site_0294,local_retail_hospitality,"Seattle, WA",Custom / Other,56.0,1557.9,166.1,789,0.0323,14,81.4,True,True,False,True,False,False,False,0.0,True,True,True,False,False,False,False
+site_0295,beauty_wellness,"Seattle, WA",Custom / Other,44.0,394.1,7.1,113,0.0951,4,0.6,False,False,False,False,False,False,False,0.0,False,False,True,False,False,False,False
+site_0296,healthcare_therapy,"Seattle, WA",Shopify,66.9,1300.9,177.6,1077,0.0394,22,58.8,True,True,True,False,False,True,False,0.1429,False,False,True,True,True,False,False
+site_0297,local_retail_hospitality,"Austin, TX",Shopify,59.4,595.0,529.4,2583,0.0281,36,156.9,True,True,True,False,False,True,False,0.1429,False,True,False,False,False,True,False
+site_0298,healthcare_therapy,"Austin, TX",WordPress,57.0,1058.2,65.8,707,0.0597,14,11.2,True,True,False,False,False,False,False,0.0,False,False,True,True,False,True,False
+site_0299,trades_home_services,"Nashville, TN",WordPress,74.0,331.0,408.3,855,0.012,77,63.0,True,True,False,False,False,True,False,0.0,True,True,True,False,True,True,False
+site_0300,professional_services,"Nashville, TN",WordPress,65.9,907.1,77.7,214,0.0163,34,19.3,True,True,False,False,False,True,False,0.1429,True,True,True,True,False,True,False
+site_0301,beauty_wellness,"Seattle, WA",WordPress,77.1,527.2,155.5,259,0.0102,0,34.4,True,True,False,False,False,True,True,0.7143,True,True,False,False,False,False,False
+site_0302,healthcare_therapy,"Portland, OR",WordPress,66.9,3263.5,66.2,533,0.0517,23,4.7,True,False,False,False,False,True,False,0.1429,False,True,True,False,True,False,False
+site_0303,local_retail_hospitality,"Austin, TX",WordPress,65.0,959.5,60.2,270,0.0296,18,4.6,True,True,False,False,False,True,False,0.0,True,True,True,True,False,False,False
+site_0304,healthcare_therapy,"Portland, OR",Squarespace,80.3,794.2,101.0,861,0.0548,18,36.1,True,True,False,False,False,True,True,0.4286,True,True,True,False,False,False,False
+site_0305,beauty_wellness,"Seattle, WA",Squarespace,74.8,895.9,167.4,188,0.0068,23,41.5,True,True,False,False,False,True,True,0.4286,False,True,True,False,True,False,False
+site_0306,beauty_wellness,"Seattle, WA",WordPress,60.0,2684.1,96.2,484,0.0277,20,10.0,True,True,False,False,False,False,False,0.0,False,False,True,True,True,False,False
+site_0307,healthcare_therapy,"Portland, OR",Custom / Other,80.7,954.0,283.7,1523,0.0319,12,3.5,True,True,False,False,False,True,False,0.5714,True,True,True,True,False,False,True
+site_0308,beauty_wellness,"Seattle, WA",WordPress,68.4,374.9,99.0,278,0.0174,8,12.7,True,False,False,False,False,True,False,0.1429,True,False,True,True,True,False,False
+site_0309,beauty_wellness,"Austin, TX",WordPress,78.0,808.4,127.5,321,0.0158,16,15.8,True,True,False,False,False,True,False,0.0,True,True,True,True,True,False,False
+site_0310,professional_services,"Nashville, TN",WordPress,69.1,1350.2,1369.3,519,0.0025,54,13.5,True,False,False,False,False,True,True,0.7143,False,True,True,False,False,False,False
+site_0311,healthcare_therapy,"Portland, OR",Custom / Other,87.6,921.4,30.7,991,0.1877,6,1.6,True,True,False,False,False,True,True,0.8571,True,True,True,True,False,False,False
+site_0312,trades_home_services,"Austin, TX",Custom / Other,69.7,510.2,74.8,53,0.0044,17,45.1,True,True,False,False,False,True,True,0.5714,True,True,True,True,False,False,False
+site_0313,professional_services,"Nashville, TN",WordPress,97.1,600.5,162.7,2594,0.0952,16,13.0,True,True,True,False,False,True,True,0.7143,True,True,True,True,True,True,False
+site_0314,beauty_wellness,"Seattle, WA",Squarespace,69.7,951.8,322.8,199,0.0038,15,38.1,True,True,False,False,False,True,True,0.5714,False,True,False,False,True,False,False
+site_0315,professional_services,"Nashville, TN",Custom / Other,41.0,506.2,5.5,46,0.0566,1,0.0,True,False,False,False,False,False,False,0.0,True,True,False,False,False,False,False
+site_0316,trades_home_services,"Nashville, TN",WordPress,95.6,512.0,352.6,2913,0.0527,3,80.1,True,True,True,False,False,True,True,0.8571,True,True,True,True,True,False,False
+site_0317,beauty_wellness,"Austin, TX",WordPress,39.0,1204.9,61.9,41,0.0045,2,3.8,False,False,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0318,professional_services,"Austin, TX",Custom / Other,57.0,3158.4,198.6,951,0.0319,3,30.7,True,True,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0319,beauty_wellness,"Seattle, WA",Squarespace,68.0,747.9,155.7,242,0.0096,15,36.3,True,True,False,False,False,True,False,0.0,True,True,True,False,True,False,False
+site_0320,healthcare_therapy,"Austin, TX",WordPress,82.1,861.2,156.2,721,0.0271,10,15.2,True,False,False,False,False,True,True,0.7143,True,True,True,True,True,False,False
+site_0321,beauty_wellness,"Seattle, WA",Squarespace,36.0,385.9,67.6,19,0.002,12,33.2,True,True,False,False,False,True,False,0.0,False,False,False,False,False,False,False
+site_0322,local_retail_hospitality,"Seattle, WA",WordPress,59.1,2236.9,144.1,786,0.0312,66,19.5,True,False,True,True,False,True,True,0.7143,False,True,False,False,False,True,True
+site_0323,local_retail_hospitality,"Seattle, WA",Shopify,59.9,785.7,320.1,1226,0.0221,35,75.5,True,True,True,False,False,True,False,0.1429,False,False,True,True,False,False,False
+site_0324,healthcare_therapy,"Portland, OR",WordPress,67.0,1718.5,86.9,594,0.0458,9,9.7,True,True,False,False,False,True,False,0.0,True,True,True,True,False,False,True
+site_0325,beauty_wellness,"Austin, TX",Custom / Other,56.0,532.0,50.3,176,0.0214,7,1.4,True,True,False,False,False,False,False,0.0,False,True,True,True,True,False,False
+site_0326,beauty_wellness,"Seattle, WA",Custom / Other,64.0,932.6,52.1,718,0.0848,1,2.6,False,False,False,False,False,False,False,0.0,True,True,True,True,True,False,False
+site_0327,healthcare_therapy,"Austin, TX",WordPress,58.0,2684.9,256.8,1054,0.0255,11,5.4,True,False,False,False,False,True,False,0.0,False,False,True,True,True,False,False
+site_0328,healthcare_therapy,"Portland, OR",Custom / Other,79.6,567.6,45.7,413,0.0641,6,5.5,True,True,False,True,False,True,True,0.8571,False,True,True,True,False,False,False
+site_0329,healthcare_therapy,"Portland, OR",WordPress,76.0,494.1,165.5,1600,0.0651,20,1.7,True,True,False,False,False,True,False,0.0,True,True,True,True,True,False,False
+site_0330,beauty_wellness,"Austin, TX",Squarespace,71.4,637.2,123.2,198,0.01,19,37.7,True,True,False,False,False,True,True,0.1429,True,True,False,False,True,False,False
+site_0331,healthcare_therapy,"Portland, OR",Custom / Other,46.0,570.8,14.2,228,0.0989,3,5.0,True,True,False,False,False,False,False,0.0,False,False,True,False,False,False,False
+site_0332,trades_home_services,"Nashville, TN",WordPress,66.0,557.7,184.4,190,0.0062,8,31.5,True,True,False,False,False,True,False,0.0,True,True,True,True,False,True,False
+site_0333,professional_services,"Nashville, TN",WordPress,60.0,708.5,36.5,308,0.0538,5,2.3,True,True,False,False,False,True,False,0.0,True,True,False,False,False,False,False
+site_0334,beauty_wellness,"Seattle, WA",Custom / Other,52.0,464.1,6.4,135,0.1138,4,0.0,True,False,False,False,False,False,False,0.0,True,False,True,True,False,False,False
+site_0335,local_retail_hospitality,"Seattle, WA",Square / Weebly,36.0,1008.6,104.0,0,0.0,10,91.1,True,True,False,False,False,False,False,0.0,False,True,False,False,False,True,True
+site_0336,local_retail_hospitality,"Seattle, WA",Squarespace,78.3,1034.5,85.2,377,0.0291,14,34.3,True,True,False,False,False,True,True,0.4286,True,True,True,False,False,False,False
+site_0337,beauty_wellness,"Seattle, WA",Custom / Other,59.0,525.1,5.3,68,0.0685,2,0.9,True,True,False,False,False,True,False,0.0,True,True,True,True,False,False,False
+site_0338,beauty_wellness,"Seattle, WA",WordPress,58.0,805.8,167.8,620,0.0213,15,12.6,True,False,False,False,False,False,False,0.0,True,False,True,True,False,False,False
+site_0339,professional_services,"Nashville, TN",WordPress,64.9,900.0,384.6,1378,0.0243,4,101.2,True,True,False,False,False,True,False,0.1429,True,True,False,False,False,False,False
+site_0340,trades_home_services,"Nashville, TN",Squarespace,81.2,762.2,671.6,1317,0.0116,30,59.4,True,True,False,False,False,True,True,0.5714,True,False,True,False,True,False,False
+site_0341,healthcare_therapy,"Portland, OR",Custom / Other,71.0,1474.7,35.5,596,0.1068,3,0.7,True,True,False,False,False,False,False,0.0,True,True,True,True,True,False,False
+site_0342,trades_home_services,"Seattle, WA",Squarespace,54.3,786.8,116.9,82,0.0041,13,37.4,True,True,False,False,False,True,True,0.4286,False,False,False,False,False,False,False
+site_0343,beauty_wellness,"Seattle, WA",Wix,53.4,1116.1,769.5,18,0.0001,11,528.9,True,True,True,False,False,True,True,0.2857,False,False,False,False,True,False,False
+site_0344,local_retail_hospitality,"Austin, TX",Square / Weebly,44.0,866.1,45.7,89,0.0112,13,17.5,True,True,False,False,False,False,False,0.0,False,True,True,False,False,False,False
+site_0345,trades_home_services,"Austin, TX",Squarespace,73.2,643.7,695.2,323,0.003,25,39.6,True,True,False,False,False,True,True,0.5714,False,True,True,False,False,False,False
+site_0346,local_retail_hospitality,"Austin, TX",GoDaddy,57.0,285.7,12.1,387,0.199,1,0.3,False,False,False,False,False,False,False,0.0,True,False,True,False,False,False,False
+site_0347,healthcare_therapy,"Boston, MA",WordPress,88.1,653.5,164.3,1578,0.0559,14,25.4,True,True,False,False,False,True,True,0.7143,True,True,True,True,False,False,False
+site_0348,healthcare_therapy,"Austin, TX",WordPress,81.7,1717.7,94.6,541,0.035,16,11.7,True,True,False,False,False,True,True,0.5714,True,True,True,True,True,False,False
+site_0349,healthcare_therapy,"Portland, OR",WordPress,71.0,2129.6,100.0,579,0.0359,20,13.7,True,True,False,False,False,True,False,0.0,True,True,True,True,True,False,False
+site_0350,healthcare_therapy,"Portland, OR",Custom / Other,47.0,1107.2,4.9,356,0.4464,0,0.3,False,False,False,False,False,False,False,0.0,False,False,True,False,False,False,False
+site_0351,beauty_wellness,"Seattle, WA",Squarespace,50.5,851.0,123.0,47,0.002,24,36.0,True,True,False,False,False,True,False,0.0,False,True,False,False,True,False,False
+site_0352,professional_services,"Nashville, TN",Squarespace,59.0,832.0,625.5,729,0.0072,46,43.0,True,True,False,False,False,True,False,0.0,False,True,True,True,False,False,False
+site_0353,professional_services,"Nashville, TN",WordPress,64.0,345.5,93.1,478,0.0315,9,12.5,True,False,False,False,False,True,False,0.0,True,True,True,True,False,False,False
+site_0354,beauty_wellness,"Boston, MA",Squarespace,75.9,736.3,387.4,1209,0.0201,32,38.4,True,True,False,False,False,True,True,0.1429,True,True,False,False,True,True,False
+site_0355,trades_home_services,"Nashville, TN",WordPress,85.7,337.2,248.8,1146,0.0338,4,22.0,True,True,True,False,False,True,True,0.5714,False,True,True,True,True,False,False
+site_0356,beauty_wellness,"Seattle, WA",Wix,74.4,848.5,778.7,455,0.0033,11,471.0,True,True,True,False,False,True,True,0.2857,False,True,True,False,False,False,False
+site_0357,professional_services,"Nashville, TN",WordPress,68.5,404.6,308.5,938,0.0199,32,155.8,True,True,False,True,False,True,False,0.0,True,True,True,True,False,False,False
+site_0358,local_retail_hospitality,"Portland, OR",WordPress,58.0,1272.4,42.0,279,0.0366,9,4.9,True,False,False,False,False,False,False,0.0,True,False,True,False,False,False,False
+site_0359,local_retail_hospitality,"Seattle, WA",Squarespace,54.5,891.8,1612.3,252,0.0009,34,38.2,True,True,False,False,False,True,False,0.0,False,False,False,False,True,False,False
+site_0360,beauty_wellness,"Seattle, WA",WordPress,68.4,907.8,61.8,390,0.0369,16,12.5,True,False,False,False,False,True,False,0.1429,True,True,True,False,False,True,False
+site_0361,trades_home_services,"Nashville, TN",Custom / Other,30.5,535.9,295.2,0,0.0,2,288.5,True,False,False,False,False,False,False,0.0,False,True,False,False,False,False,False
+site_0362,local_retail_hospitality,"Austin, TX",Shopify,77.6,676.6,374.8,1081,0.0172,29,129.7,True,True,True,False,False,True,True,0.7143,True,True,False,False,False,True,True
+site_0363,healthcare_therapy,"Portland, OR",WordPress,79.1,3458.9,174.7,767,0.0288,24,14.6,True,True,False,False,False,True,True,0.8571,True,False,True,True,True,True,False
+site_0364,beauty_wellness,"Seattle, WA",Squarespace,60.5,793.4,896.7,549,0.0036,27,36.8,True,True,False,False,False,True,False,0.0,True,True,False,False,True,False,False
+site_0365,healthcare_therapy,"Seattle, WA",Custom / Other,91.6,499.1,108.4,1490,0.0861,6,9.5,True,True,False,True,False,True,True,0.8571,True,True,True,True,True,False,False
+site_0366,healthcare_therapy,"Seattle, WA",WordPress,92.1,804.0,233.8,1895,0.0511,0,21.0,True,False,True,False,False,True,True,0.7143,True,True,True,True,True,False,False
+site_0367,professional_services,"Seattle, WA",WordPress,89.1,926.4,114.8,4681,0.2527,2,47.1,True,True,True,False,False,True,True,0.7143,True,True,True,True,False,True,False
+site_0368,healthcare_therapy,"Seattle, WA",Custom / Other,66.0,1355.4,15.7,327,0.1248,7,0.4,True,False,False,False,False,False,False,0.0,True,True,True,True,True,False,False
+site_0369,beauty_wellness,"Seattle, WA",WordPress,80.4,393.1,239.3,992,0.026,45,47.0,True,True,False,False,False,True,True,0.1429,True,True,True,True,True,False,False
+site_0370,trades_home_services,"Austin, TX",WordPress,55.0,1106.6,224.5,580,0.0153,10,10.0,True,True,False,False,False,False,False,0.0,False,False,True,False,False,False,False
+site_0371,beauty_wellness,"Seattle, WA",Squarespace,81.2,863.5,198.6,411,0.011,24,37.8,True,True,False,False,False,True,True,0.5714,True,False,True,False,True,False,False
+site_0372,healthcare_therapy,"Austin, TX",Custom / Other,29.0,1340.0,7.5,14,0.0133,0,0.0,False,False,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0373,trades_home_services,"Austin, TX",WordPress,63.0,1736.3,156.3,154,0.0066,8,12.1,True,True,False,False,False,True,False,0.0,True,True,True,False,False,False,False
+site_0374,trades_home_services,"Seattle, WA",Custom / Other,46.0,759.2,6.3,223,0.2101,1,0.2,False,False,False,False,False,False,False,0.0,False,True,True,False,False,False,False
+site_0375,trades_home_services,"Nashville, TN",WordPress,92.0,376.3,777.8,5257,0.0419,41,464.2,True,False,True,False,False,True,True,1.0,True,True,True,True,True,True,True
+site_0376,local_retail_hospitality,"Austin, TX",Wix,71.4,925.5,747.4,341,0.0027,11,338.8,True,True,True,False,False,True,True,0.2857,False,True,True,False,False,False,False
+site_0377,professional_services,"Nashville, TN",WordPress,51.0,503.7,59.5,121,0.014,8,7.5,True,True,False,False,False,True,False,0.0,False,False,True,False,False,False,False
+site_0378,beauty_wellness,"Seattle, WA",Squarespace,79.2,665.6,333.1,501,0.0084,25,38.3,True,True,False,False,False,True,True,0.5714,True,True,False,False,True,False,False
+site_0379,professional_services,"Nashville, TN",Next.js / React,62.0,661.5,23.2,547,0.159,9,5.0,False,False,False,False,False,False,False,0.0,True,True,True,True,False,False,False
+site_0380,healthcare_therapy,"Austin, TX",WordPress,64.4,772.1,232.6,548,0.0151,76,53.5,False,False,False,False,False,True,False,0.1429,False,True,True,True,True,False,False
+site_0381,beauty_wellness,"Seattle, WA",Squarespace,51.5,737.0,525.5,101,0.0012,25,35.4,True,True,False,False,False,True,False,0.0,True,False,False,False,True,False,False
+site_0382,healthcare_therapy,"Portland, OR",WordPress,67.0,2823.9,89.9,390,0.0267,17,36.1,True,False,False,False,False,True,False,0.0,True,True,True,True,True,False,False
+site_0383,local_retail_hospitality,"Seattle, WA",Squarespace,64.5,797.8,1375.4,170,0.0008,27,37.0,True,True,False,False,False,True,True,0.0,True,False,True,False,False,False,False
+site_0384,professional_services,"Portland, OR",WordPress,57.0,5072.4,212.3,1474,0.0434,10,8.8,True,False,False,False,False,False,False,0.0,True,False,True,True,False,False,False
+site_0385,beauty_wellness,"Seattle, WA",Wix,82.4,660.8,1349.8,333,0.0014,11,550.0,True,True,True,False,False,True,True,0.2857,True,True,True,False,True,False,False
+site_0386,trades_home_services,"Seattle, WA",Square / Weebly,30.0,1207.4,55.8,0,0.0,8,45.5,True,True,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0387,trades_home_services,"Nashville, TN",Shopify,56.4,441.2,171.1,897,0.037,19,51.9,True,True,True,False,False,True,False,0.1429,False,False,False,False,False,False,False
+site_0388,trades_home_services,"Nashville, TN",WordPress,88.7,950.4,170.3,1154,0.0439,17,57.9,True,True,True,False,False,True,True,0.5714,True,True,True,True,True,True,False
+site_0389,healthcare_therapy,"Seattle, WA",Custom / Other,89.6,1158.6,61.0,1053,0.1083,5,5.7,True,True,False,True,False,True,True,0.8571,True,True,True,True,True,False,False
+site_0390,beauty_wellness,"Seattle, WA",WordPress,69.4,1306.1,131.7,525,0.0235,16,44.3,True,True,False,False,False,True,False,0.1429,False,True,True,False,False,False,False
+site_0391,professional_services,"Nashville, TN",Custom / Other,3.0,3915.2,26.6,8,0.0016,0,25.3,True,False,False,True,True,False,False,0.0,False,False,False,False,False,False,False
+site_0392,beauty_wellness,"Seattle, WA",WordPress,64.5,363.9,427.3,252,0.0035,9,214.6,True,True,False,False,False,True,False,0.0,True,True,True,True,False,False,False
+site_0393,healthcare_therapy,"Boston, MA",WordPress,81.7,1357.2,87.5,491,0.0357,16,12.1,True,True,False,False,False,True,True,0.5714,True,True,True,True,False,False,False
+site_0394,beauty_wellness,"Seattle, WA",Wix,61.9,709.8,356.1,53,0.0009,11,228.1,True,True,True,False,False,True,True,0.1429,True,True,False,False,False,False,False
+site_0395,trades_home_services,"Nashville, TN",WordPress,80.1,767.3,251.9,638,0.0168,22,22.4,True,True,False,False,False,True,False,0.8571,True,True,True,True,True,False,False
+site_0396,beauty_wellness,"Seattle, WA",Custom / Other,66.0,361.0,33.3,389,0.0681,2,4.1,False,False,False,False,False,False,False,0.0,True,True,True,False,True,False,False
+site_0397,beauty_wellness,"Seattle, WA",Custom / Other,67.9,723.4,11.7,46,0.0234,4,0.9,True,True,True,False,False,True,True,0.2857,True,True,True,True,False,False,False
+site_0398,trades_home_services,"Austin, TX",HubSpot,69.0,715.9,41.9,501,0.0784,11,5.8,True,False,False,False,False,True,False,0.0,True,True,True,True,True,False,False
+site_0399,healthcare_therapy,"Seattle, WA",Webflow,74.0,776.4,91.6,794,0.0516,8,28.8,True,True,True,False,False,True,False,0.0,True,True,True,True,True,False,False
+site_0400,beauty_wellness,"Seattle, WA",Squarespace,81.5,1074.7,643.4,1517,0.0138,28,47.6,True,True,False,False,False,True,True,0.0,True,True,True,True,True,True,True
+site_0401,professional_services,"Nashville, TN",WordPress,89.6,338.1,167.9,1261,0.0445,50,23.8,True,True,True,False,False,True,True,0.8571,True,True,True,True,True,True,False
+site_0402,beauty_wellness,"Seattle, WA",Squarespace,58.9,883.1,54.3,51,0.0055,13,32.5,True,True,False,False,False,True,True,0.2857,False,True,False,False,False,False,False
+site_0403,trades_home_services,"Austin, TX",WordPress,74.4,956.9,115.8,787,0.042,12,6.2,True,True,True,False,False,True,False,0.1429,False,True,True,True,True,False,False
+site_0404,trades_home_services,"Nashville, TN",Custom / Other,99.0,691.0,215.7,2870,0.0793,2,8.2,True,True,False,False,False,True,True,1.0,True,True,True,True,True,False,False
+site_0405,professional_services,"Nashville, TN",Custom / Other,89.1,1216.7,85.5,1579,0.1161,2,12.7,True,True,False,False,False,True,True,0.7143,True,True,True,True,True,True,False
+site_0406,beauty_wellness,"Seattle, WA",Squarespace,80.5,434.7,1183.4,486,0.0025,24,101.6,True,True,False,False,False,True,True,0.0,True,True,True,True,True,False,False
+site_0407,professional_services,"Boston, MA",Custom / Other,54.0,982.7,101.6,560,0.0302,12,21.7,True,False,False,False,False,False,False,0.0,False,False,True,True,False,True,False
+site_0408,beauty_wellness,"Austin, TX",WordPress,54.4,305.3,183.5,159,0.0052,8,8.6,True,True,False,False,False,True,False,0.1429,True,True,False,False,False,True,False
+site_0409,beauty_wellness,"Seattle, WA",Next.js / React,56.0,2059.9,83.2,162,0.0115,12,71.9,True,False,False,False,False,False,False,0.0,True,True,True,True,False,False,False
+site_0410,beauty_wellness,"Boston, MA",Custom / Other,57.0,275.7,34.2,578,0.0968,11,7.0,False,False,False,False,False,False,False,0.0,False,False,True,True,True,True,False
+site_0411,beauty_wellness,"Seattle, WA",Squarespace,82.7,861.6,155.4,268,0.0099,16,37.4,True,True,False,False,False,True,True,0.5714,True,False,True,False,True,False,False
+site_0412,trades_home_services,"Seattle, WA",Custom / Other,71.0,493.7,76.5,367,0.0263,1,14.5,True,True,False,False,False,True,False,0.0,True,True,True,False,False,False,False
+site_0413,local_retail_hospitality,"Boston, MA",Wix,75.8,789.2,706.5,213,0.002,11,491.6,True,True,True,False,False,True,True,0.4286,True,True,True,False,False,False,False
+site_0414,healthcare_therapy,"Seattle, WA",WordPress,83.1,1107.9,109.0,358,0.0204,21,13.8,True,True,False,False,False,True,True,0.8571,False,False,True,True,True,True,False
+site_0415,trades_home_services,"Boston, MA",Custom / Other,88.7,419.9,32.6,1098,0.1914,2,1.8,True,True,True,False,False,True,True,0.5714,True,True,True,True,False,False,False
+site_0416,trades_home_services,"Austin, TX",Custom / Other,85.7,739.0,81.1,1231,0.0933,5,12.8,True,True,False,False,False,True,False,0.5714,True,True,True,True,True,False,False
+site_0417,professional_services,"Boston, MA",Custom / Other,53.0,1141.9,129.3,298,0.0126,12,34.4,True,False,False,False,False,False,False,0.0,False,True,True,True,False,False,False
+site_0418,trades_home_services,"Austin, TX",WordPress,78.4,1379.4,123.3,676,0.0374,39,18.2,True,True,False,False,False,True,False,0.1429,True,True,True,True,True,False,False
+site_0419,professional_services,"Nashville, TN",WordPress,66.0,3973.5,374.8,668,0.0121,18,30.6,True,True,False,False,False,True,False,0.0,True,True,True,False,False,True,True
+site_0420,trades_home_services,"Nashville, TN",Custom / Other,93.6,503.9,49.7,3363,0.39,3,10.6,True,True,True,False,False,True,True,0.8571,True,True,True,True,False,False,False
+site_0421,beauty_wellness,"Seattle, WA",WordPress,64.0,1482.4,124.8,147,0.0073,16,19.9,True,True,False,False,False,True,False,0.0,False,True,True,True,True,False,False
+site_0422,local_retail_hospitality,"Austin, TX",WordPress,66.0,3558.8,121.0,399,0.0192,0,35.3,True,True,False,False,False,True,False,0.0,False,True,True,True,False,True,False
+site_0423,beauty_wellness,"Seattle, WA",Squarespace,73.2,661.0,125.7,73,0.0035,31,39.1,True,True,False,False,False,True,True,0.5714,False,True,True,False,True,False,False
+site_0424,professional_services,"Nashville, TN",WordPress,84.1,4382.7,260.4,835,0.0207,43,7.6,True,True,False,False,False,True,True,0.7143,True,True,True,True,True,False,False
+site_0425,trades_home_services,"Nashville, TN",Custom / Other,93.6,526.4,51.4,3441,0.3938,3,9.9,True,True,True,False,False,True,True,0.8571,True,True,True,True,False,False,False
+site_0426,healthcare_therapy,"Seattle, WA",Wix,79.4,878.3,838.8,590,0.0045,11,535.0,True,True,True,False,False,True,True,0.2857,False,True,True,False,True,False,False
+site_0427,beauty_wellness,"Seattle, WA",Squarespace,82.3,376.1,92.4,592,0.038,16,35.1,True,True,False,False,False,True,True,0.4286,True,True,True,False,False,False,False
+site_0428,healthcare_therapy,"Austin, TX",Custom / Other,66.0,1168.3,18.0,451,0.1557,9,0.4,True,False,False,False,False,False,False,0.0,True,True,True,True,True,False,False
+site_0429,beauty_wellness,"Boston, MA",Custom / Other,26.5,436.3,219.0,0,0.0,6,214.6,False,False,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0430,beauty_wellness,"Seattle, WA",Shopify,70.0,677.9,149.8,581,0.0221,19,82.0,True,True,True,False,False,False,False,0.0,False,True,True,True,True,False,False
+site_0431,beauty_wellness,"Seattle, WA",WordPress,49.0,831.4,87.8,18,0.0014,1,4.3,True,True,False,False,False,True,False,0.0,False,True,False,False,True,False,False
+site_0432,beauty_wellness,"Austin, TX",Custom / Other,32.0,405.6,42.7,0,0.0,1,26.1,False,False,False,False,False,False,False,0.0,False,True,False,False,False,False,False
+site_0433,healthcare_therapy,"Seattle, WA",Custom / Other,51.0,910.9,84.9,1090,0.0887,7,5.0,True,False,False,True,False,False,False,0.0,True,True,True,False,False,True,False
+site_0434,trades_home_services,"Seattle, WA",Squarespace,48.0,459.4,89.3,258,0.0162,17,34.5,False,False,False,False,False,True,False,0.0,True,False,False,False,False,False,False
+site_0435,beauty_wellness,"Boston, MA",Custom / Other,35.0,1165.3,17.0,26,0.0097,2,0.8,True,False,False,False,False,False,False,0.0,False,True,False,False,False,False,False
+site_0436,professional_services,"Nashville, TN",Custom / Other,79.0,1395.1,123.9,877,0.038,2,33.9,True,True,True,False,False,True,True,0.0,True,True,False,False,True,False,False
+site_0437,professional_services,"Austin, TX",Custom / Other,87.1,741.5,147.4,1122,0.0461,8,16.5,True,True,True,False,False,True,True,0.7143,True,True,False,False,False,False,False
+site_0438,trades_home_services,"Seattle, WA",Custom / Other,66.0,820.3,45.1,835,0.094,20,9.3,True,False,False,False,False,False,False,0.0,True,True,True,False,True,False,False
+site_0439,beauty_wellness,"Seattle, WA",GoDaddy,65.3,374.6,105.8,142,0.0083,4,2.3,True,True,True,False,False,True,True,0.4286,True,True,False,False,False,False,False
+site_0440,trades_home_services,"Seattle, WA",WordPress,66.0,2181.4,45.9,846,0.1021,18,6.7,True,True,True,False,False,True,False,0.0,False,True,True,False,True,True,False
+site_0441,trades_home_services,"Nashville, TN",Custom / Other,59.0,423.6,27.3,239,0.0494,3,1.0,False,False,False,False,False,False,False,0.0,False,True,True,False,True,True,False
+site_0442,beauty_wellness,"Seattle, WA",Custom / Other,61.0,460.9,12.7,452,0.2099,17,0.5,True,False,False,False,False,False,False,0.0,True,True,True,True,True,False,False
+site_0443,professional_services,"Nashville, TN",WordPress,57.0,290.4,111.2,202,0.011,18,19.1,True,True,False,False,False,True,False,0.0,False,True,True,True,False,False,False
+site_0444,beauty_wellness,"Boston, MA",Custom / Other,54.0,475.6,5.9,29,0.0395,5,0.5,True,True,False,False,False,True,False,0.0,True,True,False,False,True,False,False
+site_0445,professional_services,"Boston, MA",Custom / Other,28.0,381.8,0.7,0,0.0,1,0.0,True,False,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0446,trades_home_services,"Nashville, TN",GoDaddy,67.9,460.0,189.2,248,0.0079,5,3.5,True,True,True,False,False,True,True,0.2857,True,True,True,True,False,False,False
+site_0447,trades_home_services,"Seattle, WA",Duda,60.0,615.7,146.8,644,0.0263,5,29.8,True,True,True,False,False,True,False,0.0,True,True,True,True,False,False,False
+site_0448,professional_services,"Seattle, WA",Custom / Other,86.6,470.0,25.3,1085,0.2697,3,1.1,True,True,False,False,False,True,True,0.8571,True,True,True,True,False,False,False
+site_0449,professional_services,"Nashville, TN",WordPress,92.6,1662.9,119.1,1439,0.0736,23,26.0,True,True,False,False,False,True,True,0.7143,True,True,True,True,True,False,False
+site_0450,trades_home_services,"Nashville, TN",Shopify,59.5,534.5,261.0,962,0.0241,30,88.1,True,True,True,False,False,False,False,0.0,True,False,False,False,True,False,False
+site_0451,beauty_wellness,"Boston, MA",WordPress,61.0,2382.2,375.5,39731,0.6957,3,1.5,True,True,False,False,False,True,False,0.0,True,True,False,False,False,False,False
+site_0452,trades_home_services,"Phoenix, AZ",GoDaddy,78.3,333.0,190.7,747,0.0234,5,2.7,True,True,True,False,False,True,True,0.4286,True,True,True,True,False,True,False
+site_0453,trades_home_services,"Nashville, TN",Shopify,72.4,841.5,250.5,841,0.0206,20,67.0,True,True,True,False,False,True,False,0.1429,False,True,True,True,True,True,False
+site_0454,healthcare_therapy,"Austin, TX",WordPress,83.9,1366.3,281.2,2267,0.0504,20,37.8,True,True,True,False,False,True,False,0.2857,True,True,True,True,True,True,False
+site_0455,beauty_wellness,"Boston, MA",WordPress,69.0,862.6,159.7,603,0.0212,20,7.6,True,True,False,False,False,False,False,0.0,True,True,True,True,True,False,False
+site_0456,trades_home_services,"Phoenix, AZ",Duda,85.1,730.6,556.8,1367,0.0165,5,89.7,True,True,True,False,False,True,True,0.7143,True,True,True,True,False,False,False
+site_0457,beauty_wellness,"Boston, MA",Custom / Other,50.0,825.9,15.1,215,0.0831,9,1.7,True,True,False,False,False,False,False,0.0,False,False,True,False,False,False,False
+site_0458,healthcare_therapy,"Boston, MA",WordPress,67.5,1061.1,80.4,524,0.0439,21,22.0,True,True,False,False,False,True,False,0.0,True,True,True,True,False,False,False
+site_0459,local_retail_hospitality,"Seattle, WA",Custom / Other,53.0,946.4,11.6,63,0.036,2,4.9,True,True,False,False,False,False,False,0.0,False,True,True,False,True,False,False
+site_0460,trades_home_services,"Austin, TX",Custom / Other,59.5,925.1,298.1,973,0.0219,28,122.0,True,True,False,False,False,True,False,0.0,True,True,False,False,False,False,False
+site_0461,local_retail_hospitality,"Seattle, WA",Wix,62.5,789.0,586.9,329,0.0032,11,315.0,True,True,True,False,False,True,False,0.0,True,True,True,False,False,False,False
+site_0462,trades_home_services,"Austin, TX",Custom / Other,50.0,1306.8,33.2,426,0.0796,10,3.6,True,False,False,False,False,False,False,0.0,False,False,True,True,False,False,False
+site_0463,trades_home_services,"Nashville, TN",WordPress,55.9,1450.1,167.9,151,0.0057,30,105.9,True,True,False,False,False,True,False,0.1429,True,True,False,False,False,False,False
+site_0464,local_retail_hospitality,"Seattle, WA",Shopify,63.9,663.2,638.9,1886,0.0175,25,124.9,True,True,True,False,False,True,False,0.1429,False,True,False,False,False,True,False
+site_0465,healthcare_therapy,"Seattle, WA",Custom / Other,30.0,535.9,6.7,0,0.0,1,0.0,True,True,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0466,trades_home_services,"Austin, TX",Shopify,62.4,779.0,2666.7,1453,0.0037,59,1106.8,True,True,True,False,False,True,False,0.1429,False,True,True,True,False,True,False
+site_0467,trades_home_services,"Seattle, WA",Shopify,55.9,1332.9,355.1,751,0.0125,29,150.3,True,True,True,False,False,True,False,0.1429,False,False,False,False,False,False,False
+site_0468,local_retail_hospitality,"Boston, MA",Shopify,54.4,791.5,159.8,159,0.0055,18,65.3,True,True,True,False,False,True,False,0.1429,True,False,False,False,False,False,False
+site_0469,healthcare_therapy,"Austin, TX",Custom / Other,69.0,841.0,85.0,1165,0.0878,1,1.6,True,True,True,False,False,False,False,0.0,True,True,True,True,False,False,False
+site_0470,beauty_wellness,"Austin, TX",WordPress,60.0,1240.5,130.5,270,0.0134,5,3.0,True,False,False,False,False,False,False,0.0,True,False,True,False,True,False,False
+site_0471,trades_home_services,"Portland, OR",Shopify,53.0,578.1,831.7,388,0.0026,39,577.6,True,True,True,False,False,False,False,0.0,False,False,True,False,False,True,False
+site_0472,professional_services,"Seattle, WA",WordPress,64.8,737.0,233.3,482,0.0123,17,160.9,True,True,True,True,False,True,True,0.4286,False,True,True,True,False,False,False
+site_0473,trades_home_services,"Seattle, WA",Custom / Other,57.0,575.0,62.0,617,0.0626,11,6.8,True,False,False,False,False,False,False,0.0,True,True,False,False,False,False,False
+site_0474,healthcare_therapy,"Seattle, WA",WordPress,55.0,504.2,216.1,861,0.0228,31,32.5,True,True,False,True,False,True,False,0.0,False,True,True,True,False,False,False
+site_0475,local_retail_hospitality,"Boston, MA",Shopify,55.4,1061.4,147.7,127,0.0054,12,54.2,True,True,True,False,False,True,False,0.1429,False,True,False,False,False,False,False
+site_0476,local_retail_hospitality,"Seattle, WA",Shopify,50.0,498.4,65.2,61,0.0063,16,49.8,True,True,True,False,False,False,False,0.0,False,True,True,False,False,False,False
+site_0477,local_retail_hospitality,"Boston, MA",Shopify,62.4,881.2,495.0,549,0.0064,43,345.8,True,True,True,False,False,True,False,0.1429,False,True,True,False,False,True,False
+site_0478,healthcare_therapy,"Seattle, WA",Custom / Other,85.1,1370.8,44.6,411,0.0561,6,5.5,True,True,False,True,False,True,True,0.7143,True,True,True,True,True,False,False
+site_0479,beauty_wellness,"Boston, MA",WordPress,80.4,1073.6,228.8,2426,0.0649,26,27.1,True,True,True,False,False,True,False,0.2857,True,True,True,False,False,False,False
+site_0480,trades_home_services,"Austin, TX",WordPress,62.5,908.6,119.2,457,0.0248,29,19.2,True,True,False,False,False,True,False,0.0,True,False,True,True,False,False,False
+site_0481,local_retail_hospitality,"Seattle, WA",Shopify,62.9,600.9,721.3,1472,0.013,31,141.5,True,True,True,False,False,True,False,0.1429,False,True,False,False,False,False,False
+site_0482,trades_home_services,"Phoenix, AZ",Custom / Other,63.0,1383.5,20.0,627,0.1855,5,1.9,True,True,False,False,False,False,False,0.0,True,True,True,True,False,False,False
+site_0483,beauty_wellness,"Seattle, WA",WordPress,89.7,1063.3,134.9,1294,0.0618,10,10.1,True,True,False,False,False,True,True,0.5714,True,True,True,True,True,True,False
+site_0484,trades_home_services,"Phoenix, AZ",WordPress,73.4,1459.5,166.5,1935,0.0682,4,50.1,True,True,False,False,False,True,False,0.1429,True,True,True,True,False,False,False
+site_0485,beauty_wellness,"Seattle, WA",GoDaddy,44.0,453.4,38.6,237,0.0357,2,1.0,True,False,False,False,False,False,False,0.0,False,False,True,False,False,False,False
+site_0486,beauty_wellness,"Seattle, WA",Wix,48.5,846.3,394.7,53,0.0008,11,274.9,True,True,True,False,False,True,False,0.0,True,True,False,False,False,False,False
+site_0487,beauty_wellness,"Austin, TX",Custom / Other,42.0,467.3,3.2,137,0.297,1,0.0,False,False,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0488,healthcare_therapy,"Portland, OR",WordPress,85.3,797.5,81.1,2133,0.1455,16,12.1,True,True,False,False,False,True,True,0.4286,True,True,True,True,False,False,False
+site_0489,healthcare_therapy,"Boston, MA",Custom / Other,93.6,834.7,233.9,3303,0.0836,3,56.2,True,True,True,False,False,True,True,0.8571,True,True,True,True,False,False,False
+site_0490,professional_services,"Boston, MA",Custom / Other,63.0,1126.9,74.3,4458,0.351,1,0.1,True,True,False,False,False,False,False,0.0,True,True,True,True,False,False,False
+site_0491,healthcare_therapy,"Austin, TX",WordPress,91.7,512.3,92.5,989,0.0639,9,30.7,True,True,False,False,False,True,True,0.5714,True,True,True,True,True,False,False
+site_0492,trades_home_services,"Austin, TX",Shopify,73.4,527.1,130.3,404,0.0193,13,56.4,True,True,True,False,False,True,False,0.1429,True,True,False,False,True,True,False
+site_0493,beauty_wellness,"Seattle, WA",Wix,82.4,861.2,998.2,257,0.0016,11,496.7,True,True,True,False,False,True,True,0.2857,True,True,True,True,True,False,False
+site_0494,local_retail_hospitality,"Portland, OR",Custom / Other,56.0,291.1,72.5,1023,0.0799,1,9.8,False,False,False,False,False,False,False,0.0,False,True,True,False,False,False,False
+site_0495,healthcare_therapy,"Seattle, WA",WordPress,62.0,446.3,75.7,1149,0.0891,15,5.9,True,False,False,False,False,False,False,0.0,True,False,True,True,True,False,False
+site_0496,healthcare_therapy,"Boston, MA",Custom / Other,83.1,1449.6,96.2,817,0.0556,5,5.8,True,True,False,True,False,True,True,0.7143,False,True,True,True,True,True,False
+site_0497,local_retail_hospitality,"Boston, MA",Shopify,54.0,414.8,120.9,259,0.0141,12,54.6,True,True,True,False,False,True,False,0.0,False,True,False,False,False,False,False
+site_0498,healthcare_therapy,"Boston, MA",Wix,81.6,1027.4,819.0,918,0.0072,10,354.5,True,True,True,False,False,True,True,0.7143,True,True,False,False,True,False,False
+site_0499,beauty_wellness,"Austin, TX",WordPress,60.0,732.6,206.5,599,0.0169,12,6.3,True,True,False,False,False,False,False,0.0,False,False,True,True,True,True,False
+site_0500,local_retail_hospitality,"Seattle, WA",Shopify,56.0,820.5,226.5,498,0.0138,13,91.1,True,True,True,False,False,False,False,0.0,False,True,False,False,True,False,False
+site_0501,local_retail_hospitality,"Seattle, WA",Shopify,64.5,1143.9,478.0,1407,0.0171,31,207.3,True,True,True,False,False,True,False,0.0,False,True,False,False,True,False,False
+site_0502,local_retail_hospitality,"Boston, MA",Shopify,73.0,876.2,490.3,1203,0.0128,13,72.0,True,True,True,False,False,True,False,0.0,True,True,True,False,False,False,False
+site_0503,local_retail_hospitality,"Seattle, WA",Shopify,47.0,819.2,201.3,325,0.0103,18,65.5,True,True,True,False,False,True,False,0.0,False,False,False,False,False,False,False
+site_0504,local_retail_hospitality,"Seattle, WA",Square / Weebly,34.0,1017.3,60.0,0,0.0,7,49.2,True,True,False,False,False,False,False,0.0,False,True,False,False,False,False,False
+site_0505,local_retail_hospitality,"Seattle, WA",Custom / Other,32.0,830.4,2.8,0,0.0,0,0.3,False,False,False,False,False,False,False,0.0,False,True,False,False,False,False,False
+site_0506,local_retail_hospitality,"Boston, MA",Shopify,61.0,484.5,154.9,340,0.0133,11,59.5,True,True,True,False,False,False,False,0.0,False,True,True,True,False,False,False
+site_0507,trades_home_services,"Austin, TX",Custom / Other,79.1,1137.8,156.1,270,0.0112,2,36.1,True,False,False,False,False,True,True,0.7143,True,True,True,True,False,False,False
+site_0508,local_retail_hospitality,"Boston, MA",Custom / Other,61.0,790.2,9.6,523,0.3055,6,0.5,True,True,False,False,False,True,False,0.0,True,False,True,False,False,False,False
+site_0509,healthcare_therapy,"Austin, TX",GoDaddy,63.7,494.5,120.5,386,0.0185,4,1.8,True,False,True,False,False,True,True,0.5714,True,False,False,False,False,False,False
+site_0510,healthcare_therapy,"Seattle, WA",Custom / Other,61.0,1393.4,16.5,323,0.1201,8,1.3,True,False,False,False,False,False,False,0.0,True,True,True,True,False,False,False
+site_0511,beauty_wellness,"Boston, MA",Duda,60.0,367.5,168.5,636,0.023,3,16.2,True,True,True,False,False,True,False,0.0,False,True,True,True,True,False,False
+site_0512,beauty_wellness,"Boston, MA",Custom / Other,76.0,515.3,83.2,1000,0.0731,2,1.4,True,True,False,False,False,True,False,0.0,True,True,True,True,True,False,False
+site_0513,professional_services,"Portland, OR",Drupal,84.1,2041.1,128.2,533,0.0247,63,10.4,True,True,True,False,False,True,True,0.7143,True,True,True,True,False,False,False
+site_0514,healthcare_therapy,"Portland, OR",Shopify,58.9,505.7,147.6,355,0.0153,21,100.1,True,True,True,False,False,True,False,0.1429,True,True,False,False,False,True,False
+site_0515,healthcare_therapy,"Austin, TX",WordPress,89.1,1220.8,280.9,510,0.0119,9,43.8,True,True,True,False,False,True,True,0.7143,True,True,False,False,True,False,False
+site_0516,healthcare_therapy,"Portland, OR",WordPress,91.1,2174.1,134.7,1036,0.0502,11,15.2,True,True,True,False,False,True,True,0.7143,True,True,True,True,True,True,False
+site_0517,professional_services,"Portland, OR",WordPress,65.4,1541.4,224.5,429,0.0111,15,72.4,True,True,False,False,False,True,False,0.1429,True,True,True,True,False,False,False
+site_0518,beauty_wellness,"Austin, TX",Custom / Other,65.0,286.2,28.3,671,0.1573,18,0.7,True,True,False,False,False,False,False,0.0,True,True,False,False,True,False,False
+site_0519,healthcare_therapy,"Seattle, WA",WordPress,68.9,702.7,245.2,568,0.0138,25,18.9,True,True,False,False,False,True,False,0.1429,True,True,True,True,False,True,False
+site_0520,healthcare_therapy,"Austin, TX",WordPress,94.0,576.4,348.5,1984,0.0365,13,40.0,True,True,True,False,False,True,True,1.0,True,True,True,True,True,True,False
+site_0521,local_retail_hospitality,"Seattle, WA",Square / Weebly,30.0,1043.7,54.9,0,0.0,7,44.4,True,True,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0522,local_retail_hospitality,"Boston, MA",WordPress,49.0,1170.7,102.0,663,0.0402,15,4.9,True,False,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0523,local_retail_hospitality,"Seattle, WA",Shopify,63.9,857.9,419.0,1071,0.0158,33,96.0,True,True,True,False,False,True,False,0.1429,False,True,False,False,False,True,False
+site_0524,local_retail_hospitality,"Seattle, WA",Shopify,83.6,556.8,393.8,453,0.0074,23,158.7,True,True,True,False,False,True,True,0.7143,True,True,True,False,False,False,False
+site_0525,healthcare_therapy,"Portland, OR",WordPress,76.0,1065.9,142.1,2018,0.0947,10,11.9,True,True,True,False,False,True,False,0.0,True,True,True,True,True,False,False
+site_0526,beauty_wellness,"Austin, TX",Custom / Other,42.0,320.0,3.2,137,0.297,1,0.0,False,False,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0527,beauty_wellness,"Seattle, WA",WordPress,88.3,4410.9,144.4,929,0.0369,16,11.9,True,False,False,False,False,True,True,0.4286,True,True,True,True,True,True,False
+site_0528,healthcare_therapy,"Seattle, WA",Squarespace,73.4,706.8,116.0,536,0.0292,19,23.4,True,True,True,False,False,True,True,0.1429,True,False,True,False,False,False,False
+site_0529,local_retail_hospitality,"Boston, MA",Custom / Other,54.0,304.5,102.8,550,0.0356,5,0.7,False,False,False,False,False,False,False,0.0,False,True,True,False,False,True,False
+site_0530,healthcare_therapy,"Austin, TX",Custom / Other,84.1,709.0,190.5,821,0.0256,13,12.3,True,False,False,False,False,True,True,0.7143,True,True,True,True,True,False,False
+site_0531,trades_home_services,"Seattle, WA",WordPress,61.0,1745.1,43.7,350,0.0553,13,3.3,True,False,False,False,False,True,False,0.0,False,True,True,True,False,False,False
+site_0532,local_retail_hospitality,"Seattle, WA",WordPress,85.3,1298.2,90.8,269,0.0187,18,22.5,True,True,False,False,False,True,False,0.4286,True,True,True,False,True,False,True
+site_0533,beauty_wellness,"Boston, MA",Wix,52.5,743.1,594.8,387,0.0041,11,383.7,True,True,True,False,False,False,False,0.0,False,False,True,False,False,False,False
+site_0534,beauty_wellness,"Seattle, WA",Custom / Other,89.7,436.7,193.9,2242,0.0719,6,24.1,True,True,False,False,False,True,True,0.5714,True,True,True,True,True,False,False
+site_0535,professional_services,"Portland, OR",WordPress,55.0,967.0,43.8,357,0.0516,16,4.6,True,False,False,False,False,False,False,0.0,False,False,True,False,False,False,False
+site_0536,trades_home_services,"Seattle, WA",WordPress,76.6,3273.7,393.3,654,0.0099,34,18.5,True,True,True,False,False,True,True,0.7143,True,True,True,True,False,False,False
+site_0537,professional_services,"Portland, OR",WordPress,66.4,1717.4,83.9,603,0.0475,4,7.8,True,True,False,True,False,True,False,0.1429,True,True,True,True,False,False,False
+site_0538,beauty_wellness,"Austin, TX",WordPress,50.0,7623.7,66.7,233,0.0195,12,8.5,True,False,False,False,False,True,False,0.0,True,False,True,True,False,False,False
+site_0539,beauty_wellness,"Seattle, WA",Wix,59.5,788.8,737.8,143,0.0011,16,241.8,True,True,True,False,False,True,False,0.0,True,True,True,True,False,False,False
+site_0540,healthcare_therapy,"Seattle, WA",WordPress,76.0,517.7,283.6,1006,0.0209,1,52.4,True,True,False,False,False,True,False,0.0,True,True,True,True,True,False,False
+site_0541,beauty_wellness,"Austin, TX",Custom / Other,61.5,536.7,640.0,1262,0.0116,2,135.3,True,False,False,False,False,False,False,0.0,True,True,True,True,True,True,False
+site_0542,trades_home_services,"Seattle, WA",Custom / Other,42.0,187.3,3.2,137,0.297,1,0.0,False,False,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0543,professional_services,"Boston, MA",Custom / Other,73.4,427.8,557.8,2322,0.0244,13,228.8,True,True,True,False,False,True,True,0.2857,False,True,True,True,False,False,False
+site_0544,trades_home_services,"Seattle, WA",Shopify,70.9,1155.9,572.0,1532,0.0168,25,220.8,True,True,True,False,False,True,False,0.1429,True,True,True,True,False,False,True
+site_0545,trades_home_services,"Seattle, WA",Square / Weebly,51.0,860.7,30.0,135,0.0289,8,13.0,True,True,False,False,False,False,False,0.0,False,True,True,False,False,False,False
+site_0546,beauty_wellness,"Boston, MA",WordPress,61.0,8353.9,191.0,347,0.0109,14,9.9,False,False,False,False,False,False,False,0.0,True,True,True,True,False,True,False
+site_0547,trades_home_services,"Seattle, WA",Custom / Other,52.0,1102.6,254.4,261,0.0066,4,28.2,True,False,False,True,False,True,False,0.0,True,True,False,False,False,False,False
+site_0548,beauty_wellness,"Boston, MA",Custom / Other,63.5,900.1,1799.6,1911,0.0068,2,437.4,True,True,True,False,False,False,False,0.0,True,True,True,False,False,False,False
+site_0549,local_retail_hospitality,"Austin, TX",Custom / Other,85.1,1050.7,355.1,1736,0.0296,15,38.1,True,True,True,False,False,True,True,0.7143,True,True,True,True,False,False,False
+site_0550,professional_services,"Boston, MA",Custom / Other,50.0,1276.7,47.3,635,0.085,1,5.7,False,False,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0551,trades_home_services,"Seattle, WA",GoDaddy,56.0,402.2,147.2,410,0.0154,5,3.6,True,True,True,False,False,False,False,0.0,True,False,False,False,True,True,False
+site_0552,trades_home_services,"Portland, OR",Shopify,63.4,859.3,264.6,364,0.0084,8,62.5,True,True,True,False,False,True,False,0.1429,False,True,True,True,False,False,False
+site_0553,local_retail_hospitality,"Portland, OR",Custom / Other,41.0,768.5,144.7,6,0.0004,4,81.4,True,True,False,False,False,False,False,0.0,True,True,False,False,False,False,False
+site_0554,trades_home_services,"Boston, MA",Wix,74.8,871.0,900.0,227,0.0017,11,653.1,True,True,True,False,False,True,True,0.4286,True,False,True,False,True,False,False
+site_0555,local_retail_hospitality,"Seattle, WA",Shopify,65.4,460.7,124.3,167,0.009,11,50.4,True,True,True,False,False,True,False,0.1429,True,True,True,False,False,False,False
+site_0556,beauty_wellness,"Austin, TX",WordPress,85.7,584.0,145.5,1782,0.0741,7,19.2,True,True,True,False,False,True,True,0.5714,True,True,True,True,False,True,False
+site_0557,trades_home_services,"Seattle, WA",Custom / Other,57.5,707.8,142.5,510,0.0229,23,2.7,True,True,False,False,False,False,False,0.0,True,True,True,True,False,True,False
+site_0558,healthcare_therapy,"Portland, OR",WordPress,70.0,471.6,92.1,1873,0.1222,4,14.2,True,True,False,False,False,True,False,0.0,True,True,True,True,False,False,False
+site_0559,professional_services,"Boston, MA",Custom / Other,41.0,638.3,1.0,22,0.1543,1,0.0,True,False,False,False,False,False,False,0.0,True,True,False,False,False,False,False
+site_0560,local_retail_hospitality,"Boston, MA",Custom / Other,91.7,1058.9,192.6,1945,0.0608,4,4.1,True,True,False,False,False,True,True,0.5714,True,True,True,True,True,True,False
+site_0561,trades_home_services,"Seattle, WA",Custom / Other,55.0,1290.8,231.3,3033,0.0969,5,11.4,True,True,False,False,False,False,False,0.0,True,True,False,False,False,False,False
+site_0562,local_retail_hospitality,"Austin, TX",Wix,64.5,1287.7,910.9,308,0.0021,11,472.1,True,True,True,False,False,True,False,0.0,True,True,True,True,False,False,False
+site_0563,healthcare_therapy,"Austin, TX",Custom / Other,58.5,1617.5,395.4,350,0.0054,10,378.0,True,False,False,False,False,False,False,0.0,True,True,True,False,True,False,False
+site_0564,professional_services,"Portland, OR",Custom / Other,58.5,1504.5,22.7,376,0.099,6,2.1,True,True,False,True,False,False,False,0.0,True,True,True,True,False,False,False
+site_0565,beauty_wellness,"Seattle, WA",Next.js / React,73.9,1266.3,126.8,164,0.008,58,55.4,True,False,False,False,False,True,True,0.2857,True,True,True,True,True,False,False
+site_0566,professional_services,"Portland, OR",Custom / Other,80.9,1383.9,520.5,5375,0.0619,3,2.3,True,True,False,False,False,True,True,0.2857,True,True,True,True,False,False,False
+site_0567,healthcare_therapy,"Seattle, WA",Square / Weebly,55.0,1829.1,46.5,418,0.0597,9,13.7,True,True,False,False,False,False,False,0.0,False,True,False,False,True,False,False
+site_0568,trades_home_services,"Seattle, WA",Wix,77.2,1105.8,662.8,489,0.0043,11,422.6,True,True,True,False,False,True,True,0.5714,False,True,True,False,False,False,False
+site_0569,local_retail_hospitality,"Seattle, WA",Wix,45.5,950.7,1164.1,177,0.0009,15,473.9,True,True,True,False,False,True,False,0.0,True,False,False,False,False,False,False
+site_0570,trades_home_services,"Seattle, WA",Custom / Other,10.0,559.4,30.8,140,0.028,1,4.5,True,False,False,True,True,False,False,0.0,False,False,False,False,False,False,False
+site_0571,trades_home_services,"Seattle, WA",Custom / Other,43.0,1488.5,344.1,263,0.005,1,90.7,True,False,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0572,healthcare_therapy,"Austin, TX",WordPress,97.0,1508.5,91.1,2075,0.1375,5,4.5,True,True,True,False,False,True,True,1.0,True,True,True,True,True,False,False
+site_0573,local_retail_hospitality,"Seattle, WA",Shopify,67.5,655.7,316.9,592,0.0114,20,167.9,True,True,True,False,False,False,False,0.0,True,True,True,True,False,True,False
+site_0574,healthcare_therapy,"Portland, OR",Custom / Other,86.1,816.3,187.5,972,0.0304,13,12.2,True,False,False,False,False,True,True,0.7143,True,True,True,True,True,False,False
+site_0575,beauty_wellness,"Seattle, WA",Custom / Other,43.0,996.9,555.0,364,0.0039,4,7.7,False,False,False,False,False,False,False,0.0,False,False,False,False,False,True,False
+site_0576,local_retail_hospitality,"Portland, OR",WordPress,79.4,1365.7,278.6,6827,0.1334,120,19.2,True,True,False,False,False,True,True,0.1429,True,True,True,True,False,True,False
+site_0577,healthcare_therapy,"Austin, TX",Next.js / React,63.0,993.9,1216.9,1606,0.0084,111,997.9,True,True,False,False,False,True,False,0.0,True,True,False,False,True,False,False
+site_0578,beauty_wellness,"Seattle, WA",Wix,79.4,959.1,621.6,301,0.0029,11,380.7,True,True,True,False,False,True,True,0.2857,True,True,True,False,False,False,False
+site_0579,trades_home_services,"Portland, OR",GoDaddy,73.3,321.8,90.0,381,0.0246,5,3.1,True,False,False,False,False,True,True,0.4286,True,False,True,True,True,True,False
+site_0580,trades_home_services,"Seattle, WA",Shopify,81.2,617.4,286.2,624,0.0142,17,113.4,True,True,True,False,False,True,True,0.5714,True,True,True,False,False,True,False
+site_0581,beauty_wellness,"Austin, TX",WordPress,74.6,687.1,208.2,442,0.0125,7,18.4,True,False,False,False,False,True,True,0.8571,False,True,True,False,False,False,False
+site_0582,local_retail_hospitality,"Portland, OR",Square / Weebly,34.0,1118.8,57.0,0,0.0,7,46.3,True,True,False,False,False,False,False,0.0,False,True,False,False,False,True,False
+site_0583,beauty_wellness,"Seattle, WA",Wix,84.4,952.6,784.8,357,0.0029,12,525.7,True,True,True,False,False,True,True,0.2857,True,True,True,True,True,False,True
+site_0584,beauty_wellness,"Seattle, WA",WordPress,30.0,2369.9,61.4,217,0.0209,84,8.5,True,False,False,True,False,True,False,0.0,False,False,False,False,True,False,False
+site_0585,healthcare_therapy,"Portland, OR",Custom / Other,89.6,429.4,120.3,1245,0.0677,10,6.1,True,True,False,True,False,True,True,0.8571,True,True,True,True,True,False,False
+site_0586,local_retail_hospitality,"Boston, MA",Next.js / React,49.0,363.5,78.2,217,0.0169,20,40.1,True,False,False,False,False,False,False,0.0,True,True,False,False,False,True,False
+site_0587,healthcare_therapy,"Portland, OR",WordPress,80.0,503.8,480.2,1271,0.0163,42,217.8,True,True,False,False,False,True,True,1.0,True,True,True,True,False,True,False
+site_0588,local_retail_hospitality,"Portland, OR",Custom / Other,38.5,977.7,657.1,1124,0.0116,11,135.0,True,True,False,True,False,False,False,0.0,False,True,False,False,False,False,False
+site_0589,local_retail_hospitality,"Seattle, WA",Custom / Other,49.0,833.2,247.3,259,0.0061,2,14.7,True,True,False,False,False,False,False,0.0,False,True,False,False,False,False,False
+site_0590,local_retail_hospitality,"Seattle, WA",Shopify,58.9,701.4,701.2,1468,0.0134,31,139.7,True,True,True,False,False,True,False,0.1429,False,False,False,False,False,False,False
+site_0591,healthcare_therapy,"Austin, TX",Custom / Other,93.1,1000.1,52.8,454,0.0524,8,1.7,True,True,False,False,False,True,True,0.7143,True,True,True,True,True,False,False
+site_0592,trades_home_services,"Portland, OR",Custom / Other,54.0,1263.7,17.5,533,0.1796,5,0.2,False,False,False,False,False,False,False,0.0,False,True,True,True,False,False,False
+site_0593,professional_services,"Phoenix, AZ",Custom / Other,83.4,747.3,204.6,3238,0.0986,9,12.8,True,True,True,False,False,True,True,0.1429,True,True,True,True,False,True,False
+site_0594,local_retail_hospitality,"Boston, MA",Square / Weebly,30.0,1060.1,82.1,0,0.0,7,71.7,True,True,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0595,trades_home_services,"Boston, MA",Shopify,61.0,407.2,212.8,459,0.0123,15,62.4,True,True,True,False,False,False,False,0.0,False,True,False,False,True,False,False
+site_0596,local_retail_hospitality,"Seattle, WA",Shopify,72.4,403.4,346.2,1724,0.0302,10,64.6,True,True,True,False,False,True,False,0.1429,False,True,True,True,False,False,False
+site_0597,professional_services,"Boston, MA",WordPress,75.6,440.3,148.8,1629,0.0586,17,69.1,True,True,False,True,False,True,True,0.8571,False,False,True,True,False,True,False
+site_0598,healthcare_therapy,"Portland, OR",Wix,77.4,1070.9,519.4,208,0.0025,9,379.0,True,True,True,False,False,True,True,0.2857,True,True,True,False,True,False,False
+site_0599,local_retail_hospitality,"Boston, MA",Shopify,55.0,1677.4,1522.1,2831,0.0116,14,91.4,True,True,True,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0600,local_retail_hospitality,"Austin, TX",Shopify,63.0,626.7,181.4,571,0.0173,0,14.6,True,True,False,False,False,False,False,0.0,False,False,True,False,True,False,False
+site_0601,local_retail_hospitality,"Austin, TX",WordPress,77.4,704.7,284.6,1149,0.0331,13,8.3,True,True,False,False,False,True,True,0.1429,True,True,False,False,True,False,False
+site_0602,local_retail_hospitality,"Seattle, WA",WordPress,54.0,928.7,53.2,832,0.0924,17,6.9,True,True,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0603,professional_services,"Phoenix, AZ",WordPress,92.0,702.6,502.3,2312,0.0287,4,54.4,True,True,False,False,False,True,True,1.0,True,True,True,True,False,True,False
+site_0604,trades_home_services,"Portland, OR",Custom / Other,73.0,1115.9,43.9,620,0.0798,1,9.7,True,True,False,False,False,True,False,0.0,True,True,True,True,True,True,False
+site_0605,professional_services,"Phoenix, AZ",WordPress,86.6,668.4,424.4,1763,0.0263,5,67.9,True,False,False,False,False,True,True,0.8571,True,True,True,True,False,True,False
+site_0606,beauty_wellness,"Boston, MA",Webflow,64.0,885.9,119.3,1121,0.0603,11,21.3,True,True,False,False,False,True,False,0.0,True,True,False,False,False,True,False
+site_0607,trades_home_services,"Boston, MA",Square / Weebly,41.0,1182.9,31.1,109,0.0258,10,12.1,True,True,False,False,False,False,False,0.0,False,False,True,False,False,False,False
+site_0608,beauty_wellness,"Seattle, WA",Square / Weebly,30.0,1635.6,49.1,0,0.0,7,39.0,True,True,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0609,healthcare_therapy,"Austin, TX",WordPress,90.5,2001.0,274.9,1115,0.0257,33,29.2,True,True,False,False,False,True,True,1.0,True,True,True,False,False,False,False
+site_0610,trades_home_services,"Phoenix, AZ",WordPress,86.1,919.1,183.8,574,0.0192,3,42.7,True,True,True,False,False,True,True,0.7143,True,True,True,True,True,True,False
+site_0611,local_retail_hospitality,"Austin, TX",Custom / Other,71.0,1167.7,56.7,607,0.0642,6,4.8,True,True,False,False,False,False,False,0.0,True,True,True,True,False,False,False
+site_0612,healthcare_therapy,"Austin, TX",WordPress,97.0,1893.8,182.6,1336,0.0423,3,36.3,True,True,True,False,False,True,True,1.0,True,True,True,True,True,True,False
+site_0613,local_retail_hospitality,"Boston, MA",Shopify,57.0,978.0,120.1,383,0.0196,18,61.2,True,True,True,False,False,False,False,0.0,False,True,False,False,False,False,False
+site_0614,healthcare_therapy,"Portland, OR",Custom / Other,93.1,1542.9,53.7,622,0.0712,8,1.7,True,True,False,False,False,True,True,0.7143,True,True,True,True,True,False,False
+site_0615,trades_home_services,"Phoenix, AZ",WordPress,89.0,622.8,202.1,1498,0.0443,18,58.4,True,True,False,False,False,True,True,1.0,True,True,True,True,False,False,False
+site_0616,local_retail_hospitality,"Seattle, WA",Shopify,66.4,811.0,450.4,1089,0.0134,27,259.1,True,True,True,False,False,True,False,0.2857,True,True,False,False,False,False,False
+site_0617,trades_home_services,"Phoenix, AZ",WordPress,93.0,1644.3,424.8,1323,0.0193,8,74.8,True,True,True,False,False,True,True,1.0,True,True,True,True,False,False,False
+site_0618,local_retail_hospitality,"Seattle, WA",Shopify,72.9,1070.3,277.6,507,0.0105,25,125.6,True,True,True,False,False,True,False,0.1429,True,True,True,False,False,False,False
+site_0619,professional_services,"Phoenix, AZ",WordPress,81.4,920.2,984.8,1413,0.0082,5,41.8,True,True,False,False,False,True,False,0.1429,True,True,True,True,True,False,False
+site_0620,healthcare_therapy,"Portland, OR",WordPress,73.9,1072.7,891.0,276,0.0021,47,9.3,True,True,False,False,False,True,False,0.2857,True,True,True,True,True,False,False
+site_0621,healthcare_therapy,"Austin, TX",WordPress,88.6,3851.7,217.7,948,0.0265,1,67.3,True,True,True,False,False,True,True,0.8571,True,True,True,True,True,True,False
+site_0622,professional_services,"Portland, OR",Custom / Other,61.0,809.8,41.1,480,0.0706,0,5.0,True,False,False,False,False,True,False,0.0,True,True,False,False,False,False,False
+site_0623,healthcare_therapy,"Portland, OR",Wix,71.5,729.4,604.2,324,0.0031,9,394.3,True,True,True,False,False,True,False,0.0,True,True,True,True,True,False,False
+site_0624,local_retail_hospitality,"Austin, TX",WordPress,74.3,1715.4,254.5,1139,0.0285,19,23.6,True,True,False,False,False,True,False,0.4286,True,True,True,True,False,True,False
+site_0625,trades_home_services,"Austin, TX",WordPress,77.0,685.5,159.0,1299,0.0463,3,5.1,True,True,False,False,False,True,False,0.0,True,True,True,True,True,False,False
+site_0626,healthcare_therapy,"Portland, OR",Custom / Other,85.6,444.0,16.2,137,0.0528,0,3.5,True,True,False,False,False,True,True,0.8571,True,True,True,True,False,False,False
+site_0627,healthcare_therapy,"Portland, OR",Custom / Other,56.0,533.1,5.9,106,0.116,1,0.0,False,False,False,False,False,False,False,0.0,True,True,True,True,True,False,False
+site_0628,local_retail_hospitality,"Seattle, WA",Shopify,66.4,486.1,136.2,250,0.0115,20,52.8,True,True,True,False,False,True,False,0.1429,False,True,True,True,False,False,False
+site_0629,healthcare_therapy,"Boston, MA",Webflow,77.4,798.1,83.1,599,0.0438,7,30.3,True,True,True,False,False,True,True,0.1429,True,True,True,False,False,True,True
+site_0630,professional_services,"Portland, OR",Custom / Other,50.0,364.1,9.4,289,0.1862,0,0.0,False,False,False,False,False,False,False,0.0,False,False,True,False,False,False,False
+site_0631,local_retail_hospitality,"Boston, MA",Shopify,54.0,489.4,564.1,354,0.0038,9,83.3,True,True,True,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0632,trades_home_services,"Boston, MA",Hospitality CMS,91.7,678.5,46.7,426,0.0469,4,12.9,True,True,False,False,False,True,True,0.5714,True,True,True,True,True,False,False
+site_0633,local_retail_hospitality,"Seattle, WA",Custom / Other,77.7,614.4,45.4,555,0.0844,1,35.7,True,True,True,False,False,True,True,0.5714,True,True,False,False,False,False,False
+site_0634,trades_home_services,"Austin, TX",WordPress,63.0,660.3,161.1,440,0.0173,10,5.9,True,False,False,False,False,True,False,0.0,True,False,True,True,False,False,False
+site_0635,trades_home_services,"Portland, OR",WordPress,55.5,601.6,66.3,157,0.0147,24,19.4,True,True,False,False,False,False,False,0.0,True,False,True,False,True,False,False
+site_0636,local_retail_hospitality,"Seattle, WA",Custom / Other,72.4,1075.9,89.8,704,0.0518,31,38.2,True,False,False,False,False,True,False,0.2857,True,True,True,True,False,False,False
+site_0637,beauty_wellness,"Boston, MA",Custom / Other,36.0,169.9,0.6,3,0.0336,0,0.0,False,False,False,False,False,False,False,0.0,False,True,False,False,False,False,False
+site_0638,local_retail_hospitality,"Seattle, WA",Custom / Other,39.0,573.0,289.2,97,0.0024,11,4.1,True,True,False,False,False,True,False,0.0,False,True,False,False,False,False,False
+site_0639,trades_home_services,"Austin, TX",WordPress,63.0,841.9,161.2,440,0.0173,10,5.9,True,False,False,False,False,True,False,0.0,True,False,True,True,False,False,False
+site_0640,professional_services,"Portland, OR",Custom / Other,64.0,382.3,31.6,697,0.1395,4,0.4,True,False,False,False,False,False,False,0.0,True,True,True,True,False,False,False
+site_0641,local_retail_hospitality,"Seattle, WA",Custom / Other,44.0,1079.3,7.9,85,0.0643,3,0.6,True,False,False,False,False,False,False,0.0,True,False,True,False,False,False,False
+site_0642,beauty_wellness,"Seattle, WA",WordPress,76.9,8185.5,410.2,7153,0.1006,42,88.7,True,True,False,False,False,True,False,0.2857,True,True,True,True,True,True,False
+site_0643,healthcare_therapy,"Portland, OR",WordPress,45.0,1606.1,92.7,412,0.026,13,5.1,True,True,False,False,False,True,False,0.0,False,False,False,False,False,False,False
+site_0644,trades_home_services,"Phoenix, AZ",WordPress,94.0,745.0,475.7,919,0.0122,4,45.0,True,True,False,False,False,True,True,1.0,True,True,True,True,True,False,False
+site_0645,professional_services,"Phoenix, AZ",Custom / Other,63.0,1017.7,106.0,598,0.0345,5,82.5,False,False,False,False,False,False,False,0.0,True,True,True,True,False,True,False
+site_0646,healthcare_therapy,"Austin, TX",Next.js / React,59.9,739.2,449.4,881,0.0128,11,310.9,True,False,False,False,False,True,False,0.1429,False,True,True,True,False,False,False
+site_0647,beauty_wellness,"Austin, TX",Duda,85.6,602.2,149.0,795,0.0303,3,17.9,True,True,True,False,False,True,True,0.8571,True,True,True,True,False,False,False
+site_0648,healthcare_therapy,"Austin, TX",Square / Weebly,60.0,764.3,62.1,441,0.0397,10,12.3,True,True,False,False,False,False,False,0.0,False,True,True,True,False,False,False
+site_0649,healthcare_therapy,"Portland, OR",Custom / Other,76.1,1362.1,64.4,652,0.0631,22,9.0,True,True,False,True,False,True,True,0.7143,True,True,True,True,True,False,False
+site_0650,healthcare_therapy,"Portland, OR",WordPress,75.0,507.4,262.8,1221,0.0283,36,67.0,True,True,False,False,False,True,False,0.0,True,True,True,True,True,True,False
+site_0651,local_retail_hospitality,"Austin, TX",WordPress,59.0,3708.6,96.2,472,0.0308,18,10.0,True,True,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0652,professional_services,"Portland, OR",Duda,76.8,616.2,468.3,747,0.0111,7,271.6,True,True,True,False,False,True,True,0.4286,True,True,True,True,False,False,False
+site_0653,local_retail_hospitality,"Boston, MA",Shopify,66.4,772.0,413.2,573,0.0086,37,174.7,True,True,True,False,False,True,False,0.1429,False,True,True,True,True,True,True
+site_0654,local_retail_hospitality,"Boston, MA",Custom / Other,69.0,690.1,84.4,1231,0.0866,9,1.5,True,False,False,False,False,False,False,0.0,True,True,True,True,True,False,True
+site_0655,local_retail_hospitality,"Boston, MA",Next.js / React,58.5,605.0,249.2,448,0.0116,17,131.8,True,True,False,False,False,False,False,0.0,True,True,True,False,False,False,False
+site_0656,local_retail_hospitality,"Seattle, WA",Custom / Other,26.0,1165.2,32.3,1444,0.2598,10,3.5,True,False,False,True,True,False,False,0.0,False,True,True,True,False,False,False
+site_0657,trades_home_services,"Phoenix, AZ",Wix,69.4,782.9,966.1,266,0.0019,13,404.3,True,True,True,False,False,True,True,0.2857,False,True,True,True,False,False,False
+site_0658,beauty_wellness,"Seattle, WA",WordPress,51.0,3462.8,89.8,355,0.0221,17,8.7,False,False,False,False,False,False,False,0.0,False,False,True,True,False,False,False
+site_0659,trades_home_services,"Seattle, WA",WordPress,60.0,702.5,81.8,923,0.0736,18,7.1,True,False,False,False,False,False,False,0.0,True,False,True,True,False,False,False
+site_0660,trades_home_services,"Phoenix, AZ",WordPress,88.6,960.6,983.4,814,0.0052,3,54.4,True,True,False,False,False,True,True,0.8571,True,True,True,True,False,True,False
+site_0661,professional_services,"Phoenix, AZ",WordPress,90.6,799.8,554.2,3236,0.036,3,46.3,True,True,False,False,False,True,True,0.8571,True,True,True,True,False,False,False
+site_0662,trades_home_services,"Phoenix, AZ",WordPress,74.9,1565.7,116.0,1655,0.0842,21,14.2,True,True,True,False,False,True,False,0.1429,True,True,True,True,True,True,False
+site_0663,beauty_wellness,"Austin, TX",Custom / Other,64.5,3593.6,231.6,900,0.0215,6,127.7,True,True,False,False,False,True,False,0.0,True,True,False,False,False,True,False
+site_0664,local_retail_hospitality,"Boston, MA",Custom / Other,59.8,769.0,518.9,1530,0.0178,23,19.6,True,True,False,False,False,True,False,0.4286,False,True,False,False,False,False,False
+site_0665,healthcare_therapy,"Portland, OR",Custom / Other,83.5,2115.7,81.0,936,0.071,18,9.4,True,True,False,True,False,True,True,1.0,True,True,True,True,True,False,False
+site_0666,local_retail_hospitality,"Seattle, WA",Shopify,55.0,1190.3,161.5,139,0.005,55,55.8,True,True,True,False,False,True,False,0.0,True,False,True,False,False,False,False
+site_0667,trades_home_services,"Seattle, WA",Custom / Other,66.0,968.3,115.9,699,0.0379,6,22.2,True,True,False,False,False,False,False,0.0,True,True,True,True,False,False,False
+site_0668,local_retail_hospitality,"Boston, MA",Shopify,60.0,959.9,859.1,1050,0.0073,51,401.9,True,True,True,False,False,False,False,0.0,False,True,True,False,False,False,False
+site_0669,beauty_wellness,"Seattle, WA",WordPress,72.4,3516.4,189.8,598,0.0168,13,15.4,True,True,True,False,False,True,False,0.1429,True,True,True,True,False,False,False
+site_0670,local_retail_hospitality,"Seattle, WA",WordPress,49.0,625.1,109.9,601,0.0299,3,10.6,True,True,True,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0671,healthcare_therapy,"Austin, TX",HubSpot,50.5,964.9,231.2,176,0.0047,21,67.3,True,False,False,False,False,False,False,0.0,True,True,False,False,False,True,False
+site_0672,local_retail_hospitality,"Austin, TX",Shopify,67.4,1113.5,631.5,2494,0.0267,17,78.7,True,True,True,False,False,True,False,0.1429,False,True,True,False,False,True,False
+site_0673,healthcare_therapy,"Austin, TX",WordPress,68.0,741.7,93.9,621,0.0443,10,3.4,True,True,False,False,False,True,False,0.0,True,True,True,True,True,False,False
+site_0674,trades_home_services,"Phoenix, AZ",Custom / Other,49.0,1168.0,98.9,125,0.1763,8,2.9,True,False,False,False,False,False,False,0.0,True,True,False,False,False,False,False
+site_0675,healthcare_therapy,"Austin, TX",WordPress,88.6,375.2,51.7,750,0.0865,10,24.5,True,True,False,False,False,True,True,0.8571,True,False,True,True,False,False,False
+site_0676,beauty_wellness,"Seattle, WA",Custom / Other,43.0,448.7,3.8,81,0.1251,3,0.0,True,False,False,False,False,False,False,0.0,False,True,False,False,True,False,False
+site_0677,trades_home_services,"Phoenix, AZ",Webflow,93.1,1000.9,91.7,2044,0.1464,8,7.3,True,True,False,False,False,True,True,0.7143,True,True,True,True,True,False,False
+site_0678,local_retail_hospitality,"Seattle, WA",Wix,74.4,2812.9,2039.1,362,0.0011,23,852.5,True,True,True,False,False,True,True,0.2857,True,True,False,False,False,False,False
+site_0679,local_retail_hospitality,"Austin, TX",Custom / Other,71.0,2235.0,79.9,690,0.0485,7,9.2,True,True,False,False,False,False,False,0.0,True,True,True,True,False,False,False
+site_0680,healthcare_therapy,"Boston, MA",Custom / Other,100.0,1016.2,142.4,1681,0.0682,2,29.1,True,True,True,True,False,True,True,1.0,True,True,True,True,True,False,False
+site_0681,trades_home_services,"Phoenix, AZ",WordPress,78.5,1458.4,363.3,2555,0.0413,23,17.6,True,True,True,False,False,True,False,0.0,True,True,True,True,True,False,True
+site_0682,healthcare_therapy,"Austin, TX",Webflow,76.0,1479.8,271.2,1945,0.0427,19,21.5,True,True,False,False,False,False,False,0.0,True,True,True,True,True,False,False
+site_0683,professional_services,"Phoenix, AZ",Custom / Other,88.5,860.1,74.0,1194,0.1083,21,26.7,True,True,True,False,False,True,True,1.0,True,True,True,True,False,False,False
+site_0684,beauty_wellness,"Austin, TX",WordPress,60.4,529.1,174.7,438,0.0145,10,12.3,True,False,False,False,False,True,False,0.1429,True,False,True,False,False,False,False
+site_0685,healthcare_therapy,"Austin, TX",WordPress,88.7,2299.8,177.1,1562,0.0562,17,12.7,True,True,False,False,False,True,True,0.5714,True,True,True,True,True,False,False
+site_0686,professional_services,"Phoenix, AZ",WordPress,98.0,778.2,193.8,823,0.0269,1,58.7,True,True,True,False,False,True,True,1.0,True,True,True,True,True,False,False
+site_0687,beauty_wellness,"Seattle, WA",WordPress,43.0,8379.9,147.1,160,0.007,10,8.3,True,True,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0688,trades_home_services,"Phoenix, AZ",WordPress,73.4,727.2,468.7,780,0.0104,4,55.0,True,True,False,False,False,True,False,0.1429,True,True,True,True,False,False,False
+site_0689,trades_home_services,"Portland, OR",WordPress,82.0,661.4,182.5,1645,0.0552,17,15.4,True,False,False,False,False,True,True,1.0,True,True,True,True,False,False,False
+site_0690,beauty_wellness,"Austin, TX",Custom / Other,70.3,1193.5,1290.4,1266,0.0062,153,468.4,True,True,False,False,False,True,False,0.4286,True,True,True,True,False,False,False
+site_0691,professional_services,"Austin, TX",Custom / Other,79.1,450.8,762.3,2287,0.017,19,324.2,True,True,True,False,False,True,True,0.8571,False,True,True,True,False,False,False
+site_0692,local_retail_hospitality,"Seattle, WA",Squarespace,65.2,765.3,239.6,124,0.0031,28,38.2,True,True,False,False,False,True,True,0.5714,False,False,True,True,False,False,False
+site_0693,professional_services,"Boston, MA",WordPress,48.5,985.3,227.5,709,0.0192,8,149.1,True,True,False,False,False,True,False,0.0,False,False,False,False,False,False,False
+site_0694,healthcare_therapy,"Austin, TX",WordPress,91.1,3285.1,88.0,808,0.0575,23,27.7,True,False,False,False,False,True,True,0.8571,True,True,True,True,True,False,False
+site_0695,beauty_wellness,"Austin, TX",WordPress,70.3,1602.0,98.9,385,0.0255,20,24.3,True,True,False,False,False,True,False,0.4286,False,True,True,True,False,False,False
+site_0696,professional_services,"Portland, OR",WordPress,64.0,605.4,80.0,397,0.0346,6,11.0,True,True,False,False,False,True,False,0.0,False,True,True,True,False,False,False
+site_0697,local_retail_hospitality,"Austin, TX",Custom / Other,32.0,998.1,1.0,15,0.0821,0,0.0,False,False,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0698,beauty_wellness,"Austin, TX",Webflow,81.7,1190.2,167.2,1172,0.0426,5,38.8,True,True,True,False,False,True,False,0.5714,True,True,False,False,True,False,False
+site_0699,local_retail_hospitality,"Seattle, WA",Shopify,65.5,481.3,431.5,2200,0.0288,18,135.0,True,True,True,False,False,True,False,0.0,False,True,True,False,False,False,False
+site_0700,beauty_wellness,"Austin, TX",Custom / Other,19.0,1222.9,11.5,1026,0.4926,2,0.1,True,False,False,True,True,False,False,0.0,False,False,False,False,False,False,False
+site_0701,professional_services,"Austin, TX",HubSpot,74.9,401.9,311.4,1946,0.0419,13,19.6,True,False,True,False,False,True,False,0.2857,True,True,True,False,False,False,False
+site_0702,professional_services,"Austin, TX",Custom / Other,40.0,229.4,7.7,32,0.0254,0,0.4,False,False,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0703,healthcare_therapy,"Portland, OR",Webflow,61.0,818.5,28.5,783,0.1526,7,0.7,True,False,False,False,False,False,False,0.0,False,True,True,True,True,False,False
+site_0704,trades_home_services,"Seattle, WA",WordPress,59.0,857.9,162.6,336,0.012,10,9.1,True,True,False,False,False,False,False,0.0,True,False,True,False,False,False,False
+site_0705,healthcare_therapy,"Portland, OR",Squarespace,69.2,801.7,110.6,187,0.011,27,34.6,True,True,False,False,False,True,True,0.5714,False,True,True,False,False,False,False
+site_0706,local_retail_hospitality,"Austin, TX",Custom / Other,56.0,516.8,8.8,333,0.2201,3,1.5,True,True,False,True,False,False,False,0.0,True,True,True,True,False,False,False
+site_0707,beauty_wellness,"Seattle, WA",Square / Weebly,55.0,1007.3,55.8,500,0.0551,14,15.1,True,True,False,False,False,False,False,0.0,False,True,False,False,False,False,False
+site_0708,healthcare_therapy,"Boston, MA",Custom / Other,68.3,1295.6,302.5,4270,0.0818,14,15.3,True,True,False,False,False,True,False,0.4286,True,True,False,False,False,True,False
+site_0709,beauty_wellness,"Seattle, WA",Next.js / React,69.0,700.2,56.6,968,0.0976,9,33.4,False,False,False,False,False,False,False,0.0,True,True,True,True,True,False,False
+site_0710,local_retail_hospitality,"Seattle, WA",Squarespace,85.1,854.2,342.2,1021,0.0181,29,49.1,True,True,True,True,False,True,True,0.8571,True,True,True,True,True,True,False
+site_0711,beauty_wellness,"Austin, TX",Custom / Other,53.0,748.2,595.0,1051,0.0105,10,2.5,True,True,False,False,False,False,False,0.0,True,True,False,False,False,False,False
+site_0712,healthcare_therapy,"Portland, OR",Custom / Other,37.0,1367.8,82.8,244,0.0202,3,11.8,False,False,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0713,healthcare_therapy,"Boston, MA",Custom / Other,89.6,744.8,1286.2,2178,0.0108,3,66.4,True,True,True,False,False,True,True,0.8571,True,True,True,True,True,False,False
+site_0714,professional_services,"Phoenix, AZ",WordPress,88.6,1169.7,412.1,1231,0.0183,2,36.4,True,True,False,False,False,True,True,0.8571,True,True,True,True,True,True,False
+site_0715,professional_services,"Boston, MA",WordPress,40.4,991.4,44.3,27,0.0041,11,7.3,True,False,False,False,False,True,False,0.1429,False,False,False,False,False,False,False
+site_0716,local_retail_hospitality,"Seattle, WA",Custom / Other,47.0,717.9,5.2,285,0.3187,0,0.0,False,False,False,False,False,False,False,0.0,False,False,True,False,False,False,False
+site_0717,professional_services,"Phoenix, AZ",WordPress,91.0,834.7,859.5,1638,0.0113,3,42.5,True,True,False,False,False,True,True,1.0,True,True,True,True,False,False,False
+site_0718,healthcare_therapy,"Austin, TX",WordPress,83.0,674.0,247.1,1386,0.0377,8,61.7,True,True,False,True,False,True,True,1.0,True,True,True,True,True,False,False
+site_0719,healthcare_therapy,"Austin, TX",Custom / Other,81.1,991.5,40.0,255,0.0386,5,5.5,True,True,False,True,False,True,True,0.7143,False,True,True,True,True,False,False
+site_0720,trades_home_services,"Austin, TX",Custom / Other,75.9,1544.8,126.3,1250,0.0589,26,28.2,True,True,True,False,False,True,False,0.1429,True,True,True,True,True,False,True
+site_0721,professional_services,"Portland, OR",Custom / Other,53.0,288.1,4.9,244,0.3195,4,0.1,True,False,False,False,False,False,False,0.0,True,True,True,False,False,False,False
+site_0722,local_retail_hospitality,"Austin, TX",Custom / Other,36.0,612.3,3.6,0,0.0,5,1.7,True,True,False,False,False,False,False,0.0,False,True,False,False,False,False,False
+site_0723,local_retail_hospitality,"Seattle, WA",WordPress,31.0,2660.2,73.2,20,0.0005,18,7.3,False,False,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0724,professional_services,"Austin, TX",WordPress,67.0,642.1,129.2,974,0.0492,18,21.0,True,True,False,False,False,False,False,0.0,True,False,True,False,True,False,False
+site_0725,healthcare_therapy,"Portland, OR",WordPress,65.9,543.3,251.2,1311,0.0321,24,18.0,True,True,False,False,False,True,False,0.1429,True,False,False,False,True,False,False
+site_0726,local_retail_hospitality,"Seattle, WA",Wix,69.9,1038.3,704.8,312,0.0027,11,459.9,True,True,True,False,False,True,True,0.1429,True,True,False,False,False,False,False
+site_0727,beauty_wellness,"Austin, TX",Squarespace,78.2,411.2,2425.6,1292,0.0033,29,45.2,True,True,False,False,False,True,True,0.5714,True,True,False,False,True,False,False
+site_0728,professional_services,"Boston, MA",WordPress,59.5,1641.5,77.5,2007,0.1665,21,9.3,True,True,False,False,False,True,False,0.0,True,False,True,False,False,True,False
+site_0729,healthcare_therapy,"Austin, TX",Custom / Other,42.0,241.2,3.2,137,0.297,1,0.0,False,False,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0730,healthcare_therapy,"Boston, MA",WordPress,69.5,799.2,200.3,968,0.036,23,31.4,True,True,True,False,False,True,False,0.0,False,True,True,False,False,False,False
+site_0731,beauty_wellness,"Seattle, WA",Squarespace,73.2,805.8,393.4,544,0.0078,26,40.2,True,True,False,False,False,True,True,0.5714,False,True,False,False,True,False,False
+site_0732,beauty_wellness,"Austin, TX",Squarespace,59.5,435.7,1192.6,186,0.001,26,36.9,True,True,False,False,False,True,True,0.0,False,False,True,True,False,False,False
+site_0733,trades_home_services,"Phoenix, AZ",Custom / Other,61.0,606.9,41.5,488,0.0723,0,5.1,True,False,False,False,False,True,False,0.0,True,True,False,False,False,False,False
+site_0734,beauty_wellness,"Seattle, WA",Wix,84.4,1178.5,1281.0,563,0.0026,11,399.7,True,True,True,False,False,True,True,0.2857,True,True,True,False,True,False,False
+site_0735,professional_services,"Phoenix, AZ",WordPress,94.0,769.9,217.4,4223,0.1158,10,54.6,True,True,False,False,False,True,True,1.0,True,True,True,False,True,False,True
+site_0736,local_retail_hospitality,"Austin, TX",Shopify,50.0,1152.0,542.1,905,0.0099,57,62.9,True,True,True,False,False,False,False,0.0,False,True,False,False,False,False,False
+site_0737,beauty_wellness,"Seattle, WA",WordPress,63.0,4441.0,133.9,472,0.0195,4,11.0,True,True,False,False,False,True,False,0.0,False,False,True,True,True,False,False
+site_0738,trades_home_services,"Austin, TX",Custom / Other,90.5,1063.6,364.1,3402,0.0545,26,97.9,True,True,False,False,False,True,True,1.0,True,True,True,True,False,False,True
+site_0739,local_retail_hospitality,"Boston, MA",Custom / Other,31.0,537.7,41.4,90,0.0123,0,0.0,False,False,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0740,healthcare_therapy,"Austin, TX",WordPress,78.4,682.3,236.1,1565,0.0403,17,20.3,True,True,False,False,False,True,False,0.1429,True,True,True,True,True,True,False
+site_0741,professional_services,"Phoenix, AZ",Custom / Other,64.0,1279.0,77.7,434,0.0348,4,10.7,True,False,False,False,False,False,False,0.0,True,True,False,False,True,False,False
+site_0742,professional_services,"Phoenix, AZ",WordPress,88.0,1518.4,313.6,1351,0.0273,4,35.4,True,False,False,False,False,True,True,1.0,True,True,True,True,False,True,False
+site_0743,trades_home_services,"Phoenix, AZ",WordPress,75.4,747.1,83.5,2553,0.1783,9,18.6,True,True,True,False,False,True,False,0.1429,True,True,True,True,False,False,False
+site_0744,professional_services,"Boston, MA",HubSpot,62.0,2613.8,290.0,669,0.0153,7,44.8,True,False,False,False,False,False,False,0.0,True,True,False,False,True,False,False
+site_0745,professional_services,"Boston, MA",Custom / Other,59.0,1497.8,88.0,1484,0.0935,19,1.7,True,True,False,False,False,False,False,0.0,True,False,True,True,False,False,False
+site_0746,local_retail_hospitality,"Austin, TX",Custom / Other,66.0,923.1,101.5,1472,0.0835,7,12.3,True,True,False,False,False,False,False,0.0,False,True,True,True,False,False,False
+site_0747,professional_services,"Portland, OR",WordPress,66.5,452.2,173.5,1455,0.0554,29,44.0,True,False,False,False,False,True,False,0.0,False,True,True,True,False,False,False
+site_0748,healthcare_therapy,"Portland, OR",Custom / Other,34.0,458.5,21.1,0,0.0,5,12.7,True,True,False,False,False,False,False,0.0,False,True,False,False,False,False,False
+site_0749,beauty_wellness,"Austin, TX",WordPress,60.0,439.7,35.9,245,0.0418,5,5.5,True,True,False,False,False,True,False,0.0,False,True,False,False,True,False,False
+site_0750,beauty_wellness,"Seattle, WA",WordPress,47.0,2361.5,161.0,270,0.0102,18,13.6,True,False,False,False,False,False,False,0.0,False,False,True,True,False,False,False
+site_0751,professional_services,"Phoenix, AZ",WordPress,77.4,892.9,246.0,2220,0.0538,2,56.1,True,True,False,False,False,True,False,0.1429,True,True,True,True,False,True,False
+site_0752,trades_home_services,"Austin, TX",WordPress,76.9,2766.6,123.5,1081,0.0501,8,6.2,True,False,False,False,False,True,True,0.2857,True,True,True,True,False,False,False
+site_0753,professional_services,"Phoenix, AZ",WordPress,69.4,801.7,835.7,797,0.006,1,32.5,True,True,False,False,False,True,False,0.1429,False,True,True,True,True,True,False
+site_0754,professional_services,"Boston, MA",WordPress,55.0,2057.7,16.8,383,0.1416,7,1.2,True,False,False,False,False,False,False,0.0,True,False,True,True,False,False,False
+site_0755,local_retail_hospitality,"Boston, MA",Custom / Other,84.5,960.5,335.1,3721,0.0688,16,115.9,True,True,False,False,False,True,True,1.0,True,True,True,True,False,False,False
+site_0756,healthcare_therapy,"Austin, TX",Custom / Other,90.2,325.4,153.6,2058,0.079,2,104.7,True,True,False,False,False,True,True,0.5714,True,True,True,True,True,True,False
+site_0757,healthcare_therapy,"Seattle, WA",Custom / Other,54.0,567.5,126.0,282,0.0124,8,0.6,True,False,False,False,False,False,False,0.0,True,False,False,False,True,False,False
+site_0758,healthcare_therapy,"Boston, MA",Squarespace,61.0,915.6,92.8,357,0.0245,16,33.2,True,True,False,False,False,True,False,0.0,True,True,False,False,False,False,False
+site_0759,trades_home_services,"Austin, TX",Squarespace,43.0,446.2,123.4,51,0.0026,15,34.2,True,True,False,False,False,True,False,0.0,True,False,False,False,False,False,False
+site_0760,local_retail_hospitality,"Boston, MA",WordPress,62.0,791.5,341.0,1341,0.0238,38,21.4,True,True,False,False,False,True,False,0.0,True,False,False,False,True,False,False
+site_0761,professional_services,"Boston, MA",Custom / Other,34.0,615.5,4.7,64,0.0895,0,1.2,True,False,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0762,healthcare_therapy,"Portland, OR",Custom / Other,3.0,350.1,26.9,8,0.0016,0,25.5,True,False,False,True,True,False,False,0.0,False,False,False,False,False,False,False
+site_0763,beauty_wellness,"Seattle, WA",Squarespace,59.5,940.9,150.8,141,0.0055,25,37.1,True,True,False,False,False,True,False,0.0,True,False,True,True,True,False,False
+site_0764,beauty_wellness,"Austin, TX",WordPress,43.0,597.0,196.4,137,0.0041,2,16.4,True,False,False,False,False,False,False,0.0,True,False,False,False,True,False,False
+site_0765,local_retail_hospitality,"Austin, TX",Wix,67.4,1424.2,1085.5,202,0.0012,9,327.2,True,True,True,False,False,True,True,0.2857,False,True,True,False,False,False,False
+site_0766,beauty_wellness,"Austin, TX",Custom / Other,45.0,821.5,21.6,122,0.0335,2,5.1,False,False,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0767,healthcare_therapy,"Boston, MA",Custom / Other,74.0,1288.3,58.3,1880,0.1931,7,2.2,True,True,False,False,False,False,False,0.0,True,True,True,True,True,False,False
+site_0768,beauty_wellness,"Austin, TX",Squarespace,90.1,641.5,5709.5,633,0.0007,35,47.8,True,True,True,False,False,True,True,0.8571,True,True,True,True,True,False,False
+site_0769,healthcare_therapy,"Boston, MA",Drupal,80.9,1197.4,120.0,1853,0.1004,7,9.8,True,True,True,False,False,True,False,0.2857,True,True,True,True,True,False,False
+site_0770,professional_services,"Phoenix, AZ",Custom / Other,58.5,655.3,593.7,1332,0.013,7,176.8,True,False,False,False,False,False,False,0.0,True,True,True,True,False,False,False
+site_0771,professional_services,"Phoenix, AZ",Custom / Other,50.9,1437.6,151.7,1606,0.0693,21,26.0,True,False,False,True,False,True,False,0.1429,True,False,False,False,False,True,False
+site_0772,trades_home_services,"Phoenix, AZ",WordPress,62.5,1644.9,184.2,843,0.0309,24,22.0,True,True,False,False,False,True,False,0.0,True,True,True,True,False,True,False
+site_0773,healthcare_therapy,"Portland, OR",WordPress,88.3,485.1,98.1,1336,0.1013,0,18.3,True,True,False,False,False,True,True,0.4286,True,True,True,False,True,False,False
+site_0774,local_retail_hospitality,"Seattle, WA",Shopify,67.9,754.2,317.5,448,0.0094,26,95.4,True,True,True,False,False,True,False,0.1429,False,True,True,False,True,True,False
+site_0775,trades_home_services,"Austin, TX",Shopify,66.4,714.7,131.2,185,0.0089,14,83.0,True,True,True,False,False,True,False,0.1429,True,True,True,True,False,True,False
+site_0776,professional_services,"Phoenix, AZ",Custom / Other,53.0,673.4,230.0,246,0.007,2,16.8,True,True,False,False,False,False,False,0.0,True,False,True,True,True,False,False
+site_0777,local_retail_hospitality,"Boston, MA",Shopify,62.0,537.0,145.6,324,0.014,13,56.6,True,True,True,False,False,False,False,0.0,False,True,True,False,False,True,False
+site_0778,trades_home_services,"Austin, TX",WordPress,92.5,1783.6,271.8,1182,0.0258,30,31.1,True,True,False,False,False,True,True,1.0,True,True,True,True,True,True,False
+site_0779,beauty_wellness,"Austin, TX",WordPress,94.0,4696.9,99.3,676,0.0396,5,19.6,True,True,True,False,False,True,False,1.0,True,True,True,True,True,True,False
+site_0780,local_retail_hospitality,"Boston, MA",Squarespace,54.0,1071.5,202.0,372,0.0109,18,39.6,True,True,False,False,False,True,False,0.0,True,False,False,False,False,False,False
+site_0781,local_retail_hospitality,"Seattle, WA",Squarespace,60.9,1085.0,1011.1,175,0.001,17,57.6,True,True,False,False,False,True,True,0.2857,False,False,True,False,False,True,False
+site_0782,trades_home_services,"Austin, TX",Squarespace,75.0,1090.3,396.0,712,0.0113,55,39.7,True,True,False,False,False,True,True,0.0,True,True,True,True,False,False,False
+site_0783,professional_services,"Phoenix, AZ",Custom / Other,64.0,1056.9,13.8,531,0.2276,9,0.3,True,True,False,False,False,False,False,0.0,True,False,True,True,True,False,False
+site_0784,beauty_wellness,"Austin, TX",WordPress,45.0,338.1,345.0,144,0.0029,20,23.5,True,False,True,False,False,True,False,0.0,False,False,False,False,False,False,False
+site_0785,trades_home_services,"Austin, TX",WordPress,89.6,1115.0,872.4,1192,0.0083,4,70.6,True,True,False,False,False,True,True,0.8571,True,True,True,True,True,False,False
+site_0786,local_retail_hospitality,"Austin, TX",Shopify,83.6,815.9,697.8,794,0.0071,46,494.6,True,True,True,False,False,True,True,0.8571,True,True,True,True,False,True,False
+site_0787,professional_services,"Boston, MA",WordPress,69.0,1302.0,80.6,546,0.0428,12,2.2,True,True,False,True,False,False,False,0.0,True,True,True,True,False,True,False
+site_0788,professional_services,"Phoenix, AZ",Custom / Other,86.7,1453.6,23.3,622,0.1645,2,2.4,True,True,False,False,False,True,True,0.5714,True,True,True,True,False,False,False
+site_0789,healthcare_therapy,"Seattle, WA",Wix,94.5,2263.5,1707.8,1759,0.0063,11,440.4,True,True,True,False,False,True,True,1.0,True,True,True,True,True,False,False
+site_0790,trades_home_services,"Boston, MA",WordPress,52.0,1173.6,105.9,803,0.0518,36,10.7,True,True,False,False,False,False,False,0.0,False,False,True,True,False,False,False
+site_0791,professional_services,"Portland, OR",WordPress,54.5,559.6,314.9,974,0.0203,27,84.1,True,True,False,False,False,True,False,0.0,True,False,False,False,False,False,False
+site_0792,professional_services,"Portland, OR",Custom / Other,66.4,938.7,149.3,896,0.0424,12,59.5,True,True,False,False,False,True,False,0.1429,True,True,False,False,False,False,False
+site_0793,local_retail_hospitality,"Boston, MA",Shopify,70.9,978.7,417.9,1456,0.0227,29,79.1,True,True,True,False,False,True,False,0.1429,True,True,False,False,True,True,False
+site_0794,local_retail_hospitality,"Seattle, WA",Custom / Other,46.0,459.1,4.6,102,0.1301,2,1.7,True,False,False,False,False,False,False,0.0,False,True,True,False,False,False,False
+site_0795,local_retail_hospitality,"Seattle, WA",Custom / Other,51.0,1017.7,196.7,190,0.0057,2,2.2,True,True,False,False,False,False,False,0.0,True,False,True,False,False,False,False
+site_0796,local_retail_hospitality,"Seattle, WA",Wix,48.5,1976.5,335.2,32,0.0006,11,221.1,True,True,True,False,False,True,False,0.0,True,True,False,False,False,False,False
+site_0797,local_retail_hospitality,"Austin, TX",Wix,44.5,1926.3,712.6,84,0.0007,9,292.7,True,True,True,False,False,True,False,0.0,False,False,True,True,False,False,False
+site_0798,beauty_wellness,"Seattle, WA",Squarespace,54.5,2071.1,339.6,168,0.0029,27,36.4,True,True,False,False,False,True,False,0.0,True,False,False,False,True,False,False
+site_0799,beauty_wellness,"Austin, TX",Wix,55.5,1940.1,701.4,85,0.0007,11,347.6,True,True,True,False,False,True,False,0.0,True,True,False,False,True,False,False
+site_0800,local_retail_hospitality,"Austin, TX",Shopify,62.4,610.3,211.1,620,0.0166,16,81.1,True,True,True,False,False,True,False,0.1429,False,True,False,False,False,False,False
+site_0801,local_retail_hospitality,"Seattle, WA",Next.js / React,60.4,535.9,363.2,1140,0.0199,75,99.5,True,True,False,False,False,True,False,0.1429,True,False,True,True,False,False,False
+site_0802,trades_home_services,"Austin, TX",WordPress,94.6,1657.3,272.9,5618,0.1139,13,22.1,True,True,False,False,False,True,True,0.8571,True,True,True,True,True,False,True
+site_0803,healthcare_therapy,"Boston, MA",Custom / Other,99.0,485.8,48.8,506,0.0721,2,5.2,True,True,False,False,False,True,True,1.0,True,True,True,True,True,False,False
+site_0804,trades_home_services,"Boston, MA",Custom / Other,42.0,371.7,3.2,137,0.297,1,0.0,False,False,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0805,trades_home_services,"Boston, MA",Custom / Other,54.0,511.6,24.5,1040,0.2577,2,0.0,False,False,False,False,False,False,False,0.0,True,False,True,True,False,False,False
+site_0806,beauty_wellness,"Austin, TX",WordPress,75.9,535.6,274.5,799,0.017,31,23.9,True,True,False,False,False,True,True,0.1429,True,True,False,False,True,False,False
+site_0807,trades_home_services,"Seattle, WA",Squarespace,75.3,714.3,97.7,315,0.0219,12,35.8,True,True,False,False,False,True,True,0.4286,False,True,True,False,False,False,False
+site_0808,professional_services,"Portland, OR",Custom / Other,44.0,1607.8,16.6,220,0.0801,10,0.1,True,False,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0809,beauty_wellness,"Seattle, WA",Squarespace,70.0,904.5,92.2,357,0.0231,16,33.8,True,True,False,False,False,True,True,0.0,True,False,True,True,False,False,False
+site_0810,local_retail_hospitality,"Austin, TX",Custom / Other,58.3,1021.5,614.9,870,0.0088,14,24.2,True,True,False,False,False,True,False,0.4286,False,True,False,False,False,False,False
+site_0811,healthcare_therapy,"Boston, MA",WordPress,74.9,530.2,338.8,2035,0.0366,22,17.7,True,True,False,False,False,True,False,0.1429,True,True,False,False,True,True,False
+site_0812,healthcare_therapy,"Austin, TX",Custom / Other,65.0,1206.9,92.5,1072,0.0711,20,7.1,True,False,False,False,False,True,False,0.0,False,False,True,True,True,False,False
+site_0813,trades_home_services,"Portland, OR",WordPress,57.0,768.8,43.9,853,0.1199,11,3.3,True,False,False,False,False,True,False,0.0,False,False,True,True,False,False,False
+site_0814,local_retail_hospitality,"Boston, MA",WordPress,56.0,543.7,896.6,805,0.0057,48,45.0,True,False,False,False,False,True,False,0.0,False,True,True,False,True,True,False
+site_0815,local_retail_hospitality,"Boston, MA",Shopify,51.5,522.5,400.2,565,0.0093,32,243.5,True,True,True,False,False,False,False,0.0,False,True,False,False,False,True,False
+site_0816,healthcare_therapy,"Seattle, WA",Duda,74.0,1323.3,228.1,1493,0.0403,9,23.5,True,True,True,False,False,True,False,0.0,True,True,True,True,True,False,False
+site_0817,trades_home_services,"Seattle, WA",Shopify,65.4,516.6,126.3,331,0.0144,12,65.1,True,True,True,False,False,True,False,0.1429,False,False,True,False,False,False,False
+site_0818,healthcare_therapy,"Portland, OR",Custom / Other,73.0,1147.3,52.4,682,0.0863,5,4.8,True,True,False,False,False,False,False,0.0,True,True,True,True,True,True,False
+site_0819,professional_services,"Phoenix, AZ",WordPress,94.0,1237.8,463.7,2739,0.0357,2,41.8,True,True,False,False,False,True,True,1.0,True,True,True,True,False,False,False
+site_0820,beauty_wellness,"Seattle, WA",Shopify,70.9,453.1,1198.4,3535,0.0194,31,113.6,True,True,True,False,False,True,False,0.1429,False,True,True,False,True,False,False
+site_0821,beauty_wellness,"Seattle, WA",GoDaddy,89.6,671.1,21.1,652,0.2074,6,1.3,True,True,False,False,False,True,True,0.8571,True,True,True,True,True,False,False
+site_0822,healthcare_therapy,"Boston, MA",WordPress,86.9,286.9,288.4,1650,0.0387,37,49.0,True,True,True,False,False,True,True,0.2857,True,True,True,True,True,True,False
+site_0823,professional_services,"Phoenix, AZ",WordPress,86.7,2097.6,391.7,2708,0.0447,39,34.4,True,True,False,False,False,True,True,0.5714,True,True,True,True,True,False,False
+site_0824,professional_services,"Phoenix, AZ",Custom / Other,56.0,1642.6,136.0,516,0.0242,20,69.0,True,True,False,False,False,False,False,0.0,True,True,False,False,False,False,False
+site_0825,trades_home_services,"Austin, TX",Squarespace,63.9,775.3,75.7,160,0.0182,15,35.0,True,True,False,False,False,True,True,0.2857,False,True,True,False,False,False,False
+site_0826,professional_services,"Phoenix, AZ",WordPress,98.5,2514.7,304.8,2880,0.0632,32,75.6,True,True,True,False,False,True,True,1.0,True,True,True,True,True,False,True
+site_0827,professional_services,"Austin, TX",WordPress,93.5,1414.6,365.5,3305,0.0552,0,115.6,True,True,True,False,False,True,True,1.0,True,True,True,True,True,False,True
+site_0828,professional_services,"Boston, MA",Custom / Other,63.0,2902.8,56.5,1699,0.1963,7,1.5,True,True,False,False,False,False,False,0.0,True,True,True,False,False,False,False
+site_0829,professional_services,"Phoenix, AZ",WordPress,87.7,2025.5,167.7,617,0.021,10,13.0,True,False,False,False,False,True,True,0.5714,True,True,True,True,True,False,False
+site_0830,trades_home_services,"Austin, TX",WordPress,65.0,1744.5,47.8,385,0.0469,6,0.8,True,False,False,False,False,True,False,0.0,True,True,False,False,True,False,False
+site_0831,healthcare_therapy,"Portland, OR",Squarespace,51.0,1443.8,65.2,99,0.0089,14,32.3,True,True,False,False,False,True,False,0.0,True,False,True,False,False,False,False
+site_0832,healthcare_therapy,"Portland, OR",Wix,83.6,1601.7,794.4,596,0.0047,9,422.2,True,True,True,False,False,True,True,0.7143,True,True,True,False,True,False,False
+site_0833,beauty_wellness,"Seattle, WA",Squarespace,71.2,1217.8,1077.4,221,0.0013,29,39.0,True,True,False,False,False,True,True,0.5714,False,True,True,True,False,False,False
+site_0834,healthcare_therapy,"Boston, MA",WordPress,66.5,1354.4,78.4,627,0.0518,26,7.9,True,False,False,False,False,True,False,0.0,True,True,True,True,True,False,False
+site_0835,healthcare_therapy,"Austin, TX",Shopify,51.0,1433.3,88.5,127,0.0083,12,51.8,True,True,True,False,False,False,False,0.0,False,True,False,False,False,False,False
+site_0836,trades_home_services,"Austin, TX",WordPress,50.4,1895.4,34.0,57,0.0089,10,11.0,True,True,False,False,False,True,False,0.1429,False,True,False,False,False,True,False
+site_0837,trades_home_services,"Austin, TX",Custom / Other,1.5,3690.7,111.4,0,0.0,7,109.2,True,False,False,True,True,False,False,0.0,False,False,False,False,False,False,False
+site_0838,healthcare_therapy,"Austin, TX",WordPress,65.0,1097.2,52.7,408,0.0474,9,6.6,True,True,False,False,False,True,False,0.0,True,False,True,True,True,False,False
+site_0839,beauty_wellness,"Seattle, WA",Squarespace,76.7,1135.7,74.8,68,0.0059,12,35.5,True,True,False,False,False,True,True,0.5714,True,True,True,False,True,False,False
+site_0840,healthcare_therapy,"Austin, TX",Custom / Other,93.6,1047.5,948.5,2566,0.0164,1,49.5,True,True,True,False,False,True,True,0.8571,True,True,True,True,True,False,False
+site_0841,trades_home_services,"Austin, TX",Custom / Other,44.4,1603.1,88.5,0,0.0,2,4.8,True,True,False,False,False,True,False,0.1429,False,True,False,False,False,False,False
+site_0842,professional_services,"Austin, TX",Squarespace,67.3,816.6,85.2,229,0.0173,13,34.2,True,True,False,False,False,True,True,0.4286,True,False,True,False,False,False,False
+site_0843,professional_services,"Austin, TX",WordPress,66.4,1128.2,494.8,921,0.0129,35,386.4,True,True,True,False,False,True,False,0.2857,True,True,False,False,False,False,False
+site_0844,healthcare_therapy,"Portland, OR",GoDaddy,44.0,2235.8,8.3,364,0.2538,2,0.7,True,False,False,True,False,False,False,0.0,False,True,True,True,False,False,False
+site_0845,local_retail_hospitality,"Seattle, WA",Squarespace,51.0,973.0,82.7,145,0.0102,16,33.0,True,True,False,False,False,True,False,0.0,True,False,False,False,False,False,False
+site_0846,healthcare_therapy,"Portland, OR",WordPress,64.0,4064.8,158.1,337,0.0131,7,5.6,True,True,False,False,False,True,False,0.0,True,True,True,False,False,False,False
+site_0847,beauty_wellness,"Seattle, WA",Squarespace,63.3,713.3,60.6,38,0.0032,12,32.6,True,True,False,False,False,True,True,0.4286,True,True,False,False,True,False,False
+site_0848,local_retail_hospitality,"Seattle, WA",Shopify,59.5,1202.6,876.2,1741,0.0124,27,163.5,True,True,True,False,False,False,False,0.0,False,True,True,True,False,False,False
+site_0849,local_retail_hospitality,"Austin, TX",WordPress,49.4,1197.5,102.0,62,0.0038,10,21.2,True,True,False,False,False,True,False,0.1429,False,True,True,True,False,False,False
+site_0850,healthcare_therapy,"Austin, TX",Next.js / React,59.9,2306.2,449.4,881,0.0128,11,310.9,True,False,False,False,False,True,False,0.1429,False,True,True,True,False,False,False
+site_0851,healthcare_therapy,"Austin, TX",WordPress,85.4,1476.9,454.5,2221,0.0297,3,136.2,True,True,False,False,False,True,True,0.2857,True,True,True,True,True,True,True
+site_0852,local_retail_hospitality,"Seattle, WA",Wix,71.5,571.0,751.2,493,0.0042,11,424.0,True,True,True,False,False,False,False,0.0,True,True,True,False,True,False,False
+site_0853,local_retail_hospitality,"Seattle, WA",Custom / Other,42.0,238.4,3.2,137,0.297,1,0.0,False,False,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0854,healthcare_therapy,"Austin, TX",Custom / Other,42.0,250.1,3.2,137,0.297,1,0.0,False,False,False,False,False,False,False,0.0,True,False,False,False,False,False,False
+site_0855,healthcare_therapy,"Portland, OR",WordPress,72.5,1065.3,262.0,1178,0.0291,30,138.3,True,True,True,False,False,True,False,0.0,True,True,True,True,True,False,False
+site_0856,local_retail_hospitality,"Seattle, WA",Squarespace,70.3,378.5,70.3,117,0.0098,14,35.4,True,True,False,False,False,True,True,0.4286,True,False,True,True,True,True,False
+site_0857,local_retail_hospitality,"Boston, MA",Custom / Other,64.0,392.9,43.6,778,0.1049,2,21.5,False,False,False,False,False,False,False,0.0,False,True,True,True,True,False,False
+site_0858,beauty_wellness,"Seattle, WA",WordPress,61.0,476.7,141.9,1642,0.0688,48,38.3,True,False,False,False,False,True,False,0.0,False,True,True,True,True,False,False
+site_0859,beauty_wellness,"Seattle, WA",WordPress,70.0,1445.5,85.1,785,0.0553,6,12.4,True,False,False,False,False,True,False,0.0,True,True,False,False,True,True,True
+site_0860,healthcare_therapy,"Portland, OR",WordPress,74.9,2473.4,64.0,540,0.0531,10,13.4,True,True,False,False,False,True,False,0.2857,True,True,True,True,False,False,False
+site_0861,healthcare_therapy,"Austin, TX",Squarespace,83.3,756.6,135.0,406,0.0188,16,61.7,True,True,False,False,False,True,True,0.4286,True,True,True,True,False,False,False
+site_0862,healthcare_therapy,"Portland, OR",WordPress,76.9,4161.2,332.7,1865,0.0369,29,27.9,True,True,False,False,False,True,False,0.1429,True,True,True,True,True,True,False
+site_0863,trades_home_services,"Austin, TX",WordPress,80.4,770.5,160.0,819,0.0301,15,16.3,True,True,True,False,False,True,False,0.1429,True,True,True,True,True,False,False
+site_0864,local_retail_hospitality,"Boston, MA",WordPress,69.0,712.4,82.3,334,0.0258,9,7.8,True,True,False,False,False,True,False,0.0,True,True,True,False,False,False,False
+site_0865,local_retail_hospitality,"Seattle, WA",Shopify,57.0,651.1,370.9,369,0.0057,49,99.6,True,True,True,False,False,False,False,0.0,False,True,False,False,True,True,False
+site_0866,local_retail_hospitality,"Austin, TX",Custom / Other,92.0,1758.1,232.6,1115,0.0304,18,18.2,True,True,True,False,False,True,True,1.0,True,True,True,False,False,True,False
+site_0867,healthcare_therapy,"Seattle, WA",WordPress,71.7,1313.5,90.3,1219,0.0822,18,33.6,True,True,False,True,False,True,True,0.5714,False,True,True,True,True,True,False
+site_0868,trades_home_services,"Austin, TX",Custom / Other,88.2,403.8,129.2,477,0.0205,25,67.9,True,True,False,False,False,True,True,0.5714,True,True,True,True,True,False,False
+site_0869,healthcare_therapy,"Boston, MA",WordPress,70.0,1432.0,110.4,1635,0.0815,20,22.9,True,True,False,False,False,True,False,0.0,False,True,True,True,True,False,False
+site_0870,local_retail_hospitality,"Boston, MA",Squarespace,58.0,511.0,616.8,214,0.0022,13,72.4,True,True,False,False,False,True,True,0.0,True,False,False,False,False,False,False
+site_0871,beauty_wellness,"Seattle, WA",Squarespace,67.4,842.9,414.1,101,0.0015,27,36.8,True,True,False,False,False,True,True,0.2857,False,True,True,False,True,False,False
+site_0872,trades_home_services,"Austin, TX",WordPress,72.5,604.2,351.3,890,0.0155,32,23.0,True,True,True,False,False,True,False,0.0,True,True,True,True,False,False,False
+site_0873,professional_services,"Austin, TX",WordPress,73.4,643.7,357.1,2315,0.0362,40,15.8,True,True,False,False,False,True,False,0.1429,True,True,True,True,False,False,False
+site_0874,healthcare_therapy,"Austin, TX",WordPress,75.4,419.1,121.4,832,0.0428,18,15.4,True,True,False,False,False,True,False,0.1429,True,True,True,True,True,True,False
+site_0875,healthcare_therapy,"Austin, TX",WordPress,80.4,975.9,321.3,1110,0.0215,3,114.6,True,True,False,False,False,True,True,0.2857,True,True,True,True,False,True,True
+site_0876,local_retail_hospitality,"Boston, MA",Squarespace,33.0,1171.3,4.4,25,0.0358,0,0.0,True,True,False,True,False,False,False,0.0,False,True,False,False,False,False,False
+site_0877,trades_home_services,"Seattle, WA",WordPress,81.1,1964.9,239.9,1228,0.0282,26,19.3,True,True,False,False,False,True,True,0.8571,True,True,True,True,False,False,False
+site_0878,local_retail_hospitality,"Seattle, WA",WordPress,55.4,387.8,159.3,173,0.0072,4,11.8,True,True,False,True,False,True,False,0.1429,True,True,False,False,True,False,False
+site_0879,local_retail_hospitality,"Boston, MA",WordPress,61.0,464.7,26.2,176,0.041,11,6.7,True,True,False,False,False,True,False,0.0,True,True,True,False,False,False,False
+site_0880,beauty_wellness,"Seattle, WA",Square / Weebly,60.0,931.4,48.9,309,0.039,9,21.8,True,True,False,False,False,False,False,0.0,False,True,True,True,False,False,True
+site_0881,trades_home_services,"Austin, TX",WordPress,80.8,1229.1,833.0,2717,0.0188,4,260.3,True,True,False,False,False,True,False,0.4286,True,True,True,True,True,True,False
+site_0882,trades_home_services,"Austin, TX",WordPress,72.0,1548.5,790.9,45469,0.3255,19,37.3,True,True,False,False,False,True,False,0.0,True,True,False,False,True,True,True
+site_0883,trades_home_services,"Austin, TX",WordPress,81.6,792.6,414.9,1672,0.025,37,30.0,True,True,False,False,False,True,True,0.8571,True,True,True,True,False,False,False
+site_0884,beauty_wellness,"Seattle, WA",WordPress,64.0,803.9,34.3,685,0.1229,13,5.9,True,False,False,False,False,True,False,0.0,True,True,True,True,False,False,False
+site_0885,healthcare_therapy,"Boston, MA",Custom / Other,100.0,572.3,212.8,1935,0.0569,2,55.1,True,True,True,False,False,True,True,1.0,True,True,True,True,True,False,False
+site_0886,professional_services,"Austin, TX",WordPress,68.9,589.3,254.5,691,0.0169,13,48.8,True,True,True,True,False,True,False,0.2857,True,True,False,False,False,False,False
+site_0887,local_retail_hospitality,"Boston, MA",Squarespace,67.2,859.6,182.9,111,0.0037,27,38.2,True,True,False,False,False,True,True,0.5714,False,False,True,False,True,False,False
+site_0888,trades_home_services,"Austin, TX",WordPress,88.3,615.8,84.2,693,0.0544,17,9.4,True,True,True,False,False,True,True,0.4286,True,True,True,True,True,False,False
+site_0889,local_retail_hospitality,"Austin, TX",Custom / Other,63.0,1179.2,259.5,1299,0.0308,16,12.7,True,True,False,False,False,True,False,0.0,True,True,True,False,False,False,False
+site_0890,healthcare_therapy,"Austin, TX",WordPress,85.7,1914.7,213.6,531,0.0155,0,38.5,True,True,True,False,False,True,True,0.5714,True,True,True,True,False,True,False
+site_0891,trades_home_services,"Austin, TX",WordPress,45.9,675.2,105.0,63,0.0033,27,17.8,True,True,False,False,False,True,False,0.1429,False,True,False,False,False,False,False
+site_0892,local_retail_hospitality,"Boston, MA",WordPress,70.0,559.2,81.6,265,0.0182,6,14.9,True,True,False,False,False,True,False,0.0,True,True,True,True,False,False,False
+site_0893,beauty_wellness,"Boston, MA",GoDaddy,87.7,384.0,130.5,778,0.0364,5,4.0,True,True,True,False,False,True,True,0.5714,True,True,True,True,True,False,False
+site_0894,local_retail_hospitality,"Seattle, WA",WordPress,67.9,493.4,284.6,400,0.0082,37,45.7,True,True,True,False,False,True,False,0.2857,False,True,True,True,False,True,False
+site_0895,trades_home_services,"Austin, TX",Next.js / React,96.5,569.6,492.5,1821,0.0214,15,280.2,True,True,True,False,False,True,True,1.0,True,True,True,True,True,False,False
+site_0896,healthcare_therapy,"Seattle, WA",WordPress,72.0,1020.7,117.5,994,0.0533,20,17.3,True,True,True,False,False,False,False,0.0,True,True,True,True,True,False,False
+site_0897,beauty_wellness,"Seattle, WA",Custom / Other,81.4,1308.8,43.0,1464,0.1901,3,2.4,True,True,False,False,False,True,False,0.1429,True,True,True,True,True,False,False
+site_0898,local_retail_hospitality,"Boston, MA",Custom / Other,71.0,1468.6,98.7,1363,0.0785,9,3.9,True,True,False,False,False,False,False,0.0,True,True,True,True,False,True,False
+site_0899,beauty_wellness,"Austin, TX",Custom / Other,77.9,436.4,63.4,1434,0.1285,6,2.9,True,True,False,False,False,True,False,0.2857,True,True,True,False,True,False,False
+site_0900,local_retail_hospitality,"Boston, MA",Squarespace,51.5,5135.0,231.1,228,0.0065,29,41.5,True,True,False,False,False,True,True,0.0,False,False,False,False,False,False,False
+site_0901,healthcare_therapy,"Austin, TX",Custom / Other,79.8,995.7,608.2,971,0.0101,2,153.6,True,False,True,False,False,True,True,0.4286,True,True,True,True,True,False,False
+site_0902,local_retail_hospitality,"Seattle, WA",Shopify,67.4,1268.0,304.4,690,0.0129,16,57.9,True,True,True,False,False,True,False,0.1429,True,True,False,False,False,False,False
+site_0903,healthcare_therapy,"Austin, TX",Custom / Other,80.9,1558.6,229.3,589,0.0163,4,15.1,True,True,False,False,False,True,True,0.2857,True,True,True,True,True,False,False
+site_0904,beauty_wellness,"Boston, MA",Custom / Other,41.0,169.9,3.9,32,0.0545,1,0.4,True,False,False,False,False,False,False,0.0,False,True,True,False,False,False,False
+site_0905,local_retail_hospitality,"Austin, TX",WordPress,55.5,1327.9,151.5,448,0.0173,31,87.9,True,False,False,False,False,False,False,0.0,True,True,False,False,False,False,False
+site_0906,local_retail_hospitality,"Seattle, WA",Shopify,61.5,546.6,476.8,1424,0.02,17,157.2,True,True,True,False,False,False,False,0.0,True,True,False,False,False,True,True
+site_0907,beauty_wellness,"Seattle, WA",Squarespace,67.0,911.2,930.0,245,0.0016,19,37.4,True,True,False,False,False,True,False,0.0,True,True,True,True,True,True,False
+site_0908,local_retail_hospitality,"Seattle, WA",Custom / Other,60.0,1123.9,125.3,265,0.0138,7,1.7,True,True,False,False,False,False,False,0.0,True,True,True,False,False,False,False
+site_0909,professional_services,"Austin, TX",WordPress,92.6,1128.9,102.0,2856,0.1918,18,21.9,True,True,False,False,False,True,True,0.8571,True,True,True,True,False,False,False
+site_0910,local_retail_hospitality,"Seattle, WA",Squarespace,71.0,470.2,154.9,1533,0.0567,13,32.8,True,True,False,False,False,True,False,0.0,True,True,True,False,False,False,False
+site_0911,trades_home_services,"Boston, MA",Custom / Other,61.0,1681.1,317.5,1121,0.0271,20,78.0,True,False,False,False,False,False,False,0.0,True,True,True,True,False,False,False
+site_0912,trades_home_services,"Seattle, WA",WordPress,50.0,2795.4,33.5,192,0.0351,13,3.7,True,False,False,False,False,False,False,0.0,False,False,True,True,False,False,False
+site_0913,trades_home_services,"Austin, TX",Squarespace,88.2,704.3,363.5,1079,0.0184,27,41.8,True,True,False,False,False,True,True,0.5714,True,True,True,True,True,False,False
+site_0914,professional_services,"Austin, TX",WordPress,95.0,455.0,361.6,1367,0.0231,4,49.3,True,True,True,False,False,True,True,1.0,True,True,True,True,True,True,False
+site_0915,beauty_wellness,"Austin, TX",Wix,84.4,1179.8,1580.1,520,0.0021,24,409.4,True,True,True,False,False,True,True,0.2857,True,True,True,True,True,False,False
+site_0916,local_retail_hospitality,"Seattle, WA",Squarespace,81.2,480.7,1132.4,479,0.0024,26,42.6,True,True,False,False,False,True,True,0.5714,True,True,True,False,False,False,False
+site_0917,beauty_wellness,"Seattle, WA",Squarespace,54.5,949.1,625.7,770,0.0074,26,75.0,True,True,False,False,False,True,False,0.0,True,False,False,False,False,False,False
+site_0918,trades_home_services,"Austin, TX",Squarespace,56.5,762.6,1034.0,79,0.0005,25,37.0,True,True,False,False,False,True,True,0.0,True,False,False,False,False,True,False
+site_0919,local_retail_hospitality,"Boston, MA",Next.js / React,51.0,747.7,236.3,215,0.005,19,74.1,True,True,False,False,False,False,False,0.0,False,True,False,False,True,False,False
+site_0920,local_retail_hospitality,"Seattle, WA",Shopify,52.0,903.8,120.6,580,0.0293,15,57.1,True,True,True,False,False,False,False,0.0,False,True,False,False,False,False,False
+site_0921,beauty_wellness,"Seattle, WA",Square / Weebly,30.0,2773.9,55.5,0,0.0,7,45.5,True,True,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0922,trades_home_services,"Austin, TX",WordPress,97.0,2151.1,217.6,1882,0.0517,1,38.2,True,True,True,False,False,True,True,1.0,True,True,True,True,True,True,False
+site_0923,trades_home_services,"Boston, MA",WordPress,68.0,393.3,32.4,425,0.0883,4,9.8,True,True,False,False,False,True,False,0.0,True,True,True,True,False,False,False
+site_0924,beauty_wellness,"Austin, TX",Custom / Other,82.0,558.3,333.9,8573,0.1497,10,73.2,True,False,True,False,False,True,True,1.0,True,True,False,False,False,False,False
+site_0925,beauty_wellness,"Seattle, WA",Squarespace,58.3,785.5,52.3,16,0.0022,11,33.5,True,True,False,False,False,True,True,0.4286,True,True,False,False,False,False,False
+site_0926,beauty_wellness,"Seattle, WA",Squarespace,69.9,909.7,119.8,143,0.0075,15,34.9,True,True,False,False,False,True,True,0.2857,True,True,True,False,False,False,False
+site_0927,beauty_wellness,"Seattle, WA",Shopify,75.9,490.6,298.5,819,0.0166,30,60.0,True,True,True,False,False,True,False,0.1429,True,True,True,True,True,False,True
+site_0928,beauty_wellness,"Boston, MA",Shopify,89.0,603.5,394.2,2179,0.034,45,68.0,True,True,True,False,False,True,True,1.0,True,True,True,True,True,False,False
+site_0929,trades_home_services,"Austin, TX",WordPress,89.5,485.3,368.2,2661,0.0427,32,56.7,True,True,False,False,False,True,True,1.0,True,True,True,True,False,True,False
+site_0930,trades_home_services,"Boston, MA",WordPress,63.4,454.8,182.2,1381,0.0461,64,16.5,True,False,False,False,False,True,False,0.1429,False,True,True,False,False,True,False
+site_0931,healthcare_therapy,"Portland, OR",Wix,41.5,1270.4,589.5,60,0.0006,11,247.9,True,True,True,False,False,True,False,0.0,True,False,False,False,False,False,False
+site_0932,professional_services,"Boston, MA",WordPress,62.0,1840.7,119.1,415,0.0219,48,13.4,True,False,False,False,False,True,False,0.0,True,True,True,True,False,False,False
+site_0933,healthcare_therapy,"Seattle, WA",Squarespace,89.7,1116.3,193.6,1074,0.0341,18,55.1,True,True,False,False,False,True,True,0.5714,True,True,True,True,True,True,False
+site_0934,trades_home_services,"Austin, TX",WordPress,71.4,3138.0,222.3,1060,0.0299,24,51.4,True,False,False,False,False,True,True,0.2857,False,True,True,True,False,False,False
+site_0935,beauty_wellness,"Seattle, WA",Shopify,78.8,965.0,1850.4,2110,0.0067,25,274.8,True,True,True,False,False,True,True,0.4286,False,True,False,False,True,False,False
+site_0936,professional_services,"Austin, TX",Custom / Other,77.4,1595.2,731.3,1091,0.0088,12,411.8,True,True,True,False,False,True,True,0.2857,True,True,True,True,False,False,False
+site_0937,healthcare_therapy,"Austin, TX",WordPress,87.1,3811.4,219.7,1299,0.0385,27,23.4,True,True,False,False,False,True,True,0.8571,True,True,True,True,True,False,False
+site_0938,beauty_wellness,"Seattle, WA",Custom / Other,34.0,708.4,3.0,0,0.0,8,0.4,True,True,False,False,False,False,False,0.0,False,True,False,False,False,False,False
+site_0939,healthcare_therapy,"Austin, TX",Custom / Other,93.1,1207.5,62.5,665,0.0636,8,1.7,True,True,False,False,False,True,True,0.7143,True,True,True,True,True,False,False
+site_0940,beauty_wellness,"Austin, TX",Custom / Other,68.9,1035.3,137.9,904,0.0383,1,68.8,True,True,True,False,False,True,False,0.2857,True,True,False,False,False,True,True
+site_0941,healthcare_therapy,"Seattle, WA",Custom / Other,91.6,1307.8,162.8,937,0.0356,7,8.6,True,True,False,True,False,True,True,0.8571,True,True,True,True,True,False,False
+site_0942,beauty_wellness,"Seattle, WA",Square / Weebly,30.0,1011.4,42.6,0,0.0,7,32.2,True,True,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0943,local_retail_hospitality,"Seattle, WA",Square / Weebly,30.0,864.0,68.6,0,0.0,7,58.2,True,True,False,False,False,False,False,0.0,False,False,False,False,False,False,False
+site_0944,healthcare_therapy,"Austin, TX",Next.js / React,57.0,1288.4,191.3,911,0.0288,11,75.9,True,False,False,False,False,True,False,0.0,False,True,False,False,True,False,False
+site_0945,local_retail_hospitality,"Boston, MA",Custom / Other,79.6,1636.9,169.3,1856,0.0742,1,26.4,True,True,False,True,False,True,True,0.8571,True,True,True,True,False,True,False
+site_0946,healthcare_therapy,"Seattle, WA",WordPress,79.4,1599.6,188.9,2623,0.0863,19,24.3,True,False,False,False,False,True,False,0.1429,True,True,True,True,True,False,False
+site_0947,trades_home_services,"Austin, TX",WordPress,94.1,2465.6,278.4,1957,0.043,12,59.4,True,False,False,False,False,True,True,0.7143,True,True,True,True,True,False,True
+site_0948,local_retail_hospitality,"Seattle, WA",WordPress,53.0,866.2,33.4,515,0.0888,4,4.0,True,False,False,True,False,False,False,0.0,True,False,False,False,False,False,False
+site_0949,local_retail_hospitality,"Seattle, WA",WordPress,65.0,3866.5,32.0,265,0.051,4,5.0,True,False,False,False,False,False,False,0.0,True,False,True,True,False,False,False
