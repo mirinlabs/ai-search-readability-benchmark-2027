@@ -1,12 +1,12 @@
-# The 2027 Local Business AI Search Readiness Census (Open Dataset)
+# Can AI Search Actually Read Local Websites? (Open Dataset)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24695958.svg)](https://doi.org/10.5281/zenodo.24695958)
 
 Anonymized AI crawlability, `/llms.txt` adoption, `LocalBusiness` JSON-LD completeness, raw HTML signal efficiency, and headless Chromium runtime benchmark dataset published by **[Mirin Research](https://mirin.com/research)** under **CC BY 4.0**.
 
-- **Interactive Census Report:** [The 2027 Local Business AI Search Readiness Census (1,063 sites)](https://mirin.com/research/local-business-ai-search-readability-2027)
+- **Interactive Report:** [Can AI Search Actually Read Local Websites? (1,063 sites)](https://mirin.com/research/local-business-ai-search-readability-2027)
 - **Free Live Checker:** [AI Search Readability Checker](https://mirin.com/tools/ai-readability-checker)
-- **Companion Speed Datasets:** [2027 Small Business & Therapist Website Speed Benchmarks (692 sites)](https://github.com/mirinlabs/website-speed-benchmarks-2027)
+- **Companion Open Datasets:** [9 Website Platforms, Tested Live (406 sites)](https://github.com/mirinlabs/website-builder-benchmarks-2027) · [Speed by Industry & Therapy Websites (692 sites)](https://github.com/mirinlabs/website-speed-benchmarks-2027)
 - **Downloadable Open Data:** CSV and JSON files in [`data/`](data/) (no login, no API key, CC BY 4.0)
 
 ![2027 Local Business AI Search Readiness Summary](https://mirin.com/research/charts/ai-readability-summary-2027.png)
@@ -83,7 +83,7 @@ Key takeaways:
 
 ## Citation
 
-> Mirin Research (2026), "The 2027 Local Business AI Search Readiness Census": anonymized crawl of 1,063 live U.S. local-business websites (949 clean HTML, 114 WAF walls) and 135 headless Chromium runtime audits. Median AI Readiness Score 66.0/100; 30.6% AI-ready (75+); 64.6% lack LocalBusiness JSON-LD; 27.5% publish verified /llms.txt. https://mirin.com/research/local-business-ai-search-readability-2027
+> Mirin Research (2026), "Can AI Search Actually Read Local Websites?": anonymized crawl of 1,063 live U.S. local-business websites (949 clean HTML, 114 WAF walls) and 135 headless Chromium runtime audits. Median AI Readiness Score 66.0/100; 30.6% AI-ready (75+); 64.6% lack LocalBusiness JSON-LD; 27.5% publish verified /llms.txt. https://mirin.com/research/local-business-ai-search-readability-2027
 
 ## License
 
