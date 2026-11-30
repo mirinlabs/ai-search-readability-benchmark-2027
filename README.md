@@ -1,5 +1,7 @@
 # The 2027 Local Business AI Search Readiness Census (Open Dataset)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24695958.svg)](https://doi.org/10.5281/zenodo.24695958)
+
 Anonymized AI crawlability, `/llms.txt` adoption, `LocalBusiness` JSON-LD completeness, raw HTML signal efficiency, and headless Chromium runtime benchmark dataset published by **[Mirin Research](https://mirin.com/research)** under **CC BY 4.0**.
 
 - **Interactive Census Report:** [The 2027 Local Business AI Search Readiness Census (1,063 sites)](https://mirin.com/research/local-business-ai-search-readability-2027)
