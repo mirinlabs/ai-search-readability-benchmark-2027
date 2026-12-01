@@ -1,6 +1,6 @@
 # Can AI Search Actually Read Local Websites? (Open Dataset)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24695958.svg)](https://doi.org/10.5281/zenodo.24695958) · [Figshare Mirror (`10.6084/m9.figshare.35165545`)](https://doi.org/10.6084/m9.figshare.35165545)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24695958.svg)](https://doi.org/10.5281/zenodo.24695958) · [Figshare Mirror (`10.6084/m9.figshare.35165545`)](https://doi.org/10.6084/m9.figshare.35165545) · [Harvard Dataverse (`10.7910/DVN/KIQINJ`)](https://doi.org/10.7910/DVN/KIQINJ)
 
 Anonymized AI crawlability, `/llms.txt` adoption, `LocalBusiness` JSON-LD completeness, raw HTML signal efficiency, and headless Chromium runtime benchmark dataset published by **[Mirin Research](https://mirin.com/research)** under **CC BY 4.0**.
 
